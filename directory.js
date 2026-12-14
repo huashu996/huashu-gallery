@@ -2,7 +2,9 @@ import { lang, label, countText } from './text.js';
 import { icon } from './icons.js';
 
 // New countries can provide a local two-letter flag code in the manifest.
-const flags = new Map([['China', 'cn'], ['Australia', 'au'], ['Japan', 'jp']]);
+const flags = new Map([
+  ['China', 'cn'], ['Australia', 'au'], ['Austria', 'at'], ['Canada', 'ca'], ['Japan', 'jp']
+]);
 function flag(country) {
   const code = typeof country.flag === 'string' && /^[a-z]{2}$/.test(country.flag)
     ? country.flag : flags.get(country.en);
