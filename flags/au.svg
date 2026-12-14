@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60">
+  <defs>
+    <clipPath id="canton"><rect width="60" height="30"/></clipPath>
+    <clipPath id="saltire">
+      <path d="M30 15H0V0Z M30 15V0H60Z M30 15H60V30Z M30 15V30H0Z"/>
+    </clipPath>
+    <polygon id="star" points="0,-1 .19284,-.40043 .78183,-.62349 .4333,-.0989 .97493,.22252 .34748,.27711 .43388,.90097 0,.44444 -.43388,.90097 -.34748,.27711 -.97493,.22252 -.4333,-.0989 -.78183,-.62349 -.19284,-.40043"/>
+  </defs>
+  <rect width="120" height="60" fill="#012169"/>
+  <g clip-path="url(#canton)">
+    <path d="M0 0L60 30 M60 0L0 30" stroke="#fff" stroke-width="6"/>
+    <path d="M0 0L60 30 M60 0L0 30" stroke="#e4002b" stroke-width="4" clip-path="url(#saltire)"/>
+    <path d="M30 0V30 M0 15H60" stroke="#fff" stroke-width="10"/>
+    <path d="M30 0V30 M0 15H60" stroke="#e4002b" stroke-width="6"/>
+  </g>
+  <g fill="#fff">
+    <use href="#star" transform="translate(30 45) scale(9)"/>
+    <use href="#star" transform="translate(90 50) scale(4.28571)"/>
+    <use href="#star" transform="translate(75 26.25) scale(4.28571)"/>
+    <use href="#star" transform="translate(90 10) scale(4.28571)"/>
+    <use href="#star" transform="translate(103.33333 22.25) scale(4.28571)"/>
+    <polygon transform="translate(96 32.5) scale(2.5)" points="0,-1 .26124,-.35956 .95106,-.30902 .42269,.13734 .58779,.80902 0,.44444 -.58779,.80902 -.42269,.13734 -.95106,-.30902 -.26124,-.35956"/>
+  </g>
+</svg>

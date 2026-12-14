@@ -1,0 +1,4054 @@
+{
+  "cities": [
+    {
+      "id": "tokyo",
+      "name": {
+        "en": "Tokyo",
+        "zh": "东京"
+      },
+      "country": {
+        "en": "Japan",
+        "zh": "日本"
+      },
+      "lat": 35.6812,
+      "lon": 139.7671,
+      "photos": [
+        {
+          "id": "975b6522dac08913",
+          "alt": {
+            "en": "A bird’s-eye view of crowds waiting at the diagonal crossings in Shibuya under bright billboards.",
+            "zh": "俯瞰涩谷路口，明亮的广告牌下，人群等在交叉的斑马线两侧。"
+          },
+          "small": "media/tokyo/small/b5b30354b357c7763bf7fa73.webp",
+          "thumb": "media/tokyo/thumb/b5b30354b357c7763bf7fa73.webp",
+          "hd": "media/tokyo/hd/b5b30354b357c7763bf7fa73.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "2144a87d70697c55",
+          "alt": {
+            "en": "A ribbon of headlights leads toward a blue-lit skyscraper and a distant orange tower.",
+            "zh": "车灯连成一线，延伸向泛着蓝光的高楼和远处橙色的铁塔。"
+          },
+          "small": "media/tokyo/small/33cd3387b33968482dfffd81.webp",
+          "thumb": "media/tokyo/thumb/33cd3387b33968482dfffd81.webp",
+          "hd": "media/tokyo/hd/33cd3387b33968482dfffd81.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "0a70a1d6f8c51729",
+          "alt": {
+            "en": "Drivers in red go-karts share a lane with cars outside Shibuya 109 at night.",
+            "zh": "夜晚，几辆红色卡丁车驶入涩谷 109 大楼前的车流。"
+          },
+          "small": "media/tokyo/small/3440c6b06490073b488f4a61.webp",
+          "thumb": "media/tokyo/thumb/3440c6b06490073b488f4a61.webp",
+          "hd": "media/tokyo/hd/3440c6b06490073b488f4a61.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "91cca5be53452dec",
+          "alt": {
+            "en": "Cars pass beneath a wall of illuminated billboards at a wide intersection.",
+            "zh": "几辆汽车穿过宽阔的路口，街角的巨幅广告牌灯火通明。"
+          },
+          "small": "media/tokyo/small/8e75a1d4d23a7e1a52d00460.webp",
+          "thumb": "media/tokyo/thumb/8e75a1d4d23a7e1a52d00460.webp",
+          "hd": "media/tokyo/hd/8e75a1d4d23a7e1a52d00460.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "17e7624d24393072",
+          "alt": {
+            "en": "A white taxi heads down a street lined with vertical neon signs.",
+            "zh": "白色出租车迎面驶来，街道两旁竖着一排排霓虹招牌。"
+          },
+          "small": "media/tokyo/small/a8c8f7a6ed3a20d4089e039c.webp",
+          "thumb": "media/tokyo/thumb/a8c8f7a6ed3a20d4089e039c.webp",
+          "hd": "media/tokyo/hd/a8c8f7a6ed3a20d4089e039c.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "25653daaac9b7207",
+          "alt": {
+            "en": "A red go-kart blurs past the crowd waiting under the Kabukicho gate.",
+            "zh": "红色卡丁车从镜头前掠过，歌舞伎町一番街的红色拱门下站满等候过街的人。"
+          },
+          "small": "media/tokyo/small/354996f9663425755f15174a.webp",
+          "thumb": "media/tokyo/thumb/354996f9663425755f15174a.webp",
+          "hd": "media/tokyo/hd/354996f9663425755f15174a.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "f6631b15c8d4afbc",
+          "alt": {
+            "en": "A crowded pedestrian street runs between brightly lit restaurant signs.",
+            "zh": "餐馆的灯箱招牌高低错落，街上行人熙熙攘攘。"
+          },
+          "small": "media/tokyo/small/3e51fdf3a2735796c94c477c.webp",
+          "thumb": "media/tokyo/thumb/3e51fdf3a2735796c94c477c.webp",
+          "hd": "media/tokyo/hd/3e51fdf3a2735796c94c477c.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "7d85793af87ce4c3",
+          "alt": {
+            "en": "Looking up through the red steel lattice of a tower toward its observation deck.",
+            "zh": "从塔底仰望，红色钢架交错向上，托起高处的观景台。"
+          },
+          "small": "media/tokyo/small/a22c417929de71ab6c8d66a1.webp",
+          "thumb": "media/tokyo/thumb/a22c417929de71ab6c8d66a1.webp",
+          "hd": "media/tokyo/hd/a22c417929de71ab6c8d66a1.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "477d95739d371b06",
+          "alt": {
+            "en": "The words “Sunny Summer Skytree” arch over a hazy view of rooftops stretching to the horizon.",
+            "zh": "窗上的“Sunny Summer Skytree”字样呈弧形，下方密密的屋顶延伸至朦胧的天际线。"
+          },
+          "small": "media/tokyo/small/20560468a00da15ea99621f0.webp",
+          "thumb": "media/tokyo/thumb/20560468a00da15ea99621f0.webp",
+          "hd": "media/tokyo/hd/20560468a00da15ea99621f0.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "b62a8e5ffdce50e7",
+          "alt": {
+            "en": "Lit bridges cross a dark river winding through the city at dusk.",
+            "zh": "暮色中，几座灯火通明的桥横跨蜿蜒穿过楼群的河流。"
+          },
+          "small": "media/tokyo/small/dda742ba6e1540ef49b6c8be.webp",
+          "thumb": "media/tokyo/thumb/dda742ba6e1540ef49b6c8be.webp",
+          "hd": "media/tokyo/hd/dda742ba6e1540ef49b6c8be.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "6d57b0ed7c470548",
+          "alt": {
+            "en": "The five sweeping roofs of a pagoda glow amber against the night sky.",
+            "zh": "夜空下，五重塔层层翘起的屋檐泛着琥珀色的光。"
+          },
+          "small": "media/tokyo/small/7fced69967c284ce0615c57f.webp",
+          "thumb": "media/tokyo/thumb/7fced69967c284ce0615c57f.webp",
+          "hd": "media/tokyo/hd/7fced69967c284ce0615c57f.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "d0a4491139fae7e5",
+          "alt": {
+            "en": "A huge red lantern hangs above a quiet row of shuttered shops at Kaminarimon.",
+            "zh": "雷门的巨大红灯笼下，几位行人走过两旁已经打烊的店铺。"
+          },
+          "small": "media/tokyo/small/8c005847529dd4108f487035.webp",
+          "thumb": "media/tokyo/thumb/8c005847529dd4108f487035.webp",
+          "hd": "media/tokyo/hd/8c005847529dd4108f487035.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "7fc75de2218c528b",
+          "alt": {
+            "en": "Sunlight filters through red-and-white parasols onto a waterfront terrace with a suspension bridge beyond.",
+            "zh": "阳光从红白遮阳伞间洒向水边的露台，远处可见一座悬索桥。"
+          },
+          "small": "media/tokyo/small/81119c8c66811f4369db28d5.webp",
+          "thumb": "media/tokyo/thumb/81119c8c66811f4369db28d5.webp",
+          "hd": "media/tokyo/hd/81119c8c66811f4369db28d5.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "bf34c15b44839eb6",
+          "alt": {
+            "en": "Three watches sit in a glass case in front of a red number 11 race car.",
+            "zh": "玻璃展柜中陈列着三只手表，后面是一辆红色的 11 号赛车。"
+          },
+          "small": "media/tokyo/small/4239af4a881c9ae5403a38db.webp",
+          "thumb": "media/tokyo/thumb/4239af4a881c9ae5403a38db.webp",
+          "hd": "media/tokyo/hd/4239af4a881c9ae5403a38db.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "4c614865a586de10",
+          "alt": {
+            "en": "An orange and turquoise lattice tower rises above dark rooftops and a curving line of streetlights.",
+            "zh": "橙色与青色灯光交替照亮铁塔，塔下的街灯沿道路蜿蜒。"
+          },
+          "small": "media/tokyo/small/aadff64b761432d57d613e16.webp",
+          "thumb": "media/tokyo/thumb/aadff64b761432d57d613e16.webp",
+          "hd": "media/tokyo/hd/aadff64b761432d57d613e16.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "9e19145efced48ba",
+          "alt": {
+            "en": "An illuminated tower fills the gap between buildings at the end of a busy avenue.",
+            "zh": "车流穿过夜晚的大街，远处的铁塔正好映在两排楼宇之间。"
+          },
+          "small": "media/tokyo/small/5dbbdd8054dd1b2f1fec7301.webp",
+          "thumb": "media/tokyo/thumb/5dbbdd8054dd1b2f1fec7301.webp",
+          "hd": "media/tokyo/hd/5dbbdd8054dd1b2f1fec7301.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "51885e8c60ca9cea",
+          "alt": {
+            "en": "Seen from above, bright storefronts fan out from the striped crossings at Shibuya.",
+            "zh": "从高处望去，灯火通明的商铺沿涩谷交叉路口向各条街道延伸。"
+          },
+          "small": "media/tokyo/small/078fafbbfa76e6b8e3e18c83.webp",
+          "thumb": "media/tokyo/thumb/078fafbbfa76e6b8e3e18c83.webp",
+          "hd": "media/tokyo/hd/078fafbbfa76e6b8e3e18c83.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "2fee572cad8faa67",
+          "alt": {
+            "en": "Coral clouds hang over a sea of rooftops as signs light up around the crossing below.",
+            "zh": "天边的云染成橘粉色，密集楼群下的路口亮起了招牌灯。"
+          },
+          "small": "media/tokyo/small/0536f4d0ca5ee316770e0339.webp",
+          "thumb": "media/tokyo/thumb/0536f4d0ca5ee316770e0339.webp",
+          "hd": "media/tokyo/hd/0536f4d0ca5ee316770e0339.webp",
+          "width": 1709,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "id": "yokohama",
+      "name": {
+        "en": "Yokohama",
+        "zh": "横滨"
+      },
+      "country": {
+        "en": "Japan",
+        "zh": "日本"
+      },
+      "lat": 35.4437,
+      "lon": 139.638,
+      "photos": [
+        {
+          "id": "9e4f4693e688ed71",
+          "alt": {
+            "en": "Office windows light up around a rooftop helipad and a cluster of rounded towers.",
+            "zh": "办公楼的窗户陆续亮起，近处屋顶有一座直升机停机坪，右侧耸立着几栋圆形高楼。"
+          },
+          "small": "media/yokohama/small/66ae018f99ef60816ee03d69.webp",
+          "thumb": "media/yokohama/thumb/66ae018f99ef60816ee03d69.webp",
+          "hd": "media/yokohama/hd/66ae018f99ef60816ee03d69.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "4cd36fc02a17af2c",
+          "alt": {
+            "en": "A strip of orange sky peeks out beneath low clouds over the city at dusk.",
+            "zh": "暮色笼罩楼群，低垂的云层下露出一抹橙色的天空。"
+          },
+          "small": "media/yokohama/small/e7526413e4db9fff14eefe88.webp",
+          "thumb": "media/yokohama/thumb/e7526413e4db9fff14eefe88.webp",
+          "hd": "media/yokohama/hd/e7526413e4db9fff14eefe88.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "f15025fcb2b35138",
+          "alt": {
+            "en": "A blue Ferris wheel faces a sail-shaped hotel across the water, with lights tracing the piers beyond.",
+            "zh": "蓝色摩天轮与帆形酒店隔水相望，远处的灯光勾勒出码头的轮廓。"
+          },
+          "small": "media/yokohama/small/bf6a08fb5f17fe21558eb71c.webp",
+          "thumb": "media/yokohama/thumb/bf6a08fb5f17fe21558eb71c.webp",
+          "hd": "media/yokohama/hd/bf6a08fb5f17fe21558eb71c.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "efd9b52e53f88b46",
+          "alt": {
+            "en": "Brake lights wash a red sports car in crimson beneath a glowing green Ferris wheel.",
+            "zh": "刹车灯映红了跑车的车尾，前方的摩天轮亮着绿光。"
+          },
+          "small": "media/yokohama/small/dbb540518b6f33983b713d48.webp",
+          "thumb": "media/yokohama/thumb/dbb540518b6f33983b713d48.webp",
+          "hd": "media/yokohama/hd/dbb540518b6f33983b713d48.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "e6e9e9fdb5a4a6e7",
+          "alt": {
+            "en": "A row of sharply sloped roofs rises above a brightly lit walkway at night.",
+            "zh": "夜色中，一排高高翘起的斜屋顶下，长廊灯火通明。"
+          },
+          "small": "media/yokohama/small/842959fb4e55c70aafe1a331.webp",
+          "thumb": "media/yokohama/thumb/842959fb4e55c70aafe1a331.webp",
+          "hd": "media/yokohama/hd/842959fb4e55c70aafe1a331.webp",
+          "width": 2560,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "osaka",
+      "name": {
+        "en": "Osaka",
+        "zh": "大阪"
+      },
+      "country": {
+        "en": "Japan",
+        "zh": "日本"
+      },
+      "lat": 34.6937,
+      "lon": 135.5023,
+      "photos": [
+        {
+          "id": "95db9b75a026f44f",
+          "alt": {
+            "en": "A black taxi passes pedestrians and a rickshaw in a tilted view of a shopping street.",
+            "zh": "倾斜的画面中，黑色出租车驶过街边的行人和一辆人力车。"
+          },
+          "small": "media/osaka/small/d6bfbbfe1f09d10263be745c.webp",
+          "thumb": "media/osaka/thumb/d6bfbbfe1f09d10263be745c.webp",
+          "hd": "media/osaka/hd/d6bfbbfe1f09d10263be745c.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "b500db520201d6e0",
+          "alt": {
+            "en": "A massive triangular support divides the view of a shop-lined street at dusk.",
+            "zh": "巨大的三角形支柱将暮色中的商业街一分为二，行人从两侧穿过。"
+          },
+          "small": "media/osaka/small/daae694f8d25ce1f3bc9ff46.webp",
+          "thumb": "media/osaka/thumb/daae694f8d25ce1f3bc9ff46.webp",
+          "hd": "media/osaka/hd/daae694f8d25ce1f3bc9ff46.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "ab39fda864434a0e",
+          "alt": {
+            "en": "Curved streetlamps and overhead wires frame a busy shopping street at twilight.",
+            "zh": "弯曲的路灯和交错的电线下，行人挤满了傍晚的商店街。"
+          },
+          "small": "media/osaka/small/a20dbe5da2f77b645d463c28.webp",
+          "thumb": "media/osaka/thumb/a20dbe5da2f77b645d463c28.webp",
+          "hd": "media/osaka/hd/a20dbe5da2f77b645d463c28.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "3591b6ab312b67c9",
+          "alt": {
+            "en": "Tsutenkaku rises above a narrow ribbon of shops and people beneath heavy blue clouds.",
+            "zh": "深蓝色云层下，通天阁耸立在狭长的街市尽头，商铺间挤满了行人。"
+          },
+          "small": "media/osaka/small/3017e9c8cb2afeb9e89290b3.webp",
+          "thumb": "media/osaka/thumb/3017e9c8cb2afeb9e89290b3.webp",
+          "hd": "media/osaka/hd/3017e9c8cb2afeb9e89290b3.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "9211a2c7c5e2b9df",
+          "alt": {
+            "en": "Tall yellow shop signs frame a view of Tsutenkaku from the busy street below.",
+            "zh": "高大的黄色招牌之间，沿着人来人往的街道可以望见通天阁。"
+          },
+          "small": "media/osaka/small/c4b610aea50ccb91961d263e.webp",
+          "thumb": "media/osaka/thumb/c4b610aea50ccb91961d263e.webp",
+          "hd": "media/osaka/hd/c4b610aea50ccb91961d263e.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "c58f2acf5ae3a017",
+          "alt": {
+            "en": "Red and yellow paper lanterns illuminate a restaurant entrance and an illustrated menu.",
+            "zh": "一串红黄纸灯笼照亮了餐厅入口和墙上的图文菜单。"
+          },
+          "small": "media/osaka/small/d1c6bbbd128cdd200c88025e.webp",
+          "thumb": "media/osaka/thumb/d1c6bbbd128cdd200c88025e.webp",
+          "hd": "media/osaka/hd/d1c6bbbd128cdd200c88025e.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "419733bd885e7fa6",
+          "alt": {
+            "en": "Crowds pass beneath striped awnings and oversized shop decorations with Tsutenkaku in the distance.",
+            "zh": "人群走过条纹雨篷和巨大的店招装饰，通天阁矗立在远处。"
+          },
+          "small": "media/osaka/small/0102a33090c54cc310519503.webp",
+          "thumb": "media/osaka/thumb/0102a33090c54cc310519503.webp",
+          "hd": "media/osaka/hd/0102a33090c54cc310519503.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "f5e1eb52c8c41231",
+          "alt": {
+            "en": "Red lanterns recede into a narrow stone-paved alley lined with wooden storefronts.",
+            "zh": "石板巷两旁是木质店面，一串红灯笼向巷子深处延伸。"
+          },
+          "small": "media/osaka/small/1904afcdc13c928a6cfbfee9.webp",
+          "thumb": "media/osaka/thumb/1904afcdc13c928a6cfbfee9.webp",
+          "hd": "media/osaka/hd/1904afcdc13c928a6cfbfee9.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "2548a612690ad702",
+          "alt": {
+            "en": "A three-globe streetlamp stands above a crowd surrounded by illuminated signs.",
+            "zh": "三盏球形街灯悬在人群上方，四周是层层叠叠的发光招牌。"
+          },
+          "small": "media/osaka/small/876be18d8d2baafb8c7b033f.webp",
+          "thumb": "media/osaka/thumb/876be18d8d2baafb8c7b033f.webp",
+          "hd": "media/osaka/hd/876be18d8d2baafb8c7b033f.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "ebc087fc09b01bf2",
+          "alt": {
+            "en": "The Glico running man raises both arms above rows of lanterns beside the canal.",
+            "zh": "格力高跑者广告牌上的人高举双臂，下方的河岸边挂着两排灯笼。"
+          },
+          "small": "media/osaka/small/e3bb63b2ef018eeb0b0b09e9.webp",
+          "thumb": "media/osaka/thumb/e3bb63b2ef018eeb0b0b09e9.webp",
+          "hd": "media/osaka/hd/e3bb63b2ef018eeb0b0b09e9.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "c5e15496acb3e3cb",
+          "alt": {
+            "en": "A ring of red spheres with eyes frames the smiling blue face of the Expo 2025 mascot.",
+            "zh": "广场的展台上立着世博会吉祥物，蓝色的脸周围是一圈长着眼睛的红色圆球。"
+          },
+          "small": "media/osaka/small/b56a7956e69c771223e34668.webp",
+          "thumb": "media/osaka/thumb/b56a7956e69c771223e34668.webp",
+          "hd": "media/osaka/hd/b56a7956e69c771223e34668.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "2d08413a839c308c",
+          "alt": {
+            "en": "A giant Gundam statue raises one arm against a pale sky.",
+            "zh": "巨大的高达雕像抬起一只手臂，身后是浅色天空。"
+          },
+          "small": "media/osaka/small/94155a978096709ff16a5ab7.webp",
+          "thumb": "media/osaka/thumb/94155a978096709ff16a5ab7.webp",
+          "hd": "media/osaka/hd/94155a978096709ff16a5ab7.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "02c267b0e6d8b881",
+          "alt": {
+            "en": "Visitors gather between a glowing wooden pavilion and a white roof shaped like wings.",
+            "zh": "亮着暖光的木质展馆与白色羽翼般的屋顶之间聚集了许多游客。"
+          },
+          "small": "media/osaka/small/298ed4276509fab88c0f7fc5.webp",
+          "thumb": "media/osaka/thumb/298ed4276509fab88c0f7fc5.webp",
+          "hd": "media/osaka/hd/298ed4276509fab88c0f7fc5.webp",
+          "width": 2560,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "kyoto",
+      "name": {
+        "en": "Kyoto",
+        "zh": "京都"
+      },
+      "country": {
+        "en": "Japan",
+        "zh": "日本"
+      },
+      "lat": 35.0116,
+      "lon": 135.7681,
+      "photos": [
+        {
+          "id": "67fd61da33a5e5e5",
+          "alt": {
+            "en": "Passengers step from a cream-colored train beneath a hanging station sign.",
+            "zh": "悬挂的站牌下，乘客从米白色列车上走到站台。"
+          },
+          "small": "media/kyoto/small/b1bd8668c89839031e7dac8b.webp",
+          "thumb": "media/kyoto/thumb/b1bd8668c89839031e7dac8b.webp",
+          "hd": "media/kyoto/hd/b1bd8668c89839031e7dac8b.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "3ad82b0b0cd19cf6",
+          "alt": {
+            "en": "Visitors walk through a long corridor of vermilion torii gates covered in black inscriptions.",
+            "zh": "游人走在朱红色鸟居连成的长廊中，两侧的柱子上写满黑色题字。"
+          },
+          "small": "media/kyoto/small/d25c01b7b26dd05cbd05b420.webp",
+          "thumb": "media/kyoto/thumb/d25c01b7b26dd05cbd05b420.webp",
+          "hd": "media/kyoto/hd/d25c01b7b26dd05cbd05b420.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "e9b671c4f3f65c19",
+          "alt": {
+            "en": "A stone fox in a red bib sits among miniature torii gates in dappled sunlight.",
+            "zh": "一只系着红色围兜的石狐狸坐在小鸟居之间，阳光斑驳。"
+          },
+          "small": "media/kyoto/small/69a36fb44b95c4aecec9590f.webp",
+          "thumb": "media/kyoto/thumb/69a36fb44b95c4aecec9590f.webp",
+          "hd": "media/kyoto/hd/69a36fb44b95c4aecec9590f.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "96a20f8240b396b3",
+          "alt": {
+            "en": "Sunlight slips between the crossbeams of torii gates along a bending path.",
+            "zh": "阳光从鸟居的横梁间透进来，照亮小径的转弯处。"
+          },
+          "small": "media/kyoto/small/826514f3b421de9f0bccd640.webp",
+          "thumb": "media/kyoto/thumb/826514f3b421de9f0bccd640.webp",
+          "hd": "media/kyoto/hd/826514f3b421de9f0bccd640.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "4c6692973c3351c8",
+          "alt": {
+            "en": "Black lettering stands out on a vermilion post beside a narrow shaft of sunlight.",
+            "zh": "一束阳光从柱间透出，衬得朱红立柱上的黑色题字格外清晰。"
+          },
+          "small": "media/kyoto/small/cfd47cc0a0b858bf40cbded6.webp",
+          "thumb": "media/kyoto/thumb/cfd47cc0a0b858bf40cbded6.webp",
+          "hd": "media/kyoto/hd/cfd47cc0a0b858bf40cbded6.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "6dd421292e2a77f7",
+          "alt": {
+            "en": "Puddles on the stone path reflect patches of orange light beneath the torii gates.",
+            "zh": "鸟居下的石板路上，小水洼映出橙色的光。"
+          },
+          "small": "media/kyoto/small/8bc87e2abc30136d14ab5ac3.webp",
+          "thumb": "media/kyoto/thumb/8bc87e2abc30136d14ab5ac3.webp",
+          "hd": "media/kyoto/hd/8bc87e2abc30136d14ab5ac3.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "ed50894ad710b06b",
+          "alt": {
+            "en": "A narrow patch of sunlight picks out one inscribed post on the inside of a curve.",
+            "zh": "石径转弯处，一小片阳光照亮了左侧题字的红柱。"
+          },
+          "small": "media/kyoto/small/ac1ee484530775d724221017.webp",
+          "thumb": "media/kyoto/thumb/ac1ee484530775d724221017.webp",
+          "hd": "media/kyoto/hd/ac1ee484530775d724221017.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "2e792f5577f2392d",
+          "alt": {
+            "en": "Sunbeams stream through the trees above a group of visitors entering the torii gates.",
+            "zh": "阳光穿过树冠，洒在一排鸟居和走入其中的游客身上。"
+          },
+          "small": "media/kyoto/small/4f9e6c9c56ca37bc953abd9d.webp",
+          "thumb": "media/kyoto/thumb/4f9e6c9c56ca37bc953abd9d.webp",
+          "hd": "media/kyoto/hd/4f9e6c9c56ca37bc953abd9d.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "790dfc0caf89971d",
+          "alt": {
+            "en": "Power lines crisscross a pink and orange sky above a narrow residential lane.",
+            "zh": "狭窄的住宅巷上方，纵横交错的电线映在粉橙色的天空中。"
+          },
+          "small": "media/kyoto/small/a736dc30d8e466fda71c7a02.webp",
+          "thumb": "media/kyoto/thumb/a736dc30d8e466fda71c7a02.webp",
+          "hd": "media/kyoto/hd/a736dc30d8e466fda71c7a02.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "5747a91c51f76805",
+          "alt": {
+            "en": "A cyclist in a straw hat follows a black taxi through a narrow street crowded with pedestrians.",
+            "zh": "戴斗笠的骑车人跟在黑色出租车后，穿过行人密集的窄街。"
+          },
+          "small": "media/kyoto/small/1bb4f862bd1e215d0d84b443.webp",
+          "thumb": "media/kyoto/thumb/1bb4f862bd1e215d0d84b443.webp",
+          "hd": "media/kyoto/hd/1bb4f862bd1e215d0d84b443.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "aec36b953b47a293",
+          "alt": {
+            "en": "Three tiers of red eaves form nested triangles edged with dark roof tiles.",
+            "zh": "仰望三层红色屋檐，深色瓦片勾勒出层层相套的三角形。"
+          },
+          "small": "media/kyoto/small/b90122de825ca209d7e84ae1.webp",
+          "thumb": "media/kyoto/thumb/b90122de825ca209d7e84ae1.webp",
+          "hd": "media/kyoto/hd/b90122de825ca209d7e84ae1.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "0f4070a50e3b9cd7",
+          "alt": {
+            "en": "A red temple gate overlooks a tiled roofscape, with the city and hazy mountains beyond.",
+            "zh": "朱红色寺门旁，灰瓦屋顶向山下铺开，远处是城市和朦胧的山峦。"
+          },
+          "small": "media/kyoto/small/76806ae73cc5d08c07cf0b23.webp",
+          "thumb": "media/kyoto/thumb/76806ae73cc5d08c07cf0b23.webp",
+          "hd": "media/kyoto/hd/76806ae73cc5d08c07cf0b23.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "debed6658478ee97",
+          "alt": {
+            "en": "A runner pulls a red rickshaw down a stone street with a five-story pagoda rising behind.",
+            "zh": "车夫拉着红色人力车沿石板街走来，身后是高耸的五重塔。"
+          },
+          "small": "media/kyoto/small/00816501eb7283a35d02e906.webp",
+          "thumb": "media/kyoto/thumb/00816501eb7283a35d02e906.webp",
+          "hd": "media/kyoto/hd/00816501eb7283a35d02e906.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "2f446f692e660891",
+          "alt": {
+            "en": "Rows of glowing lanterns flank a long stone staircase beneath a canopy of trees.",
+            "zh": "林荫下，石阶沿山势向上延伸，两侧的灯笼泛着暖光。"
+          },
+          "small": "media/kyoto/small/e042b0d591e1a6814c1836e6.webp",
+          "thumb": "media/kyoto/thumb/e042b0d591e1a6814c1836e6.webp",
+          "hd": "media/kyoto/hd/e042b0d591e1a6814c1836e6.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "f0ac17ce6ecd26b9",
+          "alt": {
+            "en": "Looking down a wooded stairway past a glowing lantern and a red handrail.",
+            "zh": "从高处俯看林间石阶，一盏灯笼近在眼前，红色扶手顺着台阶向下延伸。"
+          },
+          "small": "media/kyoto/small/7d2e4d9d50c23271d38917ca.webp",
+          "thumb": "media/kyoto/thumb/7d2e4d9d50c23271d38917ca.webp",
+          "hd": "media/kyoto/hd/7d2e4d9d50c23271d38917ca.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "9b195964cf6b062a",
+          "alt": {
+            "en": "A hand holds a paper fortune slip just above the dark, reflective water.",
+            "zh": "一只手捏着水占签纸的一角，下方的水面映着灯光。"
+          },
+          "small": "media/kyoto/small/392fd4e40e100f78aa107217.webp",
+          "thumb": "media/kyoto/thumb/392fd4e40e100f78aa107217.webp",
+          "hd": "media/kyoto/hd/392fd4e40e100f78aa107217.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "7910e753e2314971",
+          "alt": {
+            "en": "Golden lantern light pools on rough stone steps climbing into the darkness.",
+            "zh": "两排灯笼将金色的光洒在凹凸不平的石阶上，阶梯伸向夜色深处。"
+          },
+          "small": "media/kyoto/small/2ef0b597123b05ade0c2003d.webp",
+          "thumb": "media/kyoto/thumb/2ef0b597123b05ade0c2003d.webp",
+          "hd": "media/kyoto/hd/2ef0b597123b05ade0c2003d.webp",
+          "width": 2560,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "kobe",
+      "name": {
+        "en": "Kobe",
+        "zh": "神户"
+      },
+      "country": {
+        "en": "Japan",
+        "zh": "日本"
+      },
+      "lat": 34.6901,
+      "lon": 135.1955,
+      "photos": [
+        {
+          "id": "c7ee22219010a15f",
+          "alt": {
+            "en": "Vermilion torii gates frame the steps and hanging bell of a small shrine.",
+            "zh": "一排朱红色鸟居尽头，几级石阶通向挂着铃铛的小神社。"
+          },
+          "small": "media/kobe/small/ddb86a274365634dea1803d4.webp",
+          "thumb": "media/kobe/thumb/ddb86a274365634dea1803d4.webp",
+          "hd": "media/kobe/hd/ddb86a274365634dea1803d4.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "8a70a2b4dd5ba593",
+          "alt": {
+            "en": "Visitors pass beneath a broad red torii gate with a wooded hillside and high-rises behind it.",
+            "zh": "人们从宽大的红色鸟居下走过，神社后方可见林木茂盛的山坡和高楼。"
+          },
+          "small": "media/kobe/small/6e452376bd007d141e4ac763.webp",
+          "thumb": "media/kobe/thumb/6e452376bd007d141e4ac763.webp",
+          "hd": "media/kobe/hd/6e452376bd007d141e4ac763.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5a1386c378c0e29f",
+          "alt": {
+            "en": "A wooden sign welcomes visitors in several languages below elevated roadways.",
+            "zh": "高架桥下的木牌用多种语言写着欢迎词。"
+          },
+          "small": "media/kobe/small/8da4c46f5fd939fa6391dc7f.webp",
+          "thumb": "media/kobe/thumb/8da4c46f5fd939fa6391dc7f.webp",
+          "hd": "media/kobe/hd/8da4c46f5fd939fa6391dc7f.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "7d529d61caa064a5",
+          "alt": {
+            "en": "A red hourglass-shaped lattice tower stands at the end of a quiet road under a clear sky.",
+            "zh": "晴空下，安静的道路尽头耸立着一座沙漏形的红色钢架塔。"
+          },
+          "small": "media/kobe/small/a8a211ac0946c8ae4f65663e.webp",
+          "thumb": "media/kobe/thumb/a8a211ac0946c8ae4f65663e.webp",
+          "hd": "media/kobe/hd/a8a211ac0946c8ae4f65663e.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "74ee040f6339a860",
+          "alt": {
+            "en": "Palm trees line the waterfront with cranes, a white terraced building and a Ferris wheel beyond.",
+            "zh": "海滨的棕榈树后方，可见起重机、白色阶梯状建筑和摩天轮。"
+          },
+          "small": "media/kobe/small/1061c23bb686f237b9c9cf0c.webp",
+          "thumb": "media/kobe/thumb/1061c23bb686f237b9c9cf0c.webp",
+          "hd": "media/kobe/hd/1061c23bb686f237b9c9cf0c.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5dd2b62bf2b56538",
+          "alt": {
+            "en": "A covered walkway leads toward a red tower beside a white, sail-like roof.",
+            "zh": "长廊向远处的红塔延伸，右侧建筑的白色屋顶如同扬起的船帆。"
+          },
+          "small": "media/kobe/small/5b8c735c961d56c58e3e7da8.webp",
+          "thumb": "media/kobe/thumb/5b8c735c961d56c58e3e7da8.webp",
+          "hd": "media/kobe/hd/5b8c735c961d56c58e3e7da8.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "0f8170cf92b1ef23",
+          "alt": {
+            "en": "A hillside view over treetops and densely packed buildings toward the harbor.",
+            "zh": "从山坡上越过树梢和密集的楼群，可以望见远处的港湾。"
+          },
+          "small": "media/kobe/small/2e89332163af32d2526dec62.webp",
+          "thumb": "media/kobe/thumb/2e89332163af32d2526dec62.webp",
+          "hd": "media/kobe/hd/2e89332163af32d2526dec62.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "9c23e9658076c370",
+          "alt": {
+            "en": "A car rounds a bend below a lookout as the city turns purple at dusk.",
+            "zh": "紫色暮光笼罩城市，一辆车沿观景平台下方的弯道驶去。"
+          },
+          "small": "media/kobe/small/fe50e9cae1257daf1891bdad.webp",
+          "thumb": "media/kobe/thumb/fe50e9cae1257daf1891bdad.webp",
+          "hd": "media/kobe/hd/fe50e9cae1257daf1891bdad.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "db16dbbf39912044",
+          "alt": {
+            "en": "Headlights light up a wooded hillside road with the city glittering in the distance.",
+            "zh": "车灯照亮树木掩映的山路，远处的城市灯光在夜色中闪烁。"
+          },
+          "small": "media/kobe/small/eae8aca0e4b1b436972cfa5f.webp",
+          "thumb": "media/kobe/thumb/eae8aca0e4b1b436972cfa5f.webp",
+          "hd": "media/kobe/hd/eae8aca0e4b1b436972cfa5f.webp",
+          "width": 1709,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "id": "melbourne",
+      "name": {
+        "en": "Melbourne",
+        "zh": "墨尔本"
+      },
+      "country": {
+        "en": "Australia",
+        "zh": "澳大利亚"
+      },
+      "lat": -37.8136,
+      "lon": 144.9631,
+      "photos": [
+        {
+          "id": "ee7b809e7b223746",
+          "alt": {
+            "en": "Amber streetlights trace a bend in the river beneath a skyline of towers and low clouds.",
+            "zh": "低云笼罩高楼，琥珀色的路灯勾勒出河道的弧线。"
+          },
+          "small": "media/melbourne/small/79801b926bd8cf8d17751a5d.webp",
+          "thumb": "media/melbourne/thumb/79801b926bd8cf8d17751a5d.webp",
+          "hd": "media/melbourne/hd/79801b926bd8cf8d17751a5d.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "c093a980e69529ed",
+          "alt": {
+            "en": "A person in a red floral shirt and white cap stands on the lawn facing a domed building.",
+            "zh": "一位身穿红色花衬衫、头戴白帽的人站在草坪上，面向树后的穹顶建筑。"
+          },
+          "small": "media/melbourne/small/f9b8604608576956d5796c4e.webp",
+          "thumb": "media/melbourne/thumb/f9b8604608576956d5796c4e.webp",
+          "hd": "media/melbourne/hd/f9b8604608576956d5796c4e.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "0197e24d91df420e",
+          "alt": {
+            "en": "A man in a red floral shirt leans against a stone pillar beside a vaulted walkway.",
+            "zh": "身穿红色花衬衫的男子靠在石柱上，身旁是拱顶长廊。"
+          },
+          "small": "media/melbourne/small/1ff6dbffaa96318a3ed1cf0b.webp",
+          "thumb": "media/melbourne/thumb/1ff6dbffaa96318a3ed1cf0b.webp",
+          "hd": "media/melbourne/hd/1ff6dbffaa96318a3ed1cf0b.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5e4338fea9e465ec",
+          "alt": {
+            "en": "The limestone stacks of the Twelve Apostles rise from white surf along a line of coastal cliffs.",
+            "zh": "十二门徒岩的石灰岩柱从白浪中耸起，沿海岸峭壁一字排开。"
+          },
+          "small": "media/melbourne/small/ee4ea03ae78119c64219bbd8.webp",
+          "thumb": "media/melbourne/thumb/ee4ea03ae78119c64219bbd8.webp",
+          "hd": "media/melbourne/hd/ee4ea03ae78119c64219bbd8.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "2513f686983be174",
+          "alt": {
+            "en": "A cliff-top path leads to a narrow lookout above a sandy cove and sea stacks.",
+            "zh": "崖顶小径通向狭长的观景台，下方的沙湾里矗立着几座海蚀柱。"
+          },
+          "small": "media/melbourne/small/9be6084cdb9308d673b8171d.webp",
+          "thumb": "media/melbourne/thumb/9be6084cdb9308d673b8171d.webp",
+          "hd": "media/melbourne/hd/9be6084cdb9308d673b8171d.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "a53a7363ea416c13",
+          "alt": {
+            "en": "Seen from directly above, white foam spreads across smooth golden sand.",
+            "zh": "垂直俯瞰，层层白色浪花铺上平滑的金色沙滩。"
+          },
+          "small": "media/melbourne/small/b4167fcdb5dc23dec2e155a5.webp",
+          "thumb": "media/melbourne/thumb/b4167fcdb5dc23dec2e155a5.webp",
+          "hd": "media/melbourne/hd/b4167fcdb5dc23dec2e155a5.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "19928098922e4d34",
+          "alt": {
+            "en": "Turquoise water swirls around the hollowed base of a sea stack beneath layered cliffs.",
+            "zh": "层叠的海崖前，碧绿海水绕着底部被掏空的岩柱翻涌。"
+          },
+          "small": "media/melbourne/small/79389d4125bf57edd96833e8.webp",
+          "thumb": "media/melbourne/thumb/79389d4125bf57edd96833e8.webp",
+          "hd": "media/melbourne/hd/79389d4125bf57edd96833e8.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "8dcc524defddc60d",
+          "alt": {
+            "en": "A narrow wall of rock stands offshore in a turquoise cove enclosed by scalloped cliffs.",
+            "zh": "弧形峭壁环抱着碧绿的海湾，一道狭长的岩墙孤立在水中。"
+          },
+          "small": "media/melbourne/small/746e6ef77d1cb2263f29a8bc.webp",
+          "thumb": "media/melbourne/thumb/746e6ef77d1cb2263f29a8bc.webp",
+          "hd": "media/melbourne/hd/746e6ef77d1cb2263f29a8bc.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "ab7d6a5a8ed25773",
+          "alt": {
+            "en": "Waves break against a long rock formation striped with ochre and gray layers.",
+            "zh": "海浪拍打着狭长的岩壁，赭色和灰色的岩层清晰可见。"
+          },
+          "small": "media/melbourne/small/33e3c32c8cf0f0e9a72fe28c.webp",
+          "thumb": "media/melbourne/thumb/33e3c32c8cf0f0e9a72fe28c.webp",
+          "hd": "media/melbourne/hd/33e3c32c8cf0f0e9a72fe28c.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "ddc7f6dfef98551e",
+          "alt": {
+            "en": "A seaside town borders a long crescent of sand under a clear blue sky.",
+            "zh": "晴朗的蓝天下，海边小镇紧邻一道新月形的长沙滩。"
+          },
+          "small": "media/melbourne/small/125e686a850305e2c2659e45.webp",
+          "thumb": "media/melbourne/thumb/125e686a850305e2c2659e45.webp",
+          "hd": "media/melbourne/hd/125e686a850305e2c2659e45.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "556776ca2ae1b317",
+          "alt": {
+            "en": "Lines of surf curve along a beach between turquoise water and houses at the foot of rolling hills.",
+            "zh": "白浪沿海滩划出弧线，一侧是碧绿的海水，另一侧是起伏山丘脚下的房屋。"
+          },
+          "small": "media/melbourne/small/af3a59b377a6e22fc6139206.webp",
+          "thumb": "media/melbourne/thumb/af3a59b377a6e22fc6139206.webp",
+          "hd": "media/melbourne/hd/af3a59b377a6e22fc6139206.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "d0115af6499e6844",
+          "alt": {
+            "en": "Parallel bands of white surf cross emerald shallows beside a strip of sunlit sand.",
+            "zh": "阳光照亮一带沙滩，翠绿色浅海中浮着几道平行的白浪。"
+          },
+          "small": "media/melbourne/small/7ce4b07d2d82fd748ab37980.webp",
+          "thumb": "media/melbourne/thumb/7ce4b07d2d82fd748ab37980.webp",
+          "hd": "media/melbourne/hd/7ce4b07d2d82fd748ab37980.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "34745bd31bd083c8",
+          "alt": {
+            "en": "Two breakwaters shelter a small harbor beside curved bands of blue and green water.",
+            "zh": "两道防波堤环抱着小港湾，港外的海水呈现蓝绿相间的弧形条带。"
+          },
+          "small": "media/melbourne/small/fd7cea2793e4426152f64533.webp",
+          "thumb": "media/melbourne/thumb/fd7cea2793e4426152f64533.webp",
+          "hd": "media/melbourne/hd/fd7cea2793e4426152f64533.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "58e215b0bb8a4428",
+          "alt": {
+            "en": "A man in red sunglasses casts a long shadow on a broad beach backed by hills.",
+            "zh": "戴红色墨镜的男子站在开阔的沙滩上，身旁拖着长长的影子，远处群山起伏。"
+          },
+          "small": "media/melbourne/small/cecb2428a0162510a3ab0202.webp",
+          "thumb": "media/melbourne/thumb/cecb2428a0162510a3ab0202.webp",
+          "hd": "media/melbourne/hd/cecb2428a0162510a3ab0202.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "c2024cfa488e4a30",
+          "alt": {
+            "en": "A coastal road winds through wooded hills above a rocky shore fringed with white waves.",
+            "zh": "沿海公路蜿蜒穿过林木覆盖的山坡，山脚的礁石边泛起白浪。"
+          },
+          "small": "media/melbourne/small/be1bbe0a90f5b53ea1919d49.webp",
+          "thumb": "media/melbourne/thumb/be1bbe0a90f5b53ea1919d49.webp",
+          "hd": "media/melbourne/hd/be1bbe0a90f5b53ea1919d49.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "69e053d2b32b7089",
+          "alt": {
+            "en": "An overhead view of waves breaking where a steep green slope meets a rocky shoreline.",
+            "zh": "从空中俯瞰，陡峭的绿色山坡下，海浪拍碎在岩石密布的岸边。"
+          },
+          "small": "media/melbourne/small/6c9ee2ffbfc212cd61adc8b9.webp",
+          "thumb": "media/melbourne/thumb/6c9ee2ffbfc212cd61adc8b9.webp",
+          "hd": "media/melbourne/hd/6c9ee2ffbfc212cd61adc8b9.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5142110d89ca3eb8",
+          "alt": {
+            "en": "Glass towers reflect the pink evening sky as office lights come on between them.",
+            "zh": "玻璃幕墙映出粉色晚霞，楼宇间亮起一排排办公灯光。"
+          },
+          "small": "media/melbourne/small/e76a153231e7724f1fa4e616.webp",
+          "thumb": "media/melbourne/thumb/e76a153231e7724f1fa4e616.webp",
+          "hd": "media/melbourne/hd/e76a153231e7724f1fa4e616.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "32ada3aec7fe26f2",
+          "alt": {
+            "en": "Evening light catches a tall rounded glass tower on the right of a dense skyline.",
+            "zh": "暮色中的高楼紧密排列，右侧一栋圆角玻璃塔楼映着余晖。"
+          },
+          "small": "media/melbourne/small/c98f73cf979bc06223c320c2.webp",
+          "thumb": "media/melbourne/thumb/c98f73cf979bc06223c320c2.webp",
+          "hd": "media/melbourne/hd/c98f73cf979bc06223c320c2.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "de1d255c300b7bbc",
+          "alt": {
+            "en": "A grid of orange-lit roads spreads from downtown towers to the horizon at night.",
+            "zh": "俯瞰夜晚的城市，橙色灯光织成的路网从市中心的高楼延伸到天际。"
+          },
+          "small": "media/melbourne/small/0e054d6a0c366da7a41dc0e5.webp",
+          "thumb": "media/melbourne/thumb/0e054d6a0c366da7a41dc0e5.webp",
+          "hd": "media/melbourne/hd/0e054d6a0c366da7a41dc0e5.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "9877adf4bfbe8ded",
+          "alt": {
+            "en": "A bright line of downtown towers rises beyond low, dark residential rooftops.",
+            "zh": "低矮而昏暗的住宅屋顶后方，市中心的高楼连成一道明亮的天际线。"
+          },
+          "small": "media/melbourne/small/36f2b2303b1cb24533ddf9b1.webp",
+          "thumb": "media/melbourne/thumb/36f2b2303b1cb24533ddf9b1.webp",
+          "hd": "media/melbourne/hd/36f2b2303b1cb24533ddf9b1.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "4d1caa7654fd183d",
+          "alt": {
+            "en": "A painted Chinatown arch spans a narrow street lined with brick buildings.",
+            "zh": "彩绘的唐人街牌楼横跨小街，两侧是砖砌的老楼。"
+          },
+          "small": "media/melbourne/small/eb9bb95dddb40cc63972e62d.webp",
+          "thumb": "media/melbourne/thumb/eb9bb95dddb40cc63972e62d.webp",
+          "hd": "media/melbourne/hd/eb9bb95dddb40cc63972e62d.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "48c1ef9ec5320c30",
+          "alt": {
+            "en": "A cyclist rides past a red convertible in slow traffic.",
+            "zh": "一名骑车人从车流中的红色敞篷跑车旁经过。"
+          },
+          "small": "media/melbourne/small/ce98eb1090adfc2a0e365f76.webp",
+          "thumb": "media/melbourne/thumb/ce98eb1090adfc2a0e365f76.webp",
+          "hd": "media/melbourne/hd/ce98eb1090adfc2a0e365f76.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "a78faca2690de820",
+          "alt": {
+            "en": "Light streams through the glass roof onto the checkerboard floor of a shopping arcade.",
+            "zh": "阳光穿过玻璃顶棚，照在商场长廊的棋盘格地砖上。"
+          },
+          "small": "media/melbourne/small/33cecbf78abc187c500498c8.webp",
+          "thumb": "media/melbourne/thumb/33cecbf78abc187c500498c8.webp",
+          "hd": "media/melbourne/hd/33cecbf78abc187c500498c8.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "7de3d46e232edfd9",
+          "alt": {
+            "en": "A painted portrait overlooks café tables in the shade of a crowded lane.",
+            "zh": "窄巷里挤满了人，阴影中的咖啡桌旁挂着一幅鲜艳的肖像画。"
+          },
+          "small": "media/melbourne/small/81d72bce22f275edc8dcf873.webp",
+          "thumb": "media/melbourne/thumb/81d72bce22f275edc8dcf873.webp",
+          "hd": "media/melbourne/hd/81d72bce22f275edc8dcf873.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "c8e5f0536dea967b",
+          "alt": {
+            "en": "Two women sit at a café table with a single red flower between them.",
+            "zh": "两位女士在咖啡馆相对而坐，桌上的小花瓶里插着一枝红花。"
+          },
+          "small": "media/melbourne/small/7e17f6865c9a44cb10f276f0.webp",
+          "thumb": "media/melbourne/thumb/7e17f6865c9a44cb10f276f0.webp",
+          "hd": "media/melbourne/hd/7e17f6865c9a44cb10f276f0.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "cadcac776ebb4649",
+          "alt": {
+            "en": "A shopper walks beneath the gold lettering over the entrance to the Block Arcade.",
+            "zh": "一名行人走过布洛克拱廊入口，头顶是金色的招牌。"
+          },
+          "small": "media/melbourne/small/d1d71d6b3890c79906c3211e.webp",
+          "thumb": "media/melbourne/thumb/d1d71d6b3890c79906c3211e.webp",
+          "hd": "media/melbourne/hd/d1d71d6b3890c79906c3211e.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "a4bd19605953cae6",
+          "alt": {
+            "en": "Looking straight up between towers, a strip of white sky cuts across dark façades.",
+            "zh": "从楼群间仰望，一道白色天空切开深色的建筑立面。"
+          },
+          "small": "media/melbourne/small/37750b1837b617766d3457d7.webp",
+          "thumb": "media/melbourne/thumb/37750b1837b617766d3457d7.webp",
+          "hd": "media/melbourne/hd/37750b1837b617766d3457d7.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "6a55d77492823060",
+          "alt": {
+            "en": "A red tram passes behind tall sunflowers on a rain-darkened street.",
+            "zh": "雨后的街道上，一辆红色电车从高高的向日葵后驶过。"
+          },
+          "small": "media/melbourne/small/8310780d7706eddd20212e47.webp",
+          "thumb": "media/melbourne/thumb/8310780d7706eddd20212e47.webp",
+          "hd": "media/melbourne/hd/8310780d7706eddd20212e47.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "f8a0feb3e9748278",
+          "alt": {
+            "en": "A tram and its red reflections follow the wet rails around a bend.",
+            "zh": "电车沿湿漉漉的弯道驶去，轨道旁映着红光。"
+          },
+          "small": "media/melbourne/small/fd57eb2407326ba102a857b5.webp",
+          "thumb": "media/melbourne/thumb/fd57eb2407326ba102a857b5.webp",
+          "hd": "media/melbourne/hd/fd57eb2407326ba102a857b5.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "8cab17f187374119",
+          "alt": {
+            "en": "Passengers step off a green tram onto a platform streaked with reflected light.",
+            "zh": "乘客从绿色电车上走下，站台上倒映着一道道灯光。"
+          },
+          "small": "media/melbourne/small/93943be96c85f690ad85368c.webp",
+          "thumb": "media/melbourne/thumb/93943be96c85f690ad85368c.webp",
+          "hd": "media/melbourne/hd/93943be96c85f690ad85368c.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "b8e31ed97f6a5642",
+          "alt": {
+            "en": "A pair of glasses and red lips cover the doors of an orange tram as passengers board.",
+            "zh": "乘客登上橙色电车，车门旁印着一张戴眼镜、涂红唇的脸。"
+          },
+          "small": "media/melbourne/small/853f20fa9be2bc27e253a891.webp",
+          "thumb": "media/melbourne/thumb/853f20fa9be2bc27e253a891.webp",
+          "hd": "media/melbourne/hd/853f20fa9be2bc27e253a891.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "201d436c2c0ccf26",
+          "alt": {
+            "en": "Three pedestrians wait at the curb opposite a glass building.",
+            "zh": "三名行人在路边等候，对街大楼的玻璃幕墙映着街景。"
+          },
+          "small": "media/melbourne/small/d9403ff8ab276c74da9baf11.webp",
+          "thumb": "media/melbourne/thumb/d9403ff8ab276c74da9baf11.webp",
+          "hd": "media/melbourne/hd/d9403ff8ab276c74da9baf11.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "7c76209acedfef00",
+          "alt": {
+            "en": "A customer sits at a long amber-lit counter in a tall white atrium.",
+            "zh": "白色挑高的中庭里，一位顾客坐在亮着暖光的长柜台前。"
+          },
+          "small": "media/melbourne/small/1712a14dc160bc4476d54d8e.webp",
+          "thumb": "media/melbourne/thumb/1712a14dc160bc4476d54d8e.webp",
+          "hd": "media/melbourne/hd/1712a14dc160bc4476d54d8e.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "279ee04323494540",
+          "alt": {
+            "en": "A wooden clock stands between ornate white columns above a carved balustrade.",
+            "zh": "雕花栏杆上方，一座木壳钟立在白色立柱之间。"
+          },
+          "small": "media/melbourne/small/5b330713132885ac1539a6ba.webp",
+          "thumb": "media/melbourne/thumb/5b330713132885ac1539a6ba.webp",
+          "hd": "media/melbourne/hd/5b330713132885ac1539a6ba.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "d679cef2f9a54fe4",
+          "alt": {
+            "en": "Red flowers fill the foreground beneath a tiered stone fountain.",
+            "zh": "红花掩映着一座层层叠起的石雕喷泉。"
+          },
+          "small": "media/melbourne/small/6a6f8f2fc0f21da54b524553.webp",
+          "thumb": "media/melbourne/thumb/6a6f8f2fc0f21da54b524553.webp",
+          "hd": "media/melbourne/hd/6a6f8f2fc0f21da54b524553.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "e300b1b7f05239a5",
+          "alt": {
+            "en": "People rest beneath a large tree by the water while birds gather on the grass.",
+            "zh": "人们在水边的大树下歇息，几只鸟在草地上觅食。"
+          },
+          "small": "media/melbourne/small/6e5cd82d7ba859fe75849f5e.webp",
+          "thumb": "media/melbourne/thumb/6e5cd82d7ba859fe75849f5e.webp",
+          "hd": "media/melbourne/hd/6e5cd82d7ba859fe75849f5e.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "a6bd9e71502db10f",
+          "alt": {
+            "en": "Overhanging branches frame a fountain and the long pale façade of an exhibition hall.",
+            "zh": "透过下垂的树枝，可以看到喷泉和展览馆浅色的长墙。"
+          },
+          "small": "media/melbourne/small/68a829cf8044d8188d4fc8f7.webp",
+          "thumb": "media/melbourne/thumb/68a829cf8044d8188d4fc8f7.webp",
+          "hd": "media/melbourne/hd/68a829cf8044d8188d4fc8f7.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "56c19dbe2baf3074",
+          "alt": {
+            "en": "Visitors lean over glowing displays in a dim gallery lined with animal specimens.",
+            "zh": "展厅两侧陈列着动物标本，参观者俯身查看发光的展台。"
+          },
+          "small": "media/melbourne/small/41da1138d8922ec9907eb733.webp",
+          "thumb": "media/melbourne/thumb/41da1138d8922ec9907eb733.webp",
+          "hd": "media/melbourne/hd/41da1138d8922ec9907eb733.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "0b20d82b4a392de1",
+          "alt": {
+            "en": "Orange lettering glows beside sweeping red and ochre curves in a dark gallery.",
+            "zh": "昏暗的展厅里，橙色文字在红色和赭色的曲线旁发亮。"
+          },
+          "small": "media/melbourne/small/d86333bc21f99530f40dc251.webp",
+          "thumb": "media/melbourne/thumb/d86333bc21f99530f40dc251.webp",
+          "hd": "media/melbourne/hd/d86333bc21f99530f40dc251.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "4e055af38a421a6c",
+          "alt": {
+            "en": "The words “The Melbourne Story” appear in orange beneath a cluster of gold lettering.",
+            "zh": "密集的金色文字下方，橙色的展名写着“墨尔本的故事”。"
+          },
+          "small": "media/melbourne/small/59fb4938f5eefc89cb6db04d.webp",
+          "thumb": "media/melbourne/thumb/59fb4938f5eefc89cb6db04d.webp",
+          "hd": "media/melbourne/hd/59fb4938f5eefc89cb6db04d.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "ddcd4e01b2df210e",
+          "alt": {
+            "en": "Spotlights pick out the horns and broad frill of a dinosaur skeleton.",
+            "zh": "聚光灯照亮恐龙骨架的尖角和宽大的颈盾。"
+          },
+          "small": "media/melbourne/small/fe4580989a1c56f0d0c552a3.webp",
+          "thumb": "media/melbourne/thumb/fe4580989a1c56f0d0c552a3.webp",
+          "hd": "media/melbourne/hd/fe4580989a1c56f0d0c552a3.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "bef94e00b9eacf72",
+          "alt": {
+            "en": "Sunlight falls across a row of pointed stone arches leading to a courtyard.",
+            "zh": "阳光穿过一重重尖拱，石廊尽头通向庭院。"
+          },
+          "small": "media/melbourne/small/91ca56b518a25c99138112f5.webp",
+          "thumb": "media/melbourne/thumb/91ca56b518a25c99138112f5.webp",
+          "hd": "media/melbourne/hd/91ca56b518a25c99138112f5.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "35b072e31ab72861",
+          "alt": {
+            "en": "A tree-lined entrance to the University of Melbourne bears the words “Welcome” and “Wominjeka”.",
+            "zh": "墨尔本大学入口两旁绿树成荫，横梁上写着“Welcome”和“Wominjeka”。"
+          },
+          "small": "media/melbourne/small/f4a27b4a3e6781e6f995d31f.webp",
+          "thumb": "media/melbourne/thumb/f4a27b4a3e6781e6f995d31f.webp",
+          "hd": "media/melbourne/hd/f4a27b4a3e6781e6f995d31f.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "e5875f8a25c550aa",
+          "alt": {
+            "en": "A station clock tower rises at the end of a shop-lined street.",
+            "zh": "商店林立的街道尽头，车站的钟楼高高耸起。"
+          },
+          "small": "media/melbourne/small/b828b865ec923c28688a4400.webp",
+          "thumb": "media/melbourne/thumb/b828b865ec923c28688a4400.webp",
+          "hd": "media/melbourne/hd/b828b865ec923c28688a4400.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "d6563fe432f888fa",
+          "alt": {
+            "en": "Two people wait beside a tram stop poster showing a volunteer in an orange hard hat.",
+            "zh": "两名行人在电车站等候，身旁海报上的志愿者戴着橙色安全帽。"
+          },
+          "small": "media/melbourne/small/3bedfc15c02b6848daccdefb.webp",
+          "thumb": "media/melbourne/thumb/3bedfc15c02b6848daccdefb.webp",
+          "hd": "media/melbourne/hd/3bedfc15c02b6848daccdefb.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "b647ab115c72a9a7",
+          "alt": {
+            "en": "A green tram crosses in front of the dome of Flinders Street Station.",
+            "zh": "绿色电车驶过弗林德斯街车站的圆顶大厅前。"
+          },
+          "small": "media/melbourne/small/69c646f7bcfa1a59c88e21aa.webp",
+          "thumb": "media/melbourne/thumb/69c646f7bcfa1a59c88e21aa.webp",
+          "hd": "media/melbourne/hd/69c646f7bcfa1a59c88e21aa.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "810a9a4b5615bd59",
+          "alt": {
+            "en": "A mural of a heart in bare tree branches fills the wall at the end of a graffiti-covered lane.",
+            "zh": "涂鸦密布的窄巷尽头，墙上画着一颗被光秃枝桠托起的心。"
+          },
+          "small": "media/melbourne/small/d9aae54941d3303d04cb3087.webp",
+          "thumb": "media/melbourne/thumb/d9aae54941d3303d04cb3087.webp",
+          "hd": "media/melbourne/hd/d9aae54941d3303d04cb3087.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "887c7fe3a6957181",
+          "alt": {
+            "en": "Lamps trace a seaside footpath toward the city skyline at night.",
+            "zh": "夜色中，路灯沿海边步道一路延伸到远处的城市天际线。"
+          },
+          "small": "media/melbourne/small/2df120221e4abbc9cc25d58e.webp",
+          "thumb": "media/melbourne/thumb/2df120221e4abbc9cc25d58e.webp",
+          "hd": "media/melbourne/hd/2df120221e4abbc9cc25d58e.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "c025337f5d82dc35",
+          "alt": {
+            "en": "A lit metal gate marks the entrance to a marina full of sailboat masts.",
+            "zh": "码头的金属门亮着灯，门后竖着一片帆船桅杆。"
+          },
+          "small": "media/melbourne/small/48ddcd760f7fa1ba9a16d375.webp",
+          "thumb": "media/melbourne/thumb/48ddcd760f7fa1ba9a16d375.webp",
+          "hd": "media/melbourne/hd/48ddcd760f7fa1ba9a16d375.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "a669c952188e7bd1",
+          "alt": {
+            "en": "A man in sunglasses and a grey cardigan stands at a lookout above offshore rock stacks.",
+            "zh": "一名戴墨镜、穿灰色开衫的男子站在观景台上，身后是海中的岩柱。"
+          },
+          "small": "media/melbourne/small/054c4a8ae20c35871ae5f2df.webp",
+          "thumb": "media/melbourne/thumb/054c4a8ae20c35871ae5f2df.webp",
+          "hd": "media/melbourne/hd/054c4a8ae20c35871ae5f2df.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "bc705a0437b3eea5",
+          "alt": {
+            "en": "White surf surrounds limestone stacks beside the cliffs of the Twelve Apostles.",
+            "zh": "白浪围绕着十二使徒岩的石灰岩柱，海崖向远处延伸。"
+          },
+          "small": "media/melbourne/small/ff705ae7f9cd6b48eb0fcddd.webp",
+          "thumb": "media/melbourne/thumb/ff705ae7f9cd6b48eb0fcddd.webp",
+          "hd": "media/melbourne/hd/ff705ae7f9cd6b48eb0fcddd.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "aaa1d98e1e6d4563",
+          "alt": {
+            "en": "A blue-necked peacock walks past a parked car in dappled shade.",
+            "zh": "蓝颈孔雀踩着斑驳的树影，从停靠的汽车旁走过。"
+          },
+          "small": "media/melbourne/small/2be25fadaa6aedc62da630ff.webp",
+          "thumb": "media/melbourne/thumb/2be25fadaa6aedc62da630ff.webp",
+          "hd": "media/melbourne/hd/2be25fadaa6aedc62da630ff.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5fece36d8caa1629",
+          "alt": {
+            "en": "Two small figures walk along a wide beach beneath rolling green hills.",
+            "zh": "起伏的青山下，两个人沿开阔的沙滩漫步。"
+          },
+          "small": "media/melbourne/small/c8cbd16e5221496fa0b59240.webp",
+          "thumb": "media/melbourne/thumb/c8cbd16e5221496fa0b59240.webp",
+          "hd": "media/melbourne/hd/c8cbd16e5221496fa0b59240.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "f88097dc845180d6",
+          "alt": {
+            "en": "Sunbathers lie on towels at the foot of a sandy dune.",
+            "zh": "几位游客在沙丘脚下铺开浴巾，躺着晒太阳。"
+          },
+          "small": "media/melbourne/small/eae367cb49223e1baac61462.webp",
+          "thumb": "media/melbourne/thumb/eae367cb49223e1baac61462.webp",
+          "hd": "media/melbourne/hd/eae367cb49223e1baac61462.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "b4fd3c0be09a75a1",
+          "alt": {
+            "en": "A lone walker crosses sunlit grass beneath a broad, flat-topped tree.",
+            "zh": "一名行人穿过阳光下的草地，身后是一棵树冠宽阔的大树。"
+          },
+          "small": "media/melbourne/small/5cb7dd061b7d2320bcb5c041.webp",
+          "thumb": "media/melbourne/thumb/5cb7dd061b7d2320bcb5c041.webp",
+          "hd": "media/melbourne/hd/5cb7dd061b7d2320bcb5c041.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "23585031bc83fac2",
+          "alt": {
+            "en": "Waves break along a rocky coast below green headlands.",
+            "zh": "海浪拍打着绿意覆盖的岬角下方的礁石。"
+          },
+          "small": "media/melbourne/small/92651a3a9395b9ee5dc02bb6.webp",
+          "thumb": "media/melbourne/thumb/92651a3a9395b9ee5dc02bb6.webp",
+          "hd": "media/melbourne/hd/92651a3a9395b9ee5dc02bb6.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "2ce1e7b82aeb9239",
+          "alt": {
+            "en": "A timber arch bearing the name Great Ocean Road spans a sunlit bend.",
+            "zh": "写着“大洋路”的木拱门横跨道路，转弯处洒满阳光。"
+          },
+          "small": "media/melbourne/small/47fa85e27be3f8a468379ddd.webp",
+          "thumb": "media/melbourne/thumb/47fa85e27be3f8a468379ddd.webp",
+          "hd": "media/melbourne/hd/47fa85e27be3f8a468379ddd.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "6dd7a4cef0889758",
+          "alt": {
+            "en": "A person in a checked jacket sits facing white birds scattered across a blue lake.",
+            "zh": "一名穿格子外套的人独坐湖边，蓝色湖面上散布着白鸟。"
+          },
+          "small": "media/melbourne/small/8291a46d3ee18b41c56490c8.webp",
+          "thumb": "media/melbourne/thumb/8291a46d3ee18b41c56490c8.webp",
+          "hd": "media/melbourne/hd/8291a46d3ee18b41c56490c8.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "09ecf56c6a0c0e0e",
+          "alt": {
+            "en": "A strip of sunlit skyline appears between dark reflections in window glass.",
+            "zh": "车窗上叠着深色倒影，透出一排被阳光照亮的楼宇。"
+          },
+          "small": "media/melbourne/small/398414f6a2437bf3ba8e9c5e.webp",
+          "thumb": "media/melbourne/thumb/398414f6a2437bf3ba8e9c5e.webp",
+          "hd": "media/melbourne/hd/398414f6a2437bf3ba8e9c5e.webp",
+          "width": 1714,
+          "height": 964
+        },
+        {
+          "id": "35a9564768a2d0bb",
+          "alt": {
+            "en": "Traffic heads toward city towers glowing gold in the low sun.",
+            "zh": "车流驶向市中心，低斜的阳光把高楼映成金色。"
+          },
+          "small": "media/melbourne/small/db35859fabe9cc042094d238.webp",
+          "thumb": "media/melbourne/thumb/db35859fabe9cc042094d238.webp",
+          "hd": "media/melbourne/hd/db35859fabe9cc042094d238.webp",
+          "width": 1733,
+          "height": 975
+        },
+        {
+          "id": "1e82958dbb5b9b9b",
+          "alt": {
+            "en": "A blue train crosses below a tall glass tower against the evening sky.",
+            "zh": "暮色中，蓝色列车从玻璃高楼下方驶过。"
+          },
+          "small": "media/melbourne/small/a59549d5a6459f8a4fcfd8d6.webp",
+          "thumb": "media/melbourne/thumb/a59549d5a6459f8a4fcfd8d6.webp",
+          "hd": "media/melbourne/hd/a59549d5a6459f8a4fcfd8d6.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "06ad59903c4ffc14",
+          "alt": {
+            "en": "An L3 tram pulls up to a narrow platform between stone and glass buildings.",
+            "zh": "L3 线电车驶入窄窄的站台，两侧是石砌老楼和玻璃大厦。"
+          },
+          "small": "media/melbourne/small/6d287c0197a69157ae4ef548.webp",
+          "thumb": "media/melbourne/thumb/6d287c0197a69157ae4ef548.webp",
+          "hd": "media/melbourne/hd/6d287c0197a69157ae4ef548.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "42a8c8a015d949cc",
+          "alt": {
+            "en": "Two people talk beneath globe lamps and a handwritten bar menu.",
+            "zh": "两人在吧台旁交谈，头顶是球形壁灯和手写菜单。"
+          },
+          "small": "media/melbourne/small/e5e27b06b5f43f8f04e0dcf1.webp",
+          "thumb": "media/melbourne/thumb/e5e27b06b5f43f8f04e0dcf1.webp",
+          "hd": "media/melbourne/hd/e5e27b06b5f43f8f04e0dcf1.webp",
+          "width": 2560,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "sydney",
+      "name": {
+        "en": "Sydney",
+        "zh": "悉尼"
+      },
+      "country": {
+        "en": "Australia",
+        "zh": "澳大利亚"
+      },
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "photos": [
+        {
+          "id": "56c9ab28e33d29b1",
+          "alt": {
+            "en": "The lit steel arch of the Harbour Bridge spans the water at night, with the Opera House to the left.",
+            "zh": "夜色中，灯光照亮海港大桥的钢拱，左侧水边是歌剧院。"
+          },
+          "small": "media/sydney/small/3a62517a5bf4a563066e8b6c.webp",
+          "thumb": "media/sydney/thumb/3a62517a5bf4a563066e8b6c.webp",
+          "hd": "media/sydney/hd/3a62517a5bf4a563066e8b6c.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "7ea9fd963d75cf58",
+          "alt": {
+            "en": "Boats dot a sheltered bay between tree-lined hills, with the Harbour Bridge and skyline beyond.",
+            "zh": "绿树环绕的海湾里停着许多小船，远处可见海港大桥和城市天际线。"
+          },
+          "small": "media/sydney/small/0f07ae162491ab562f8e675c.webp",
+          "thumb": "media/sydney/thumb/0f07ae162491ab562f8e675c.webp",
+          "hd": "media/sydney/hd/0f07ae162491ab562f8e675c.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "3d6739634c308dff",
+          "alt": {
+            "en": "The Harbour Bridge casts a long shadow across blue water streaked with boat wakes.",
+            "zh": "海港大桥在蓝色水面投下长长的影子，几道白色航迹横穿海湾。"
+          },
+          "small": "media/sydney/small/d93ee4b73dada23ed5925346.webp",
+          "thumb": "media/sydney/thumb/d93ee4b73dada23ed5925346.webp",
+          "hd": "media/sydney/hd/d93ee4b73dada23ed5925346.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "b83de2b16121185b",
+          "alt": {
+            "en": "Seen from above, railway tracks curve between waterfront buildings and a bay dotted with white boats.",
+            "zh": "俯瞰海岸，铁轨在临水楼群与停满白色小船的海湾之间拐出一道弧线。"
+          },
+          "small": "media/sydney/small/5e907237eaed923e2eb28374.webp",
+          "thumb": "media/sydney/thumb/5e907237eaed923e2eb28374.webp",
+          "hd": "media/sydney/hd/5e907237eaed923e2eb28374.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "8f18320fcd61b7bd",
+          "alt": {
+            "en": "Sailboats lie at anchor below the Harbour Bridge, with a Ferris wheel on the left shore.",
+            "zh": "帆船停泊在海港大桥前方的水面上，左岸可见摩天轮。"
+          },
+          "small": "media/sydney/small/2af72031b3fad44043a759a8.webp",
+          "thumb": "media/sydney/thumb/2af72031b3fad44043a759a8.webp",
+          "hd": "media/sydney/hd/2af72031b3fad44043a759a8.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "30f3c56aa272cd07",
+          "alt": {
+            "en": "Two boats leave curving white wakes beside the sail-shaped roofs of the Opera House.",
+            "zh": "歌剧院帆形屋顶旁，两艘船在海面划出弯曲的白色航迹。"
+          },
+          "small": "media/sydney/small/d0027a13b4cd767ff2b9f074.webp",
+          "thumb": "media/sydney/thumb/d0027a13b4cd767ff2b9f074.webp",
+          "hd": "media/sydney/hd/d0027a13b4cd767ff2b9f074.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "49712f1fa21792d3",
+          "alt": {
+            "en": "The white shells of the Opera House overlap on a point of land backed by green parkland.",
+            "zh": "歌剧院的白色贝壳状屋顶层层交叠，身后是绿树成片的公园。"
+          },
+          "small": "media/sydney/small/cad620485025b9170e6d0b8b.webp",
+          "thumb": "media/sydney/thumb/cad620485025b9170e6d0b8b.webp",
+          "hd": "media/sydney/hd/cad620485025b9170e6d0b8b.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "ee9ffa5f7f53e461",
+          "alt": {
+            "en": "A man in a red floral shirt stands on a grassy hillside with the Harbour Bridge behind him.",
+            "zh": "身穿红色花衬衫的男子站在草坡上，身后是海港大桥。"
+          },
+          "small": "media/sydney/small/132d7d6aa03c4f62c14961c4.webp",
+          "thumb": "media/sydney/thumb/132d7d6aa03c4f62c14961c4.webp",
+          "hd": "media/sydney/hd/132d7d6aa03c4f62c14961c4.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "4458199552f1a2fa",
+          "alt": {
+            "en": "An outdoor lap pool sits right above breaking waves at the foot of a hillside neighborhood.",
+            "zh": "山坡住宅区下方，一座露天泳池紧贴礁岸，海浪在池边翻涌。"
+          },
+          "small": "media/sydney/small/53e927ad31815ea6d950e1f0.webp",
+          "thumb": "media/sydney/thumb/53e927ad31815ea6d950e1f0.webp",
+          "hd": "media/sydney/hd/53e927ad31815ea6d950e1f0.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "1532d7b4b03406ac",
+          "alt": {
+            "en": "Small groups of beachgoers line the arc of Bondi Beach as waves roll toward shore.",
+            "zh": "海浪一排排涌向弧形的邦迪海滩，沙滩上散布着三三两两的游人。"
+          },
+          "small": "media/sydney/small/13c865d19903f6c5532c93da.webp",
+          "thumb": "media/sydney/thumb/13c865d19903f6c5532c93da.webp",
+          "hd": "media/sydney/hd/13c865d19903f6c5532c93da.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "31384948f0a461b9",
+          "alt": {
+            "en": "A footpath winds along the rocky edge of a sunlit grassy headland.",
+            "zh": "阳光照亮岬角上的草地，一条步道沿着下方的岩岸蜿蜒。"
+          },
+          "small": "media/sydney/small/dd5248a510e54833982c1522.webp",
+          "thumb": "media/sydney/thumb/dd5248a510e54833982c1522.webp",
+          "hd": "media/sydney/hd/dd5248a510e54833982c1522.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "01db7feac534eecf",
+          "alt": {
+            "en": "A top-down view of swimmers in a turquoise pool separated from crashing surf by a narrow wall.",
+            "zh": "从正上方俯瞰，碧色泳池里有人游泳，一道窄墙将泳道与翻涌的海浪隔开。"
+          },
+          "small": "media/sydney/small/e67eaafaf747f55581fc392e.webp",
+          "thumb": "media/sydney/thumb/e67eaafaf747f55581fc392e.webp",
+          "hd": "media/sydney/hd/e67eaafaf747f55581fc392e.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "e9060bff10a4252b",
+          "alt": {
+            "en": "Sydney Harbour Bridge arcs behind the Opera House as sunlight breaks through clouds over the water.",
+            "zh": "阳光从云间洒向海面，悉尼歌剧院后方横跨着海港大桥。"
+          },
+          "small": "media/sydney/small/548f05b1704334fa1f7dbe4f.webp",
+          "thumb": "media/sydney/thumb/548f05b1704334fa1f7dbe4f.webp",
+          "hd": "media/sydney/hd/548f05b1704334fa1f7dbe4f.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "889405566a989e5f",
+          "alt": {
+            "en": "Dark office towers stand against a ribbon of orange sky, their windows lit in neat rows.",
+            "zh": "橙色的晚霞衬着深色写字楼，一排排窗户亮起灯光。"
+          },
+          "small": "media/sydney/small/12bd73cbac2c3d81f600dd7f.webp",
+          "thumb": "media/sydney/thumb/12bd73cbac2c3d81f600dd7f.webp",
+          "hd": "media/sydney/hd/12bd73cbac2c3d81f600dd7f.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "6c7731536b9335e3",
+          "alt": {
+            "en": "The white sails of the Opera House sit below the Harbour Bridge beneath a dark cloud bank.",
+            "zh": "厚重的乌云下，悉尼歌剧院的白帆映衬着远处的海港大桥。"
+          },
+          "small": "media/sydney/small/efc2d401b98d5d367026873e.webp",
+          "thumb": "media/sydney/thumb/efc2d401b98d5d367026873e.webp",
+          "hd": "media/sydney/hd/efc2d401b98d5d367026873e.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "a42e507843c81b93",
+          "alt": {
+            "en": "The slender spire of Sydney Tower rises over a skyline edged in pink and orange.",
+            "zh": "天边透出粉色和橙色，悉尼塔的细尖顶从楼群中伸出。"
+          },
+          "small": "media/sydney/small/d5a0f59bd0b5dc7390b319aa.webp",
+          "thumb": "media/sydney/thumb/d5a0f59bd0b5dc7390b319aa.webp",
+          "hd": "media/sydney/hd/d5a0f59bd0b5dc7390b319aa.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "aacde6d4fde7c974",
+          "alt": {
+            "en": "The Opera House stands at the end of a wooded point beneath a vivid orange sunset.",
+            "zh": "橙红色的晚霞下，悉尼歌剧院坐落在林木葱郁的岬角尽头。"
+          },
+          "small": "media/sydney/small/2c3e4a906d374e3814c3edfa.webp",
+          "thumb": "media/sydney/thumb/2c3e4a906d374e3814c3edfa.webp",
+          "hd": "media/sydney/hd/2c3e4a906d374e3814c3edfa.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "80611da5a86abbc9",
+          "alt": {
+            "en": "A boat crosses the harbour beside the Opera House as the last light outlines downtown Sydney.",
+            "zh": "晚霞勾勒出悉尼市中心的轮廓，一艘船驶过歌剧院旁的水面。"
+          },
+          "small": "media/sydney/small/cbcd2389332812e93af10d2f.webp",
+          "thumb": "media/sydney/thumb/cbcd2389332812e93af10d2f.webp",
+          "hd": "media/sydney/hd/cbcd2389332812e93af10d2f.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "39aa9960282988b5",
+          "alt": {
+            "en": "A fan of ripples spreads across the harbour in front of the floodlit Opera House.",
+            "zh": "泛光灯照亮歌剧院，前方的水面散开扇形波纹。"
+          },
+          "small": "media/sydney/small/122be8a371c5ae955e422b32.webp",
+          "thumb": "media/sydney/thumb/122be8a371c5ae955e422b32.webp",
+          "hd": "media/sydney/hd/122be8a371c5ae955e422b32.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "2215d9ede72d57ef",
+          "alt": {
+            "en": "A dark headland divides the Opera House from rows of glowing city towers under streaks of cloud.",
+            "zh": "一道道云霞下，深色岬角将歌剧院与灯火通明的楼群隔开。"
+          },
+          "small": "media/sydney/small/822cdc43709fb7185dc2ed12.webp",
+          "thumb": "media/sydney/thumb/822cdc43709fb7185dc2ed12.webp",
+          "hd": "media/sydney/hd/822cdc43709fb7185dc2ed12.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "539f5c67c814b869",
+          "alt": {
+            "en": "Warm lights trace the shells of the Opera House at the left edge of a broad harbour view.",
+            "zh": "暖光勾勒出画面左侧的歌剧院屋顶，右侧是开阔的港湾。"
+          },
+          "small": "media/sydney/small/67a890fbd6a36d5e3179838a.webp",
+          "thumb": "media/sydney/thumb/67a890fbd6a36d5e3179838a.webp",
+          "hd": "media/sydney/hd/67a890fbd6a36d5e3179838a.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "cd83eef4779d4c7f",
+          "alt": {
+            "en": "A person in a white cap looks across the water between the Opera House and the Harbour Bridge.",
+            "zh": "一位戴白帽的行人站在水边，望向歌剧院与海港大桥之间的港湾。"
+          },
+          "small": "media/sydney/small/880166b469583c9d1bf63197.webp",
+          "thumb": "media/sydney/thumb/880166b469583c9d1bf63197.webp",
+          "hd": "media/sydney/hd/880166b469583c9d1bf63197.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "cc2930ad6d78fa17",
+          "alt": {
+            "en": "The steel arch of Sydney Harbour Bridge stretches diagonally toward the illuminated waterfront.",
+            "zh": "悉尼海港大桥的钢拱斜跨水面，通向灯光璀璨的岸边。"
+          },
+          "small": "media/sydney/small/16105be7819cd0e8612b986c.webp",
+          "thumb": "media/sydney/thumb/16105be7819cd0e8612b986c.webp",
+          "hd": "media/sydney/hd/16105be7819cd0e8612b986c.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "7a449ff4f9a3dc9b",
+          "alt": {
+            "en": "Slatted blinds frame a view of Sydney Harbour Bridge from a dim room.",
+            "zh": "昏暗的房间里，透过百叶窗可以看到悉尼海港大桥。"
+          },
+          "small": "media/sydney/small/0fe514526f8192f363f4d6b4.webp",
+          "thumb": "media/sydney/thumb/0fe514526f8192f363f4d6b4.webp",
+          "hd": "media/sydney/hd/0fe514526f8192f363f4d6b4.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "460ded7e59998302",
+          "alt": {
+            "en": "A glass tower rises between two buildings and a spray of yellow flowers.",
+            "zh": "两栋楼之间耸立着一座玻璃高塔，枝头开满黄花。"
+          },
+          "small": "media/sydney/small/1de63d7aa4c2db22012c283c.webp",
+          "thumb": "media/sydney/thumb/1de63d7aa4c2db22012c283c.webp",
+          "hd": "media/sydney/hd/1de63d7aa4c2db22012c283c.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "5a18bca590d7a9e2",
+          "alt": {
+            "en": "A bench sits in the shade of a tree overlooking blue harbour waters.",
+            "zh": "大树下的长椅面朝蔚蓝的港湾。"
+          },
+          "small": "media/sydney/small/4852a6f6d0c52896d04d2684.webp",
+          "thumb": "media/sydney/thumb/4852a6f6d0c52896d04d2684.webp",
+          "hd": "media/sydney/hd/4852a6f6d0c52896d04d2684.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "61147b63ad6b60c2",
+          "alt": {
+            "en": "Two spreading trees frame a park bench and rooftops by the harbour.",
+            "zh": "两株大树枝叶交错，树下是长椅和远处港边的屋顶。"
+          },
+          "small": "media/sydney/small/d8bb60cea0d36fe9c43468ad.webp",
+          "thumb": "media/sydney/thumb/d8bb60cea0d36fe9c43468ad.webp",
+          "hd": "media/sydney/hd/d8bb60cea0d36fe9c43468ad.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "294b841744596722",
+          "alt": {
+            "en": "The white roofs of Sydney Opera House stand against a clear blue sky.",
+            "zh": "晴朗的蓝天下，悉尼歌剧院洁白的屋顶层层交叠。"
+          },
+          "small": "media/sydney/small/4ecd9f1a3cabbccebeca511b.webp",
+          "thumb": "media/sydney/thumb/4ecd9f1a3cabbccebeca511b.webp",
+          "hd": "media/sydney/hd/4ecd9f1a3cabbccebeca511b.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "76ab86a8b916312f",
+          "alt": {
+            "en": "Two visitors sit by the harbour facing the Opera House.",
+            "zh": "两名游客坐在水边，面朝悉尼歌剧院。"
+          },
+          "small": "media/sydney/small/b9990e3226ec6882de1f1956.webp",
+          "thumb": "media/sydney/thumb/b9990e3226ec6882de1f1956.webp",
+          "hd": "media/sydney/hd/b9990e3226ec6882de1f1956.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "71fbb8161270c9c9",
+          "alt": {
+            "en": "A gull casts a long shadow on the seawall beside the Opera House.",
+            "zh": "歌剧院旁，一只海鸥在海堤上投下长影。"
+          },
+          "small": "media/sydney/small/9ac113170ef011c401998677.webp",
+          "thumb": "media/sydney/thumb/9ac113170ef011c401998677.webp",
+          "hd": "media/sydney/hd/9ac113170ef011c401998677.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "899ee37c70374bc5",
+          "alt": {
+            "en": "A visitor in a red floral shirt reclines on a sunlit waterfront bench.",
+            "zh": "一位穿红色花衬衫的游客斜躺在阳光下的滨水长椅上。"
+          },
+          "small": "media/sydney/small/8aae9cb75ba8bd65c27794e1.webp",
+          "thumb": "media/sydney/thumb/8aae9cb75ba8bd65c27794e1.webp",
+          "hd": "media/sydney/hd/8aae9cb75ba8bd65c27794e1.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "d0e038a54677cf71",
+          "alt": {
+            "en": "A gold-clad street performer appears to float cross-legged beside a staff.",
+            "zh": "金衣街头艺人手扶长杖，仿佛盘腿悬在空中。"
+          },
+          "small": "media/sydney/small/4ad313d46092ac93b2042767.webp",
+          "thumb": "media/sydney/thumb/4ad313d46092ac93b2042767.webp",
+          "hd": "media/sydney/hd/4ad313d46092ac93b2042767.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "99f2f9459a926109",
+          "alt": {
+            "en": "The Opera House sits across the water against a backdrop of glass towers.",
+            "zh": "隔水望去，歌剧院身后是林立的玻璃大厦。"
+          },
+          "small": "media/sydney/small/931840821c374ccfa73b0cea.webp",
+          "thumb": "media/sydney/thumb/931840821c374ccfa73b0cea.webp",
+          "hd": "media/sydney/hd/931840821c374ccfa73b0cea.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5984f91efeb00a92",
+          "alt": {
+            "en": "A motorboat passes the Ferris wheel and smiling entrance of Luna Park.",
+            "zh": "一艘快艇驶过月神公园的摩天轮和笑脸大门前。"
+          },
+          "small": "media/sydney/small/b986119a46bf1e5effc3a6a1.webp",
+          "thumb": "media/sydney/thumb/b986119a46bf1e5effc3a6a1.webp",
+          "hd": "media/sydney/hd/b986119a46bf1e5effc3a6a1.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "ad6fb22fbcc87e7a",
+          "alt": {
+            "en": "Long shadows reach across a busy beach as waves wash ashore.",
+            "zh": "斜长的阴影铺过热闹的沙滩，海浪一波波涌向岸边。"
+          },
+          "small": "media/sydney/small/74840926c182e547320fa4d7.webp",
+          "thumb": "media/sydney/thumb/74840926c182e547320fa4d7.webp",
+          "hd": "media/sydney/hd/74840926c182e547320fa4d7.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": "3bd994ab193fb35c",
+          "alt": {
+            "en": "A volleyball hangs above a beach net as players look up.",
+            "zh": "沙滩排球飞到球网上方，场上的人抬头望去。"
+          },
+          "small": "media/sydney/small/88c331cf5159689e51cb3257.webp",
+          "thumb": "media/sydney/thumb/88c331cf5159689e51cb3257.webp",
+          "hd": "media/sydney/hd/88c331cf5159689e51cb3257.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "e867cdcda26f4bbf",
+          "alt": {
+            "en": "Swimmers wade into blue surf beneath a sunlit row of seaside homes.",
+            "zh": "阳光照亮海边的房屋，人们迎着蓝色海浪走入水中。"
+          },
+          "small": "media/sydney/small/48c693cf31f505f6d225ad09.webp",
+          "thumb": "media/sydney/thumb/48c693cf31f505f6d225ad09.webp",
+          "hd": "media/sydney/hd/48c693cf31f505f6d225ad09.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "09267ced667f5910",
+          "alt": {
+            "en": "Lights shimmer on wet sand beneath a pink dusk sky.",
+            "zh": "粉色暮光下，岸边的灯光映在湿润的沙面上。"
+          },
+          "small": "media/sydney/small/0b3f37eeb634008f4b781cd4.webp",
+          "thumb": "media/sydney/thumb/0b3f37eeb634008f4b781cd4.webp",
+          "hd": "media/sydney/hd/0b3f37eeb634008f4b781cd4.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "8e83bdb9074a7c98",
+          "alt": {
+            "en": "A giraffe stands by leafy branches with Sydney’s skyline in the distance.",
+            "zh": "长颈鹿站在绿枝旁，远处是悉尼的天际线。"
+          },
+          "small": "media/sydney/small/778a1fd1db4e39f58bdcc36f.webp",
+          "thumb": "media/sydney/thumb/778a1fd1db4e39f58bdcc36f.webp",
+          "hd": "media/sydney/hd/778a1fd1db4e39f58bdcc36f.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "769fdd82e6e2dbe2",
+          "alt": {
+            "en": "An emu rests on the ground while another stands by a fence.",
+            "zh": "一只鸸鹋坐在地上，另一只站在围栏旁。"
+          },
+          "small": "media/sydney/small/f73d2dca61981154a9b50ad8.webp",
+          "thumb": "media/sydney/thumb/f73d2dca61981154a9b50ad8.webp",
+          "hd": "media/sydney/hd/f73d2dca61981154a9b50ad8.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "c505698eedb36c38",
+          "alt": {
+            "en": "Two kangaroos look toward the camera from behind a fallen branch.",
+            "zh": "两只袋鼠从横卧的树枝后方望向镜头。"
+          },
+          "small": "media/sydney/small/1068caebe1715ad137aff190.webp",
+          "thumb": "media/sydney/thumb/1068caebe1715ad137aff190.webp",
+          "hd": "media/sydney/hd/1068caebe1715ad137aff190.webp",
+          "width": 1780,
+          "height": 1001
+        },
+        {
+          "id": "eee38c19d96bc459",
+          "alt": {
+            "en": "A koala sleeps wedged in the fork of a sunlit tree.",
+            "zh": "一只考拉蜷在洒满阳光的树杈间熟睡。"
+          },
+          "small": "media/sydney/small/6fee400eceec8695dfbe611f.webp",
+          "thumb": "media/sydney/thumb/6fee400eceec8695dfbe611f.webp",
+          "hd": "media/sydney/hd/6fee400eceec8695dfbe611f.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "4ca39995c8f92ee1",
+          "alt": {
+            "en": "A koala peers around a smooth trunk among green leaves.",
+            "zh": "绿叶间，一只考拉从光滑的树干后探出脑袋。"
+          },
+          "small": "media/sydney/small/03d220e9a81e2c758eacfd84.webp",
+          "thumb": "media/sydney/thumb/03d220e9a81e2c758eacfd84.webp",
+          "hd": "media/sydney/hd/03d220e9a81e2c758eacfd84.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "126e156fb162019b",
+          "alt": {
+            "en": "An orange-speckled lizard grips a branch against a deep red background.",
+            "zh": "深红色背景前，一只带橙色斑纹的蜥蜴抓住树枝。"
+          },
+          "small": "media/sydney/small/2c231dad4c1f4eccbfaa415e.webp",
+          "thumb": "media/sydney/thumb/2c231dad4c1f4eccbfaa415e.webp",
+          "hd": "media/sydney/hd/2c231dad4c1f4eccbfaa415e.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "0421532fda48b65e",
+          "alt": {
+            "en": "An old clock tower stands between modern skyscrapers at the end of a city street.",
+            "zh": "街道尽头，一座老钟楼立在现代摩天楼之间。"
+          },
+          "small": "media/sydney/small/3a659fbd7bac6d89fa317bd7.webp",
+          "thumb": "media/sydney/thumb/3a659fbd7bac6d89fa317bd7.webp",
+          "hd": "media/sydney/hd/3a659fbd7bac6d89fa317bd7.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "54ef7175f4c385ae",
+          "alt": {
+            "en": "Sunlight picks out the carved sandstone façade of the Queen Victoria Building.",
+            "zh": "阳光照亮维多利亚女王大厦砂岩外墙上的雕花。"
+          },
+          "small": "media/sydney/small/0efc1a8a20c0acc194746a3a.webp",
+          "thumb": "media/sydney/thumb/0efc1a8a20c0acc194746a3a.webp",
+          "hd": "media/sydney/hd/0efc1a8a20c0acc194746a3a.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "edee990f17f5b131",
+          "alt": {
+            "en": "Café customers sit beneath an ornate suspended clock in a shopping arcade.",
+            "zh": "商场长廊内，咖啡座上方悬着一座装饰华丽的大钟。"
+          },
+          "small": "media/sydney/small/0eac578b495f743f97529aac.webp",
+          "thumb": "media/sydney/thumb/0eac578b495f743f97529aac.webp",
+          "hd": "media/sydney/hd/0eac578b495f743f97529aac.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "89b9e922ca2d066e",
+          "alt": {
+            "en": "Dark stair rails frame three glowing stained-glass windows.",
+            "zh": "深色楼梯扶手之间，三扇彩绘玻璃窗透出暖光。"
+          },
+          "small": "media/sydney/small/7ee0906e12186cfd1b7e5f25.webp",
+          "thumb": "media/sydney/thumb/7ee0906e12186cfd1b7e5f25.webp",
+          "hd": "media/sydney/hd/7ee0906e12186cfd1b7e5f25.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "0e91fea57e18d1a5",
+          "alt": {
+            "en": "A red arch frames a long glass ceiling and a patterned tile floor.",
+            "zh": "透过红色拱门，可以看到长长的玻璃顶棚和花砖地面。"
+          },
+          "small": "media/sydney/small/6e74421b5c05b49d54d29dc6.webp",
+          "thumb": "media/sydney/thumb/6e74421b5c05b49d54d29dc6.webp",
+          "hd": "media/sydney/hd/6e74421b5c05b49d54d29dc6.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "73c6bd7f3412f49a",
+          "alt": {
+            "en": "A castle-shaped clock hangs between balconies beneath an arched glass roof.",
+            "zh": "拱形玻璃穹顶下，城堡造型的大钟悬在两侧回廊之间。"
+          },
+          "small": "media/sydney/small/269275404f96f478a6b3f862.webp",
+          "thumb": "media/sydney/thumb/269275404f96f478a6b3f862.webp",
+          "hd": "media/sydney/hd/269275404f96f478a6b3f862.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "814276b79ec90899",
+          "alt": {
+            "en": "Pigeons take flight above a sunlit pedestrian square.",
+            "zh": "阳光下，鸽群从步行广场上腾空而起。"
+          },
+          "small": "media/sydney/small/092ac34825bbdb63f2a7d518.webp",
+          "thumb": "media/sydney/thumb/092ac34825bbdb63f2a7d518.webp",
+          "hd": "media/sydney/hd/092ac34825bbdb63f2a7d518.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5d95fa3301af60ad",
+          "alt": {
+            "en": "Pedestrians cross tram tracks while pigeons scatter around a nearby bench.",
+            "zh": "行人穿过电车轨道，长椅旁的鸽群四散飞开。"
+          },
+          "small": "media/sydney/small/2a1f65cda3f3bf0266e073ca.webp",
+          "thumb": "media/sydney/thumb/2a1f65cda3f3bf0266e073ca.webp",
+          "hd": "media/sydney/hd/2a1f65cda3f3bf0266e073ca.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "b9c256bf3b5811dd",
+          "alt": {
+            "en": "A person dressed in purple strides through a flock of pigeons.",
+            "zh": "一名身穿紫衣的行人大步穿过鸽群。"
+          },
+          "small": "media/sydney/small/32b92a86c8611acb13a28181.webp",
+          "thumb": "media/sydney/thumb/32b92a86c8611acb13a28181.webp",
+          "hd": "media/sydney/hd/32b92a86c8611acb13a28181.webp",
+          "width": 1560,
+          "height": 877
+        },
+        {
+          "id": "745c44a617077bcf",
+          "alt": {
+            "en": "A couple sits on a bench surrounded by pigeons in front of a sandstone building.",
+            "zh": "砂岩大楼前，两人坐在长椅上，脚边围满鸽子。"
+          },
+          "small": "media/sydney/small/6d3cb29d6b9cdfe77c84e2b8.webp",
+          "thumb": "media/sydney/thumb/6d3cb29d6b9cdfe77c84e2b8.webp",
+          "hd": "media/sydney/hd/6d3cb29d6b9cdfe77c84e2b8.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "14e385258366fb83",
+          "alt": {
+            "en": "A man crouches beside pigeons as a tram passes behind him.",
+            "zh": "一名男子蹲在鸽群旁，电车从身后驶过。"
+          },
+          "small": "media/sydney/small/70899ae2255e7f14511b6f95.webp",
+          "thumb": "media/sydney/thumb/70899ae2255e7f14511b6f95.webp",
+          "hd": "media/sydney/hd/70899ae2255e7f14511b6f95.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "229061b05c86ced2",
+          "alt": {
+            "en": "Twin cathedral spires rise beyond palms and a long reflecting pool.",
+            "zh": "棕榈树和长方形水池的尽头，教堂的双尖塔高高耸起。"
+          },
+          "small": "media/sydney/small/97e209d3f896f14755265256.webp",
+          "thumb": "media/sydney/thumb/97e209d3f896f14755265256.webp",
+          "hd": "media/sydney/hd/97e209d3f896f14755265256.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "310970bc351c5219",
+          "alt": {
+            "en": "Two shoppers look over trays of prawns at a seafood counter.",
+            "zh": "两位顾客在海鲜柜台前挑选盘中鲜虾。"
+          },
+          "small": "media/sydney/small/e507d7eee40d0a22b10e013a.webp",
+          "thumb": "media/sydney/thumb/e507d7eee40d0a22b10e013a.webp",
+          "hd": "media/sydney/hd/e507d7eee40d0a22b10e013a.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "3ce37ea4a611e0c2",
+          "alt": {
+            "en": "Price signs stand among fish and crabs laid out on crushed ice.",
+            "zh": "碎冰上摆满鱼和螃蟹，间隔插着价签。"
+          },
+          "small": "media/sydney/small/f60ec2b922aafe4da803df03.webp",
+          "thumb": "media/sydney/thumb/f60ec2b922aafe4da803df03.webp",
+          "hd": "media/sydney/hd/f60ec2b922aafe4da803df03.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "ff3123f7f73e81e5",
+          "alt": {
+            "en": "Three palm trees stand above a row of white umbrellas outside a blue market hall.",
+            "zh": "蓝色市场大厅前，三棵棕榈树下排着一列白色遮阳伞。"
+          },
+          "small": "media/sydney/small/20839247c634370cccffb4b0.webp",
+          "thumb": "media/sydney/thumb/20839247c634370cccffb4b0.webp",
+          "hd": "media/sydney/hd/20839247c634370cccffb4b0.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5e0d78bd4d56206d",
+          "alt": {
+            "en": "Stained-glass windows glow beneath the dark vault of a church.",
+            "zh": "幽暗的教堂拱顶下，彩色玻璃窗透出斑斓的光。"
+          },
+          "small": "media/sydney/small/dff93ae0ff9dbddd9302c909.webp",
+          "thumb": "media/sydney/thumb/dff93ae0ff9dbddd9302c909.webp",
+          "hd": "media/sydney/hd/dff93ae0ff9dbddd9302c909.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "3416ee81bae16ca5",
+          "alt": {
+            "en": "Two benches face the tracks at Circular Quay station with the Harbour Bridge beyond.",
+            "zh": "环形码头车站的两张长椅面向轨道，背后是海港大桥。"
+          },
+          "small": "media/sydney/small/257587c51fc5859548edb4d4.webp",
+          "thumb": "media/sydney/thumb/257587c51fc5859548edb4d4.webp",
+          "hd": "media/sydney/hd/257587c51fc5859548edb4d4.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "0a3a26a20fe56335",
+          "alt": {
+            "en": "Pink and orange sunset clouds silhouette the Opera House and waterfront towers.",
+            "zh": "粉橙色的晚霞映出歌剧院和滨水楼群的剪影。"
+          },
+          "small": "media/sydney/small/1485915a27f01b3e736638e9.webp",
+          "thumb": "media/sydney/thumb/1485915a27f01b3e736638e9.webp",
+          "hd": "media/sydney/hd/1485915a27f01b3e736638e9.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "2349aa4680fe6c0c",
+          "alt": {
+            "en": "Golden tower lights ripple across the harbour beside the Opera House at dusk.",
+            "zh": "黄昏时分，楼群的金色灯光在歌剧院旁的水面上荡漾。"
+          },
+          "small": "media/sydney/small/59f389cf354e7c12f6793af1.webp",
+          "thumb": "media/sydney/thumb/59f389cf354e7c12f6793af1.webp",
+          "hd": "media/sydney/hd/59f389cf354e7c12f6793af1.webp",
+          "width": 2560,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "brisbane",
+      "name": {
+        "en": "Brisbane",
+        "zh": "布里斯班"
+      },
+      "country": {
+        "en": "Australia",
+        "zh": "澳大利亚"
+      },
+      "lat": -27.4698,
+      "lon": 153.0251,
+      "photos": [
+        {
+          "id": "55429f59dfd05c4d",
+          "alt": {
+            "en": "A white cable-stayed bridge links a tree-lined riverbank to a cluster of high-rises in Brisbane.",
+            "zh": "白色斜拉桥横跨布里斯班河，连接绿树成荫的河岸与对岸的高楼。"
+          },
+          "small": "media/brisbane/small/13ccf2c18ae7486a3a22db26.webp",
+          "thumb": "media/brisbane/thumb/13ccf2c18ae7486a3a22db26.webp",
+          "hd": "media/brisbane/hd/13ccf2c18ae7486a3a22db26.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "fd5fee68f8d81bac",
+          "alt": {
+            "en": "Campus buildings and a red oval running track lie below the distant Brisbane skyline.",
+            "zh": "远处是布里斯班的天际线，近处散布着校园楼宇和红色椭圆跑道。"
+          },
+          "small": "media/brisbane/small/ef04cd8bc2eeebd5ad1934c8.webp",
+          "thumb": "media/brisbane/thumb/ef04cd8bc2eeebd5ad1934c8.webp",
+          "hd": "media/brisbane/hd/ef04cd8bc2eeebd5ad1934c8.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "13fd00c6a3af8748",
+          "alt": {
+            "en": "Late sunlight softens the view of a broad river curving through leafy neighbourhoods.",
+            "zh": "斜阳下，宽阔的河流绕过树木掩映的街区，远处笼着薄雾。"
+          },
+          "small": "media/brisbane/small/7f1866dd175265ec9f0edb2f.webp",
+          "thumb": "media/brisbane/thumb/7f1866dd175265ec9f0edb2f.webp",
+          "hd": "media/brisbane/hd/7f1866dd175265ec9f0edb2f.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "6d2d31248952dafd",
+          "alt": {
+            "en": "Long shadows from trees cross a lawn surrounded by sandstone campus buildings.",
+            "zh": "树影横过草坪，四周是砂岩色的校园建筑。"
+          },
+          "small": "media/brisbane/small/d22821d099c1f19d79e7c71f.webp",
+          "thumb": "media/brisbane/thumb/d22821d099c1f19d79e7c71f.webp",
+          "hd": "media/brisbane/hd/d22821d099c1f19d79e7c71f.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "2b075058245f4d4f",
+          "alt": {
+            "en": "Two rounded towers glow above a busy riverside road at dusk.",
+            "zh": "天色渐暗，两座弧形高楼在繁忙的滨河公路旁亮起灯光。"
+          },
+          "small": "media/brisbane/small/011faec8e0313633a66b9508.webp",
+          "thumb": "media/brisbane/thumb/011faec8e0313633a66b9508.webp",
+          "hd": "media/brisbane/hd/011faec8e0313633a66b9508.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "e3ed7313aa6daeef",
+          "alt": {
+            "en": "Blue lights beneath a bridge reflect in the river below the Brisbane skyline.",
+            "zh": "布里斯班的楼群前，桥底的蓝色灯光倒映在河面上。"
+          },
+          "small": "media/brisbane/small/86b87142b33b1081d9b6d5a0.webp",
+          "thumb": "media/brisbane/thumb/86b87142b33b1081d9b6d5a0.webp",
+          "hd": "media/brisbane/hd/86b87142b33b1081d9b6d5a0.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "43b3d74490f7fec0",
+          "alt": {
+            "en": "An evening view over low rooftops and city lights toward a ridge of dark hills.",
+            "zh": "暮色中的屋顶和灯火向远处铺开，天边是连绵的深色山脊。"
+          },
+          "small": "media/brisbane/small/34e8f38f870452fd6878507b.webp",
+          "thumb": "media/brisbane/thumb/34e8f38f870452fd6878507b.webp",
+          "hd": "media/brisbane/hd/34e8f38f870452fd6878507b.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "e41180ba6fd03f7f",
+          "alt": {
+            "en": "A dark curved rooftop crowns a gold-lit tower beside a tangle of elevated roads.",
+            "zh": "金色灯光照亮高楼，深色屋顶弯成弧形，楼下高架道路纵横交错。"
+          },
+          "small": "media/brisbane/small/773123bbfdd76941ad1a1a11.webp",
+          "thumb": "media/brisbane/thumb/773123bbfdd76941ad1a1a11.webp",
+          "hd": "media/brisbane/hd/773123bbfdd76941ad1a1a11.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5cf7439f3a5a478b",
+          "alt": {
+            "en": "A white bridge pylon rises above blue reflections where the river curves around downtown Brisbane.",
+            "zh": "河流在布里斯班市中心转弯，白色桥塔下的水面泛着蓝光。"
+          },
+          "small": "media/brisbane/small/272145f1c83794ec6592c249.webp",
+          "thumb": "media/brisbane/thumb/272145f1c83794ec6592c249.webp",
+          "hd": "media/brisbane/hd/272145f1c83794ec6592c249.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "c39162062899e789",
+          "alt": {
+            "en": "A tall, slender tower overlooks a riverside cityscape with purple lights among the trees.",
+            "zh": "一座细长的高楼俯瞰滨河夜景，树丛间亮着紫色灯光。"
+          },
+          "small": "media/brisbane/small/6ea051938b890b13f31976ab.webp",
+          "thumb": "media/brisbane/thumb/6ea051938b890b13f31976ab.webp",
+          "hd": "media/brisbane/hd/6ea051938b890b13f31976ab.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "9a0604d3ebc858eb",
+          "alt": {
+            "en": "A street grid stretches inland from a bright waterfront highway and a broad, curved building.",
+            "zh": "从明亮的滨水公路和弧形大楼向内陆望去，街道织成网格。"
+          },
+          "small": "media/brisbane/small/ab69a360bff4a2cedac57271.webp",
+          "thumb": "media/brisbane/thumb/ab69a360bff4a2cedac57271.webp",
+          "hd": "media/brisbane/hd/ab69a360bff4a2cedac57271.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "06449c9f721b6be0",
+          "alt": {
+            "en": "A group of bronze figures stands beneath a sandstone clock tower and a bright sky.",
+            "zh": "仰望明亮的天空，一组青铜人像立在砂岩钟楼前。"
+          },
+          "small": "media/brisbane/small/691d6dbe7956108a83781dc0.webp",
+          "thumb": "media/brisbane/thumb/691d6dbe7956108a83781dc0.webp",
+          "hd": "media/brisbane/hd/691d6dbe7956108a83781dc0.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "4c3470edd94744b7",
+          "alt": {
+            "en": "A low bronze sculpture sits in a sunlit square with a brick church and office towers beyond.",
+            "zh": "阳光照在广场的青铜雕塑上，远处砖砌教堂的尖顶与办公楼相邻。"
+          },
+          "small": "media/brisbane/small/a48bd7858ecc28fcedac78fc.webp",
+          "thumb": "media/brisbane/thumb/a48bd7858ecc28fcedac78fc.webp",
+          "hd": "media/brisbane/hd/a48bd7858ecc28fcedac78fc.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "9a204951c410d04a",
+          "alt": {
+            "en": "A mural of a face looks out over a narrow passage between shops.",
+            "zh": "两间店铺之间的窄巷里，墙上画着一张巨大的脸。"
+          },
+          "small": "media/brisbane/small/ec4ea89c50cd24de25afbbda.webp",
+          "thumb": "media/brisbane/thumb/ec4ea89c50cd24de25afbbda.webp",
+          "hd": "media/brisbane/hd/ec4ea89c50cd24de25afbbda.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "926ec6b9cebe0cf8",
+          "alt": {
+            "en": "Sunlight streams through a glass canopy onto bright red umbrellas on an upper terrace.",
+            "zh": "阳光穿过玻璃顶棚，照亮楼上露台的红色遮阳伞。"
+          },
+          "small": "media/brisbane/small/72c4297fa436206d7a738b9c.webp",
+          "thumb": "media/brisbane/thumb/72c4297fa436206d7a738b9c.webp",
+          "hd": "media/brisbane/hd/72c4297fa436206d7a738b9c.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "34aa6cf6b0d63627",
+          "alt": {
+            "en": "Yellow and burgundy foliage frames a steel truss bridge across the river.",
+            "zh": "金黄与暗红色的枝叶后方，一座钢桁架桥横跨河面。"
+          },
+          "small": "media/brisbane/small/7b476c0ca2b3542623d4c803.webp",
+          "thumb": "media/brisbane/thumb/7b476c0ca2b3542623d4c803.webp",
+          "hd": "media/brisbane/hd/7b476c0ca2b3542623d4c803.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "894f5f1ff2e5fd84",
+          "alt": {
+            "en": "A broad tree shades a lawn and benches in front of a stone arcade.",
+            "zh": "大树枝叶舒展，为石砌拱廊前的草坪和长椅遮阴。"
+          },
+          "small": "media/brisbane/small/e6ba2bfb286609337adf1659.webp",
+          "thumb": "media/brisbane/thumb/e6ba2bfb286609337adf1659.webp",
+          "hd": "media/brisbane/hd/e6ba2bfb286609337adf1659.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "82463f1e23c12d3c",
+          "alt": {
+            "en": "Carved shields adorn the columns of a golden arch overlooking a quiet courtyard.",
+            "zh": "金色拱门的立柱上刻着盾徽，门内是一座安静的庭院。"
+          },
+          "small": "media/brisbane/small/3b4691009989732bee5c1af8.webp",
+          "thumb": "media/brisbane/thumb/3b4691009989732bee5c1af8.webp",
+          "hd": "media/brisbane/hd/3b4691009989732bee5c1af8.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "9447245760bf885f",
+          "alt": {
+            "en": "Oversized multicolored letters spell out the city’s name beneath glass towers at dusk.",
+            "zh": "暮色中的玻璃高楼下，一排巨大的彩色字母拼出城市的名字。"
+          },
+          "small": "media/brisbane/small/afaec5e6f5015d9322f4eb39.webp",
+          "thumb": "media/brisbane/thumb/afaec5e6f5015d9322f4eb39.webp",
+          "hd": "media/brisbane/hd/afaec5e6f5015d9322f4eb39.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "50ece81fe9c8e06c",
+          "alt": {
+            "en": "A curving canopy frames a round building rimmed with golden lights at night.",
+            "zh": "夜色中，弧形顶棚下可见一栋由金色灯带勾勒轮廓的圆形建筑。"
+          },
+          "small": "media/brisbane/small/a6f17a9be9697fc493c61371.webp",
+          "thumb": "media/brisbane/thumb/a6f17a9be9697fc493c61371.webp",
+          "hd": "media/brisbane/hd/a6f17a9be9697fc493c61371.webp",
+          "width": 1440,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "id": "gold-coast",
+      "name": {
+        "en": "Gold Coast",
+        "zh": "黄金海岸"
+      },
+      "country": {
+        "en": "Australia",
+        "zh": "澳大利亚"
+      },
+      "lat": -28.0167,
+      "lon": 153.4,
+      "photos": [
+        {
+          "id": "2df7b4f2655fc574",
+          "alt": {
+            "en": "A long line of beachfront towers follows the surf toward the horizon on the Gold Coast.",
+            "zh": "黄金海岸的高楼沿着白色浪线向天边延伸。"
+          },
+          "small": "media/gold-coast/small/0acbe503b49182ba63801fa7.webp",
+          "thumb": "media/gold-coast/thumb/0acbe503b49182ba63801fa7.webp",
+          "hd": "media/gold-coast/hd/0acbe503b49182ba63801fa7.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "c781efd0fb87432a",
+          "alt": {
+            "en": "Long building shadows stripe the green shallows as waves break along the beach.",
+            "zh": "浪花在岸边碎开，楼房的长影斜斜地落在碧绿的浅海上。"
+          },
+          "small": "media/gold-coast/small/936176862b9d2a0b8c610b4d.webp",
+          "thumb": "media/gold-coast/thumb/936176862b9d2a0b8c610b4d.webp",
+          "hd": "media/gold-coast/hd/936176862b9d2a0b8c610b4d.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "bf2ee7d16bc7e096",
+          "alt": {
+            "en": "Sunlight flashes off inland waterways between apartment towers seen from above.",
+            "zh": "从高处俯瞰，公寓楼之间的水道反射出耀眼的阳光。"
+          },
+          "small": "media/gold-coast/small/a633516aeed77362382575d2.webp",
+          "thumb": "media/gold-coast/thumb/a633516aeed77362382575d2.webp",
+          "hd": "media/gold-coast/hd/a633516aeed77362382575d2.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "634490fb82fa2cba",
+          "alt": {
+            "en": "High-rise shadows stretch across the sand into the sea beneath a pale sky.",
+            "zh": "浅色天空下，高楼的影子横过沙滩，一直伸入海里。"
+          },
+          "small": "media/gold-coast/small/fc254712004eda9922e47804.webp",
+          "thumb": "media/gold-coast/thumb/fc254712004eda9922e47804.webp",
+          "hd": "media/gold-coast/hd/fc254712004eda9922e47804.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "804c0a5b211116de",
+          "alt": {
+            "en": "A yellow tent stands on an open beach crossed by wide bands of sun and shade.",
+            "zh": "黄帐篷立在开阔的沙滩上，阳光和阴影交替铺开。"
+          },
+          "small": "media/gold-coast/small/6dd31b38bdb3dd1ee4381f4e.webp",
+          "thumb": "media/gold-coast/thumb/6dd31b38bdb3dd1ee4381f4e.webp",
+          "hd": "media/gold-coast/hd/6dd31b38bdb3dd1ee4381f4e.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "417249191d565dbe",
+          "alt": {
+            "en": "A river loops around dense residential streets, with bridges linking the two banks.",
+            "zh": "河道环绕着密集的住宅街区，几座桥连接两岸。"
+          },
+          "small": "media/gold-coast/small/236b500514279e42d1753681.webp",
+          "thumb": "media/gold-coast/thumb/236b500514279e42d1753681.webp",
+          "hd": "media/gold-coast/hd/236b500514279e42d1753681.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "a7c22add23388371",
+          "alt": {
+            "en": "Turquoise waves roll onto a sunlit beach flanked by palm trees and apartment blocks.",
+            "zh": "碧蓝海浪涌向阳光下的沙滩，岸边排列着棕榈树和公寓楼。"
+          },
+          "small": "media/gold-coast/small/bf7e2c91570ca070e68e416b.webp",
+          "thumb": "media/gold-coast/thumb/bf7e2c91570ca070e68e416b.webp",
+          "hd": "media/gold-coast/hd/bf7e2c91570ca070e68e416b.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "a1db37b56436d4a7",
+          "alt": {
+            "en": "Tiny swimmers and beach umbrellas dot the sand and shallow water below the blue horizon.",
+            "zh": "蓝色海平线下，泳客和遮阳伞星星点点地散布在浅水与沙滩上。"
+          },
+          "small": "media/gold-coast/small/294f44cedb11f5d3cd098685.webp",
+          "thumb": "media/gold-coast/thumb/294f44cedb11f5d3cd098685.webp",
+          "hd": "media/gold-coast/hd/294f44cedb11f5d3cd098685.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5f7a53f0a2af61f6",
+          "alt": {
+            "en": "The lit curve of a bridge leads into a strip of towers between a river and the dark ocean.",
+            "zh": "弧形桥梁的灯光通向楼群，一侧是河道，另一侧是漆黑的大海。"
+          },
+          "small": "media/gold-coast/small/6692d46ef914377b8b72a11a.webp",
+          "thumb": "media/gold-coast/thumb/6692d46ef914377b8b72a11a.webp",
+          "hd": "media/gold-coast/hd/6692d46ef914377b8b72a11a.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "d327a5cd404b6445",
+          "alt": {
+            "en": "A bright avenue winds among beachfront towers, with a dark river bend to the left.",
+            "zh": "明亮的大道穿过海滨楼群，左侧是一弯深色河水。"
+          },
+          "small": "media/gold-coast/small/d82c4aaaf89ab8561f38e0ba.webp",
+          "thumb": "media/gold-coast/thumb/d82c4aaaf89ab8561f38e0ba.webp",
+          "hd": "media/gold-coast/hd/d82c4aaaf89ab8561f38e0ba.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "d69c24420560eacd",
+          "alt": {
+            "en": "White outlines pick out two glass towers above a night skyline under low clouds.",
+            "zh": "低云笼罩的夜空下，白色灯带勾勒出两座玻璃高楼的轮廓。"
+          },
+          "small": "media/gold-coast/small/d5edae8fc4c2f7a3b048a919.webp",
+          "thumb": "media/gold-coast/thumb/d5edae8fc4c2f7a3b048a919.webp",
+          "hd": "media/gold-coast/hd/d5edae8fc4c2f7a3b048a919.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "8c92fc0ff05c0280",
+          "alt": {
+            "en": "A narrow line of golden light separates the city towers from the dark beach and breaking waves.",
+            "zh": "一道细长的金色灯光将城市高楼与暗夜里的沙滩、白浪分开。"
+          },
+          "small": "media/gold-coast/small/b8d1fd3615b9def1bb20d3a2.webp",
+          "thumb": "media/gold-coast/thumb/b8d1fd3615b9def1bb20d3a2.webp",
+          "hd": "media/gold-coast/hd/b8d1fd3615b9def1bb20d3a2.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "dda569ae8f600e62",
+          "alt": {
+            "en": "A slender tower with bands of lit windows rises above the beach in the deep blue twilight.",
+            "zh": "深蓝色暮空下，一栋细长的高楼矗立在海滩旁，窗灯连成一排排横线。"
+          },
+          "small": "media/gold-coast/small/a6db87c348bad6b62ccced87.webp",
+          "thumb": "media/gold-coast/thumb/a6db87c348bad6b62ccced87.webp",
+          "hd": "media/gold-coast/hd/a6db87c348bad6b62ccced87.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "bb83d0688f08910f",
+          "alt": {
+            "en": "Two people stand apart in a pool of light on the sand, with dark waves beyond.",
+            "zh": "夜晚的沙滩上，两个人相隔几步站在灯光下，远处隐约可见海浪。"
+          },
+          "small": "media/gold-coast/small/ea2abe92d2ea137cd906bdfb.webp",
+          "thumb": "media/gold-coast/thumb/ea2abe92d2ea137cd906bdfb.webp",
+          "hd": "media/gold-coast/hd/ea2abe92d2ea137cd906bdfb.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "15843cdd81b63a0a",
+          "alt": {
+            "en": "Shoppers gather under glowing lanterns beside a market stall displaying black-and-white photographs.",
+            "zh": "暖色灯笼下，顾客围在夜市摊位前，一旁陈列着黑白照片。"
+          },
+          "small": "media/gold-coast/small/8dd2155826c052357c4e1c69.webp",
+          "thumb": "media/gold-coast/thumb/8dd2155826c052357c4e1c69.webp",
+          "hd": "media/gold-coast/hd/8dd2155826c052357c4e1c69.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "fd6660cfe7048ee6",
+          "alt": {
+            "en": "A seated street performer reaches toward a child beside a patterned red rug and music equipment.",
+            "zh": "坐着的街头艺人伸手迎向一个孩子，身旁铺着红色花毯，摆着演出器材。"
+          },
+          "small": "media/gold-coast/small/c3398f2e599dfd0dd4c59715.webp",
+          "thumb": "media/gold-coast/thumb/c3398f2e599dfd0dd4c59715.webp",
+          "hd": "media/gold-coast/hd/c3398f2e599dfd0dd4c59715.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "6944016fe0a126ae",
+          "alt": {
+            "en": "A man in a cap gestures beside a bench and a small framed portrait on a busy evening street.",
+            "zh": "热闹的夜街上，戴帽子的男子在长椅旁比画着，脚边摆着一幅带框小肖像。"
+          },
+          "small": "media/gold-coast/small/a5f7f02cd35a6c4212149ce7.webp",
+          "thumb": "media/gold-coast/thumb/a5f7f02cd35a6c4212149ce7.webp",
+          "hd": "media/gold-coast/hd/a5f7f02cd35a6c4212149ce7.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "bcc06dc3896edb57",
+          "alt": {
+            "en": "A child in pink sits on someone’s shoulders above a crowd on a palm-lined street at night.",
+            "zh": "夜晚的棕榈树下，穿粉色衣服的孩子坐在大人肩头，越过人群向前看。"
+          },
+          "small": "media/gold-coast/small/b4152c42c024d40f36e0b819.webp",
+          "thumb": "media/gold-coast/thumb/b4152c42c024d40f36e0b819.webp",
+          "hd": "media/gold-coast/hd/b4152c42c024d40f36e0b819.webp",
+          "width": 1712,
+          "height": 963
+        },
+        {
+          "id": "3c447d17d2a591c8",
+          "alt": {
+            "en": "A yellow tram crosses an intersection past illuminated shops at night.",
+            "zh": "一辆黄色电车驶过夜晚的路口，沿街商店灯火通明。"
+          },
+          "small": "media/gold-coast/small/aa4d6bf4a60ba48676d9aacc.webp",
+          "thumb": "media/gold-coast/thumb/aa4d6bf4a60ba48676d9aacc.webp",
+          "hd": "media/gold-coast/hd/aa4d6bf4a60ba48676d9aacc.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "47bcc86643faf8f2",
+          "alt": {
+            "en": "A red stretch limousine with bright headlights passes palm trees and colorful storefronts.",
+            "zh": "红色加长礼车开着明亮的车灯，驶过棕榈树和彩灯映照的店铺。"
+          },
+          "small": "media/gold-coast/small/a4f0c6d4ce0bca9a99c18a7d.webp",
+          "thumb": "media/gold-coast/thumb/a4f0c6d4ce0bca9a99c18a7d.webp",
+          "hd": "media/gold-coast/hd/a4f0c6d4ce0bca9a99c18a7d.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "00d9ba3801677fac",
+          "alt": {
+            "en": "A smiling bartender gives two thumbs up in front of warmly lit shelves of bottles.",
+            "zh": "吧台后的人笑着竖起双手拇指，身后酒架上的瓶子映着暖光。"
+          },
+          "small": "media/gold-coast/small/2c24406ab4f0502d8306e2e6.webp",
+          "thumb": "media/gold-coast/thumb/2c24406ab4f0502d8306e2e6.webp",
+          "hd": "media/gold-coast/hd/2c24406ab4f0502d8306e2e6.webp",
+          "width": 1659,
+          "height": 933
+        },
+        {
+          "id": "e073ed7b51c5997b",
+          "alt": {
+            "en": "A wisp of vapor rises from a table surrounded by people at an outdoor bar.",
+            "zh": "露天酒吧里，人们围桌而坐，一缕白雾从桌边升起。"
+          },
+          "small": "media/gold-coast/small/6565abd869f733a3990a310d.webp",
+          "thumb": "media/gold-coast/thumb/6565abd869f733a3990a310d.webp",
+          "hd": "media/gold-coast/hd/6565abd869f733a3990a310d.webp",
+          "width": 1686,
+          "height": 948
+        },
+        {
+          "id": "40f2de23d4dd5ad0",
+          "alt": {
+            "en": "Scattered beachgoers stand beside parallel lines of white surf on a pale sandy beach.",
+            "zh": "浅色沙滩上散落着三三两两的游人，白浪一道道平行地涌向岸边。"
+          },
+          "small": "media/gold-coast/small/cf23fe4f1326fa7794d5b910.webp",
+          "thumb": "media/gold-coast/thumb/cf23fe4f1326fa7794d5b910.webp",
+          "hd": "media/gold-coast/hd/cf23fe4f1326fa7794d5b910.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "114f0b15555c2d3b",
+          "alt": {
+            "en": "Long angular shadows stretch across the beach above a row of parked cars.",
+            "zh": "一排停放的汽车后方，棱角分明的长影横过沙滩，直抵海边。"
+          },
+          "small": "media/gold-coast/small/1f5041287c4f6c4f8f007b7e.webp",
+          "thumb": "media/gold-coast/thumb/1f5041287c4f6c4f8f007b7e.webp",
+          "hd": "media/gold-coast/hd/1f5041287c4f6c4f8f007b7e.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "b8b4a56919da3136",
+          "alt": {
+            "en": "Low sunlight falls across a palm-lined sidewalk and the columns of a shopping arcade.",
+            "zh": "斜阳照在棕榈树下的人行道和沿街商铺的廊柱上。"
+          },
+          "small": "media/gold-coast/small/f3f046e7b801644413235d5d.webp",
+          "thumb": "media/gold-coast/thumb/f3f046e7b801644413235d5d.webp",
+          "hd": "media/gold-coast/hd/f3f046e7b801644413235d5d.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "67e6144744c534da",
+          "alt": {
+            "en": "Rounded white balconies rise above palm trees and a row of street-level shops.",
+            "zh": "一层层圆弧形白色阳台高出街边的棕榈树和商店。"
+          },
+          "small": "media/gold-coast/small/87235ee5637e765a78516937.webp",
+          "thumb": "media/gold-coast/thumb/87235ee5637e765a78516937.webp",
+          "hd": "media/gold-coast/hd/87235ee5637e765a78516937.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "ba6cf8251d6a74b9",
+          "alt": {
+            "en": "Passengers line up at the open door of a pale green city bus in the afternoon light.",
+            "zh": "斜阳下，乘客排在浅绿色公交车敞开的车门前。"
+          },
+          "small": "media/gold-coast/small/86af55c65de28214ee359fc1.webp",
+          "thumb": "media/gold-coast/thumb/86af55c65de28214ee359fc1.webp",
+          "hd": "media/gold-coast/hd/86af55c65de28214ee359fc1.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "b06f925e2d94700a",
+          "alt": {
+            "en": "A long beach curves toward a cluster of distant towers under blue-gray clouds.",
+            "zh": "蓝灰色的云层下，绵长的沙滩弯向远处密集的高楼。"
+          },
+          "small": "media/gold-coast/small/6cab546ed721243c80ec1c43.webp",
+          "thumb": "media/gold-coast/thumb/6cab546ed721243c80ec1c43.webp",
+          "hd": "media/gold-coast/hd/6cab546ed721243c80ec1c43.webp",
+          "width": 2560,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "hong-kong",
+      "name": {
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "country": {
+        "en": "China",
+        "zh": "中国"
+      },
+      "lat": 22.3193,
+      "lon": 114.1694,
+      "photos": [
+        {
+          "id": "1d2b9dbc1cd51974",
+          "alt": {
+            "en": "A crowd gathers beneath the gold lettering at the entrance to Chungking Mansions.",
+            "zh": "重庆大厦入口的金色招牌下挤满了人。"
+          },
+          "small": "media/hong-kong/small/ae6973f9316da9a9b2a47cdc.webp",
+          "thumb": "media/hong-kong/thumb/ae6973f9316da9a9b2a47cdc.webp",
+          "hd": "media/hong-kong/hd/ae6973f9316da9a9b2a47cdc.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "7cf0c1aff6e0559c",
+          "alt": {
+            "en": "Passengers wait under a shelter beside a red double-decker bus on route 271.",
+            "zh": "乘客在站棚下候车，旁边停着红色的 271 路双层巴士。"
+          },
+          "small": "media/hong-kong/small/8314acf92356fdcf59ed21cf.webp",
+          "thumb": "media/hong-kong/thumb/8314acf92356fdcf59ed21cf.webp",
+          "hd": "media/hong-kong/hd/8314acf92356fdcf59ed21cf.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "e161a21d264a92e0",
+          "alt": {
+            "en": "A red taxi crosses a yellow box junction between two rows of high-rises.",
+            "zh": "红色出租车穿过高楼之间的黄色网格路口。"
+          },
+          "small": "media/hong-kong/small/eb941dd899a86358bc7399f9.webp",
+          "thumb": "media/hong-kong/thumb/eb941dd899a86358bc7399f9.webp",
+          "hd": "media/hong-kong/hd/eb941dd899a86358bc7399f9.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "ba03bfa841ad34cf",
+          "alt": {
+            "en": "An illuminated Ferris wheel stands below cloud-shrouded towers across the harbour.",
+            "zh": "海港对岸，摩天轮在低云笼罩的高楼下亮起灯光。"
+          },
+          "small": "media/hong-kong/small/01bb84e58a6de3e076aef935.webp",
+          "thumb": "media/hong-kong/thumb/01bb84e58a6de3e076aef935.webp",
+          "hd": "media/hong-kong/hd/01bb84e58a6de3e076aef935.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5c363cc4781e1bf3",
+          "alt": {
+            "en": "A statue holds a glowing sphere above the crowd against the harbour skyline.",
+            "zh": "海港楼群前，一座雕像在人群上方高举发光的圆球。"
+          },
+          "small": "media/hong-kong/small/bb561c988015ffbeaafe27f8.webp",
+          "thumb": "media/hong-kong/thumb/bb561c988015ffbeaafe27f8.webp",
+          "hd": "media/hong-kong/hd/bb561c988015ffbeaafe27f8.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "14f73aabe779714c",
+          "alt": {
+            "en": "Blue and orange light trails curve across an intersection beneath tall buildings.",
+            "zh": "蓝色和橙色的光轨划过高楼下的路口。"
+          },
+          "small": "media/hong-kong/small/f0ea2d11102de2b6a78863d3.webp",
+          "thumb": "media/hong-kong/thumb/f0ea2d11102de2b6a78863d3.webp",
+          "hd": "media/hong-kong/hd/f0ea2d11102de2b6a78863d3.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "d24767ea526778b8",
+          "alt": {
+            "en": "A red taxi follows a line of tail lights down a narrow street.",
+            "zh": "红色出租车沿着窄街，跟在一串尾灯后面。"
+          },
+          "small": "media/hong-kong/small/c0fced764829b965dadad089.webp",
+          "thumb": "media/hong-kong/thumb/c0fced764829b965dadad089.webp",
+          "hd": "media/hong-kong/hd/c0fced764829b965dadad089.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "3aa78edbbe385575",
+          "alt": {
+            "en": "People gather beside a red neon sign in the shape of a cow.",
+            "zh": "几个人聚在红色的牛形霓虹灯旁。"
+          },
+          "small": "media/hong-kong/small/b042e57a823aab82b0fa6bec.webp",
+          "thumb": "media/hong-kong/thumb/b042e57a823aab82b0fa6bec.webp",
+          "hd": "media/hong-kong/hd/b042e57a823aab82b0fa6bec.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "059421d1d177daa0",
+          "alt": {
+            "en": "People cluster in the headlights of a taxi at a sloping junction.",
+            "zh": "斜坡路口，几个人聚在出租车的灯光里。"
+          },
+          "small": "media/hong-kong/small/bf5e824c61ca1796cfabb257.webp",
+          "thumb": "media/hong-kong/thumb/bf5e824c61ca1796cfabb257.webp",
+          "hd": "media/hong-kong/hd/bf5e824c61ca1796cfabb257.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "17ff9b2910e1bb56",
+          "alt": {
+            "en": "Pedestrians fill a narrow street beneath pink and white neon signs.",
+            "zh": "粉色和白色的霓虹招牌下，狭窄的街道上满是行人。"
+          },
+          "small": "media/hong-kong/small/33ec64fdcc5f57526ad58c3d.webp",
+          "thumb": "media/hong-kong/thumb/33ec64fdcc5f57526ad58c3d.webp",
+          "hd": "media/hong-kong/hd/33ec64fdcc5f57526ad58c3d.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "0db37c717dad7ed2",
+          "alt": {
+            "en": "A red taxi blurs past direction signs beneath a brightly lit curved façade.",
+            "zh": "弧形楼面亮着暖光，路牌下掠过红色出租车的虚影。"
+          },
+          "small": "media/hong-kong/small/5b5e0fe2eab3f18d29f2210e.webp",
+          "thumb": "media/hong-kong/thumb/5b5e0fe2eab3f18d29f2210e.webp",
+          "hd": "media/hong-kong/hd/5b5e0fe2eab3f18d29f2210e.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "0ba4bc274ab93957",
+          "alt": {
+            "en": "A single lamp lights a steep staircase between buildings wrapped in tarps.",
+            "zh": "一盏路灯照亮楼间陡峭的台阶，旁边的楼面蒙着彩色篷布。"
+          },
+          "small": "media/hong-kong/small/209bf5ac3c6bf42b1bd08189.webp",
+          "thumb": "media/hong-kong/thumb/209bf5ac3c6bf42b1bd08189.webp",
+          "hd": "media/hong-kong/hd/209bf5ac3c6bf42b1bd08189.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "5d4f320eec9a14d3",
+          "alt": {
+            "en": "People stand and sit beside bags along a crowded covered walkway.",
+            "zh": "有顶的通道里挤满了人，有人坐在一排包袋旁。"
+          },
+          "small": "media/hong-kong/small/5c4deaeae9f732b0367187af.webp",
+          "thumb": "media/hong-kong/thumb/5c4deaeae9f732b0367187af.webp",
+          "hd": "media/hong-kong/hd/5c4deaeae9f732b0367187af.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "a2c4aacd8e7f471a",
+          "alt": {
+            "en": "A double-decker bus pulls up beside a crowd under rows of shop signs.",
+            "zh": "一排排店招下，双层巴士停靠在拥挤的车站旁。"
+          },
+          "small": "media/hong-kong/small/0b9762862433f4e539c4651d.webp",
+          "thumb": "media/hong-kong/thumb/0b9762862433f4e539c4651d.webp",
+          "hd": "media/hong-kong/hd/0b9762862433f4e539c4651d.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "f1ca9ac9579a8372",
+          "alt": {
+            "en": "Pink and blue lights colour a dense skyline as low clouds obscure the rooftops.",
+            "zh": "楼群泛着粉色和蓝色的光，低云遮住了部分楼顶。"
+          },
+          "small": "media/hong-kong/small/3b51384cb7d0a059c6d94c9d.webp",
+          "thumb": "media/hong-kong/thumb/3b51384cb7d0a059c6d94c9d.webp",
+          "hd": "media/hong-kong/hd/3b51384cb7d0a059c6d94c9d.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "ae4fd1eec5299ac1",
+          "alt": {
+            "en": "A slender tower rises beyond a strip of water between two clusters of lit buildings.",
+            "zh": "两片灯火之间隔着一道水面，对岸耸立着一座细长的高楼。"
+          },
+          "small": "media/hong-kong/small/f828055ce9ab2914021f6619.webp",
+          "thumb": "media/hong-kong/thumb/f828055ce9ab2914021f6619.webp",
+          "hd": "media/hong-kong/hd/f828055ce9ab2914021f6619.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "1f223b92d1d84a43",
+          "alt": {
+            "en": "A figure in silhouette looks out over a city glowing blue and pink.",
+            "zh": "一道人影伫立在高处，俯瞰蓝光和粉光交织的城市。"
+          },
+          "small": "media/hong-kong/small/bf4406735f8e287c5c83607e.webp",
+          "thumb": "media/hong-kong/thumb/bf4406735f8e287c5c83607e.webp",
+          "hd": "media/hong-kong/hd/bf4406735f8e287c5c83607e.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "0b627ac2520f74ab",
+          "alt": {
+            "en": "A person stretches both arms out on a rocky ledge above the city lights.",
+            "zh": "有人站在岩石上张开双臂，脚下是连片的城市灯火。"
+          },
+          "small": "media/hong-kong/small/1ac004788ea613eb44cb123d.webp",
+          "thumb": "media/hong-kong/thumb/1ac004788ea613eb44cb123d.webp",
+          "hd": "media/hong-kong/hd/1ac004788ea613eb44cb123d.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "00c01cac94abbdec",
+          "alt": {
+            "en": "Two silhouettes stand side by side above a hazy, brightly lit skyline.",
+            "zh": "两个人影并肩站在高处，远处的楼群灯光在薄雾中晕开。"
+          },
+          "small": "media/hong-kong/small/6672fe4f6e069c9af5485dcd.webp",
+          "thumb": "media/hong-kong/thumb/6672fe4f6e069c9af5485dcd.webp",
+          "hd": "media/hong-kong/hd/6672fe4f6e069c9af5485dcd.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "24269943a13db06e",
+          "alt": {
+            "en": "A red taxi rounds the bend at a tunnel entrance below trees and cranes.",
+            "zh": "红色出租车驶过隧道口的弯道，树梢后方露出几台起重机。"
+          },
+          "small": "media/hong-kong/small/27044531d104ba15e9d551c6.webp",
+          "thumb": "media/hong-kong/thumb/27044531d104ba15e9d551c6.webp",
+          "hd": "media/hong-kong/hd/27044531d104ba15e9d551c6.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "418b1e56fbd67155",
+          "alt": {
+            "en": "Two double-decker buses pass each other between tall buildings on a busy road.",
+            "zh": "两辆双层巴士在高楼夹道的繁忙街道上交会。"
+          },
+          "small": "media/hong-kong/small/d91d86a1992dd0c176d3569c.webp",
+          "thumb": "media/hong-kong/thumb/d91d86a1992dd0c176d3569c.webp",
+          "hd": "media/hong-kong/hd/d91d86a1992dd0c176d3569c.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "b4bdcf1c39dad708",
+          "alt": {
+            "en": "Red and gold shop signs hang above a narrow market lane lined with stalls.",
+            "zh": "红底金字的招牌悬在窄巷上方，两侧摆满了摊档。"
+          },
+          "small": "media/hong-kong/small/e3af83e5a3f3a1902a12d523.webp",
+          "thumb": "media/hong-kong/thumb/e3af83e5a3f3a1902a12d523.webp",
+          "hd": "media/hong-kong/hd/e3af83e5a3f3a1902a12d523.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "3ff708ab3a3e881f",
+          "alt": {
+            "en": "A person in a reflective vest stands between red taxis on a shaded street.",
+            "zh": "一名穿反光背心的人站在两辆红色出租车之间。"
+          },
+          "small": "media/hong-kong/small/84449d78c5bc3c3cb4981795.webp",
+          "thumb": "media/hong-kong/thumb/84449d78c5bc3c3cb4981795.webp",
+          "hd": "media/hong-kong/hd/84449d78c5bc3c3cb4981795.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "59f323747921a2e3",
+          "alt": {
+            "en": "A red taxi passes a white façade patterned with arches and deep square openings.",
+            "zh": "一辆红色出租车驶过白色楼房，墙面布满拱门和方形凹窗。"
+          },
+          "small": "media/hong-kong/small/2cffa513853eabfd0d5ecfd2.webp",
+          "thumb": "media/hong-kong/thumb/2cffa513853eabfd0d5ecfd2.webp",
+          "hd": "media/hong-kong/hd/2cffa513853eabfd0d5ecfd2.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "265917bc9c06b838",
+          "alt": {
+            "en": "A panoramic map shows the skyline hidden in the fog beyond the railing.",
+            "zh": "栏杆前的全景导览图上楼宇清晰，远处的城市却隐在浓雾中。"
+          },
+          "small": "media/hong-kong/small/4188fc24da0cf316f80c0ed5.webp",
+          "thumb": "media/hong-kong/thumb/4188fc24da0cf316f80c0ed5.webp",
+          "hd": "media/hong-kong/hd/4188fc24da0cf316f80c0ed5.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "ec6c449e62a2f845",
+          "alt": {
+            "en": "Bare branches rise above the treetops into thick grey mist.",
+            "zh": "一簇光秃的枝条从树冠间伸入灰白色的浓雾。"
+          },
+          "small": "media/hong-kong/small/a38212d4b2d489774532905a.webp",
+          "thumb": "media/hong-kong/thumb/a38212d4b2d489774532905a.webp",
+          "hd": "media/hong-kong/hd/a38212d4b2d489774532905a.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "41c5035143e304a9",
+          "alt": {
+            "en": "Two lamps glow through the fog along a path beneath twisting trees.",
+            "zh": "弯曲的树干下，小路旁两盏灯透过浓雾发出微光。"
+          },
+          "small": "media/hong-kong/small/5c9d8ebfcf294f2f4a56475d.webp",
+          "thumb": "media/hong-kong/thumb/5c9d8ebfcf294f2f4a56475d.webp",
+          "hd": "media/hong-kong/hd/5c9d8ebfcf294f2f4a56475d.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "82d305e881832cb6",
+          "alt": {
+            "en": "Escalators crisscross in front of bright windows in an atrium.",
+            "zh": "中庭明亮的窗前，几段扶梯交错穿行。"
+          },
+          "small": "media/hong-kong/small/7b6323c8183f58654adc5716.webp",
+          "thumb": "media/hong-kong/thumb/7b6323c8183f58654adc5716.webp",
+          "hd": "media/hong-kong/hd/7b6323c8183f58654adc5716.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "a0045e7f437b7e9f",
+          "alt": {
+            "en": "A red taxi crosses yellow stripes below giant digital billboards.",
+            "zh": "巨幅电子广告牌下，一辆红色出租车驶过黄色斑马线。"
+          },
+          "small": "media/hong-kong/small/e2b8437d2af3c8821e695307.webp",
+          "thumb": "media/hong-kong/thumb/e2b8437d2af3c8821e695307.webp",
+          "hd": "media/hong-kong/hd/e2b8437d2af3c8821e695307.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "c2a8ba01c4196930",
+          "alt": {
+            "en": "A narrow alley lined with pipes and vents opens onto a patch of bright light.",
+            "zh": "两侧布满管道和通风口的窄巷尽头透进一片亮光。"
+          },
+          "small": "media/hong-kong/small/e92e8fe749a34c792ed5102e.webp",
+          "thumb": "media/hong-kong/thumb/e92e8fe749a34c792ed5102e.webp",
+          "hd": "media/hong-kong/hd/e92e8fe749a34c792ed5102e.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "fa96d75ecd7c05dc",
+          "alt": {
+            "en": "Diners sit beneath pendant lights beside windows shaded by wooden blinds.",
+            "zh": "吊灯下，食客坐在装有木百叶帘的窗边。"
+          },
+          "small": "media/hong-kong/small/6a94b4d2da10cca6c4b3bd3b.webp",
+          "thumb": "media/hong-kong/thumb/6a94b4d2da10cca6c4b3bd3b.webp",
+          "hd": "media/hong-kong/hd/6a94b4d2da10cca6c4b3bd3b.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "e28f861ba1b8602f",
+          "alt": {
+            "en": "Rows of colourful lanterns span a pedestrian lane lined with market stalls.",
+            "zh": "一串串彩色灯笼横跨步行街，沿街排列着小摊。"
+          },
+          "small": "media/hong-kong/small/a149f3f5722af1c77a366691.webp",
+          "thumb": "media/hong-kong/thumb/a149f3f5722af1c77a366691.webp",
+          "hd": "media/hong-kong/hd/a149f3f5722af1c77a366691.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "c95d0d3232056de0",
+          "alt": {
+            "en": "Three pedestrians, one holding a pale umbrella, walk along a sunlit pavement.",
+            "zh": "三名行人走在阳光下的人行道上，其中一人撑着浅色的伞。"
+          },
+          "small": "media/hong-kong/small/0ad348eb257680fe0f98b6db.webp",
+          "thumb": "media/hong-kong/thumb/0ad348eb257680fe0f98b6db.webp",
+          "hd": "media/hong-kong/hd/0ad348eb257680fe0f98b6db.webp",
+          "width": 1706,
+          "height": 2560
+        },
+        {
+          "id": "de1ff76a35887e99",
+          "alt": {
+            "en": "Looking down through steel trusses at an escalator and a suspended silver sculpture.",
+            "zh": "透过交错的钢架向下看，扶梯旁悬着一组银色雕塑。"
+          },
+          "small": "media/hong-kong/small/d344fee393adf6fa8fc2e534.webp",
+          "thumb": "media/hong-kong/thumb/d344fee393adf6fa8fc2e534.webp",
+          "hd": "media/hong-kong/hd/d344fee393adf6fa8fc2e534.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "9560810235491a62",
+          "alt": {
+            "en": "A white yacht crosses the harbour in front of a skyline backed by hills.",
+            "zh": "一艘白色游艇驶过港湾，对岸的楼群背靠山峦。"
+          },
+          "small": "media/hong-kong/small/47ba2f91aa9ace99e4c46d86.webp",
+          "thumb": "media/hong-kong/thumb/47ba2f91aa9ace99e4c46d86.webp",
+          "hd": "media/hong-kong/hd/47ba2f91aa9ace99e4c46d86.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "da811f6d8ece69cf",
+          "alt": {
+            "en": "A curved canopy shades part of a busy promenade where people cast long shadows.",
+            "zh": "弧形顶棚遮住一段滨海步道，来往行人的影子拉得很长。"
+          },
+          "small": "media/hong-kong/small/c94eae04ba040f859d01fdf9.webp",
+          "thumb": "media/hong-kong/thumb/c94eae04ba040f859d01fdf9.webp",
+          "hd": "media/hong-kong/hd/c94eae04ba040f859d01fdf9.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "fba0ed3a27a0e737",
+          "alt": {
+            "en": "A sunlit handrail leads toward the harbour skyline across rippling water.",
+            "zh": "阳光照在弧形栏杆上，波光粼粼的水面尽头是对岸的高楼。"
+          },
+          "small": "media/hong-kong/small/7c6be58d5a5c212e431f09fd.webp",
+          "thumb": "media/hong-kong/thumb/7c6be58d5a5c212e431f09fd.webp",
+          "hd": "media/hong-kong/hd/7c6be58d5a5c212e431f09fd.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "05217a44cdaaec5a",
+          "alt": {
+            "en": "Visitors lean on the waterfront railing while others gather under curved canopies.",
+            "zh": "游客倚着海边的栏杆，还有人聚在弧形顶棚下。"
+          },
+          "small": "media/hong-kong/small/dd6031a29542749d674d1023.webp",
+          "thumb": "media/hong-kong/thumb/dd6031a29542749d674d1023.webp",
+          "hd": "media/hong-kong/hd/dd6031a29542749d674d1023.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "342884fb20f7cacd",
+          "alt": {
+            "en": "A crowd surrounds a waterfront statue with one arm raised against the skyline.",
+            "zh": "人群簇拥着海边的雕像，雕像高举的手臂映衬着对岸的楼群。"
+          },
+          "small": "media/hong-kong/small/a385bd9e5ae6293a2f944db3.webp",
+          "thumb": "media/hong-kong/thumb/a385bd9e5ae6293a2f944db3.webp",
+          "hd": "media/hong-kong/hd/a385bd9e5ae6293a2f944db3.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "c24072461db4278b",
+          "alt": {
+            "en": "A close view of a bronze-coloured figure balancing a reflective sphere on one hand.",
+            "zh": "近看古铜色雕像，一只手高高托起映着周围景物的圆球。"
+          },
+          "small": "media/hong-kong/small/d72403dfb342e2b75feb3f92.webp",
+          "thumb": "media/hong-kong/thumb/d72403dfb342e2b75feb3f92.webp",
+          "hd": "media/hong-kong/hd/d72403dfb342e2b75feb3f92.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "c6e45d57a4689e26",
+          "alt": {
+            "en": "A raised phone frames the illuminated skyline beyond a crowd at the water’s edge.",
+            "zh": "水边的人群中，一部高举的手机将对岸的灯火收入画面。"
+          },
+          "small": "media/hong-kong/small/305b6c72930c0423ca605ffa.webp",
+          "thumb": "media/hong-kong/thumb/305b6c72930c0423ca605ffa.webp",
+          "hd": "media/hong-kong/hd/305b6c72930c0423ca605ffa.webp",
+          "width": 2560,
+          "height": 1707
+        }
+      ]
+    },
+    {
+      "id": "macao",
+      "name": {
+        "en": "Macao",
+        "zh": "澳门"
+      },
+      "country": {
+        "en": "China",
+        "zh": "中国"
+      },
+      "lat": 22.1987,
+      "lon": 113.5439,
+      "photos": [
+        {
+          "id": "7c001186cadb216d",
+          "alt": {
+            "en": "Golden lights trace the flared sides of a tower above a cluster of low rooftops.",
+            "zh": "低矮的屋顶上方，金色灯光勾勒出高塔向外舒展的轮廓。"
+          },
+          "small": "media/macao/small/d606dfd65ec97bde7bab8f49.webp",
+          "thumb": "media/macao/thumb/d606dfd65ec97bde7bab8f49.webp",
+          "hd": "media/macao/hd/d606dfd65ec97bde7bab8f49.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "6ccf4387b17f28ec",
+          "alt": {
+            "en": "A white bust stands among green leaves in front of an arched window.",
+            "zh": "绿叶环绕着一尊白色半身像，后方是一扇拱窗。"
+          },
+          "small": "media/macao/small/a0f009c4a2c6df3870a5d160.webp",
+          "thumb": "media/macao/thumb/a0f009c4a2c6df3870a5d160.webp",
+          "hd": "media/macao/hd/a0f009c4a2c6df3870a5d160.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "7b4dd2774a85f443",
+          "alt": {
+            "en": "A crowd gathers near a bus beneath the colorful Casino Lisboa sign.",
+            "zh": "五彩的葡京娱乐场招牌下，巴士旁聚集了许多人。"
+          },
+          "small": "media/macao/small/65ac87c2c709ef63c5ba87c0.webp",
+          "thumb": "media/macao/thumb/65ac87c2c709ef63c5ba87c0.webp",
+          "hd": "media/macao/hd/65ac87c2c709ef63c5ba87c0.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "f85fcd58fddf3fe3",
+          "alt": {
+            "en": "The Wynn sign and a fan-shaped tower rise above rippling water.",
+            "zh": "水面泛着涟漪，对岸的永利招牌后方耸立着一座扇形高楼。"
+          },
+          "small": "media/macao/small/34ee3e1f5886d764f92fb7ce.webp",
+          "thumb": "media/macao/thumb/34ee3e1f5886d764f92fb7ce.webp",
+          "hd": "media/macao/hd/34ee3e1f5886d764f92fb7ce.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "d0c4e8de3ca43374",
+          "alt": {
+            "en": "Two dark sedans with gleaming chrome trim are parked outside a row of white columns.",
+            "zh": "两辆深色轿车停在白色廊柱前，车身的镀铬饰条闪着光。"
+          },
+          "small": "media/macao/small/27d300957763df308727afc9.webp",
+          "thumb": "media/macao/thumb/27d300957763df308727afc9.webp",
+          "hd": "media/macao/hd/27d300957763df308727afc9.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "c630e984424f248d",
+          "alt": {
+            "en": "Golden animal reliefs encircle a starburst at the center of an ornate ceiling.",
+            "zh": "华丽的天花板上，金色动物浮雕环绕着中央的放射状星纹。"
+          },
+          "small": "media/macao/small/0de4f68a5360afd8267e978b.webp",
+          "thumb": "media/macao/thumb/0de4f68a5360afd8267e978b.webp",
+          "hd": "media/macao/hd/0de4f68a5360afd8267e978b.webp",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "id": "65a7ec2ac346287c",
+          "alt": {
+            "en": "People hold up phones to photograph a tree covered in shimmering golden leaves.",
+            "zh": "人们举起手机，拍摄满树闪烁的金色叶片。"
+          },
+          "small": "media/macao/small/4af9445cfeda40c95dd43ab9.webp",
+          "thumb": "media/macao/thumb/4af9445cfeda40c95dd43ab9.webp",
+          "hd": "media/macao/hd/4af9445cfeda40c95dd43ab9.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "2b9238974e094adf",
+          "alt": {
+            "en": "A spotlight illuminates a glazed figurine in green robes inside a dark display case.",
+            "zh": "暗色展柜里，聚光灯照亮了一尊身穿绿色长袍的彩釉人俑。"
+          },
+          "small": "media/macao/small/cf2daac19949db672d862515.webp",
+          "thumb": "media/macao/thumb/cf2daac19949db672d862515.webp",
+          "hd": "media/macao/hd/cf2daac19949db672d862515.webp",
+          "width": 1707,
+          "height": 2560
+        },
+        {
+          "id": "da1dd5c23ed4bee0",
+          "alt": {
+            "en": "A white lion sculpture painted with colorful flowering branches stands beside a planter of red flowers.",
+            "zh": "白色狮子雕塑身上绘着缤纷的花枝，旁边的花盆里开满红花。"
+          },
+          "small": "media/macao/small/d2f1197a0062679b0d8378a7.webp",
+          "thumb": "media/macao/thumb/d2f1197a0062679b0d8378a7.webp",
+          "hd": "media/macao/hd/d2f1197a0062679b0d8378a7.webp",
+          "width": 2560,
+          "height": 1710
+        },
+        {
+          "id": "6a2a03e5acc1c5af",
+          "alt": {
+            "en": "A red cable car hangs in front of the curving, brightly outlined facade of Wynn Palace.",
+            "zh": "一节红色缆车车厢悬在永利皇宫前，灯带沿着弧形楼体延伸。"
+          },
+          "small": "media/macao/small/ece7cd3f1c4fa1c1906af97a.webp",
+          "thumb": "media/macao/thumb/ece7cd3f1c4fa1c1906af97a.webp",
+          "hd": "media/macao/hd/ece7cd3f1c4fa1c1906af97a.webp",
+          "width": 2560,
+          "height": 1702
+        },
+        {
+          "id": "b571f50f71a712e2",
+          "alt": {
+            "en": "A cable car passes above illuminated fountains and a three-lantern streetlight.",
+            "zh": "缆车从灯光映照的喷泉和一盏三头街灯上方经过。"
+          },
+          "small": "media/macao/small/30d99ee6eba3534cd4632f08.webp",
+          "thumb": "media/macao/thumb/30d99ee6eba3534cd4632f08.webp",
+          "hd": "media/macao/hd/30d99ee6eba3534cd4632f08.webp",
+          "width": 2560,
+          "height": 1702
+        },
+        {
+          "id": "d3d7ee429cfb1a8a",
+          "alt": {
+            "en": "A spotlight picks out an ornate red seat flanked by two tall bird sculptures.",
+            "zh": "聚光灯下，纹饰繁复的红色座椅两旁各立着一尊长腿鸟雕像。"
+          },
+          "small": "media/macao/small/ca37739e9794d07f3e9b3cd4.webp",
+          "thumb": "media/macao/thumb/ca37739e9794d07f3e9b3cd4.webp",
+          "hd": "media/macao/hd/ca37739e9794d07f3e9b3cd4.webp",
+          "width": 2560,
+          "height": 1702
+        },
+        {
+          "id": "6a01e151fdd2ccf0",
+          "alt": {
+            "en": "Streetlamps line a busy shopping arcade beside crowded dining tables.",
+            "zh": "街灯沿着热闹的商店街排开，旁边的餐桌坐满了人。"
+          },
+          "small": "media/macao/small/c10d3eef918544faa9a0a1b5.webp",
+          "thumb": "media/macao/thumb/c10d3eef918544faa9a0a1b5.webp",
+          "hd": "media/macao/hd/c10d3eef918544faa9a0a1b5.webp",
+          "width": 1702,
+          "height": 2560
+        },
+        {
+          "id": "228afedd3179ace5",
+          "alt": {
+            "en": "A small white bridge crosses a blue canal in front of an arched entrance.",
+            "zh": "白色小桥横跨蓝色水道，桥后是一座拱形门楼。"
+          },
+          "small": "media/macao/small/5626f5cc5e8e2be42acbba1b.webp",
+          "thumb": "media/macao/thumb/5626f5cc5e8e2be42acbba1b.webp",
+          "hd": "media/macao/hd/5626f5cc5e8e2be42acbba1b.webp",
+          "width": 1702,
+          "height": 2560
+        },
+        {
+          "id": "53bdd5095dd01b49",
+          "alt": {
+            "en": "Crystal chandeliers hang from a painted ceiling above a red and gold corridor lined with paintings.",
+            "zh": "水晶吊灯从彩绘天花板垂下，红金相间的长廊两侧挂着大幅画作。"
+          },
+          "small": "media/macao/small/4dcdd563dff1b5aa64f5f57c.webp",
+          "thumb": "media/macao/thumb/4dcdd563dff1b5aa64f5f57c.webp",
+          "hd": "media/macao/hd/4dcdd563dff1b5aa64f5f57c.webp",
+          "width": 2560,
+          "height": 1707
+        }
+      ]
+    },
+    {
+      "id": "beijing",
+      "name": {
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "country": {
+        "en": "China",
+        "zh": "中国"
+      },
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "photos": [
+        {
+          "id": "5514b7a27b70a6db",
+          "alt": {
+            "en": "Golden lights trace the two tiers of a gatehouse roof above a long red wall.",
+            "zh": "金色灯线勾出城楼的两重屋檐，楼下红墙向两侧延伸。"
+          },
+          "small": "media/beijing/small/c186c5d25f78ce3a27858493.webp",
+          "thumb": "media/beijing/thumb/c186c5d25f78ce3a27858493.webp",
+          "hd": "media/beijing/hd/c186c5d25f78ce3a27858493.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "08f71f3329341b93",
+          "alt": {
+            "en": "People sit under a dark red umbrella beside a narrow lane lit by warm orange light.",
+            "zh": "窄巷里洒着橙黄的灯光，几个人坐在路边的暗红色大伞下。"
+          },
+          "small": "media/beijing/small/a1df0d0983de535d73a08f69.webp",
+          "thumb": "media/beijing/thumb/a1df0d0983de535d73a08f69.webp",
+          "hd": "media/beijing/hd/a1df0d0983de535d73a08f69.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "2bea8a6f96a901e5",
+          "alt": {
+            "en": "A person in a pale cap and striped jacket sits at a small outdoor table beside a hedge.",
+            "zh": "一位戴浅色帽子、穿条纹外套的人坐在绿篱旁的小桌前。"
+          },
+          "small": "media/beijing/small/a5afa619e90b229fa8fac864.webp",
+          "thumb": "media/beijing/thumb/a5afa619e90b229fa8fac864.webp",
+          "hd": "media/beijing/hd/a5afa619e90b229fa8fac864.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "c8d44f7ca6115626",
+          "alt": {
+            "en": "A shaggy dog rests on the brick step of an open doorway, its head turned to one side.",
+            "zh": "一只长毛狗趴在敞开的门前，前爪搭在砖阶上，歪头望向一旁。"
+          },
+          "small": "media/beijing/small/aa852981eb7c8c08fa5f4437.webp",
+          "thumb": "media/beijing/thumb/aa852981eb7c8c08fa5f4437.webp",
+          "hd": "media/beijing/hd/aa852981eb7c8c08fa5f4437.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "9574955a54cd6465",
+          "alt": {
+            "en": "Sunlight spills over a tiled roof above a red gateway and a carved stone bridge.",
+            "zh": "阳光越过瓦顶，照亮红墙拱门前的石桥栏杆。"
+          },
+          "small": "media/beijing/small/02f28c1800e62e90e3685b53.webp",
+          "thumb": "media/beijing/thumb/02f28c1800e62e90e3685b53.webp",
+          "hd": "media/beijing/hd/02f28c1800e62e90e3685b53.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "2114f79ae422aac7",
+          "alt": {
+            "en": "Overhanging pine branches shade a red wall where two golden arches frame a sunlit path.",
+            "zh": "松枝垂在红墙上方，两道金黄色的拱门框住洒满阳光的小路。"
+          },
+          "small": "media/beijing/small/3bdc7725561f6eebf42d4e68.webp",
+          "thumb": "media/beijing/thumb/3bdc7725561f6eebf42d4e68.webp",
+          "hd": "media/beijing/hd/3bdc7725561f6eebf42d4e68.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "f02e783e397408c5",
+          "alt": {
+            "en": "Carved stone posts recede in a diagonal line against a clear blue sky.",
+            "zh": "蓝天下，一排雕花石栏柱沿斜线向远处延伸。"
+          },
+          "small": "media/beijing/small/14efb1bbe1b91e2bdcfc013f.webp",
+          "thumb": "media/beijing/thumb/14efb1bbe1b91e2bdcfc013f.webp",
+          "hd": "media/beijing/hd/14efb1bbe1b91e2bdcfc013f.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "fdc9ed61434778de",
+          "alt": {
+            "en": "A crowd passes through a tall arch in a red wall beneath blue and gold painted eaves.",
+            "zh": "蓝金彩绘的屋檐下，人群穿过红墙上高大的拱门。"
+          },
+          "small": "media/beijing/small/f4268ad852153073c8202125.webp",
+          "thumb": "media/beijing/thumb/f4268ad852153073c8202125.webp",
+          "hd": "media/beijing/hd/f4268ad852153073c8202125.webp",
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "id": "13660586a2e90632",
+          "alt": {
+            "en": "People gather on the stone steps below painted eaves and tall wooden lattice doors.",
+            "zh": "彩绘屋檐下立着高大的木格门，人们聚在门前的石阶上。"
+          },
+          "small": "media/beijing/small/e47a8770d80daf756a43fabe.webp",
+          "thumb": "media/beijing/thumb/e47a8770d80daf756a43fabe.webp",
+          "hd": "media/beijing/hd/e47a8770d80daf756a43fabe.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "82a913a4a3dd31eb",
+          "alt": {
+            "en": "Sunlight catches a red wall and the painted beams beneath a long, upturned roof.",
+            "zh": "阳光照在红墙和彩绘梁枋上，长长的屋檐在墙角向上翘起。"
+          },
+          "small": "media/beijing/small/6f4b5741e72579851032880b.webp",
+          "thumb": "media/beijing/thumb/6f4b5741e72579851032880b.webp",
+          "hd": "media/beijing/hd/6f4b5741e72579851032880b.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "a3e084308762d8b8",
+          "alt": {
+            "en": "Crowds fill the stone terraces and stairs around a round hall with three tiers of blue roofs.",
+            "zh": "三重蓝瓦屋顶的圆殿前，层层石台和台阶上站满了人。"
+          },
+          "small": "media/beijing/small/b2eab1a4098685bfc4361078.webp",
+          "thumb": "media/beijing/thumb/b2eab1a4098685bfc4361078.webp",
+          "hd": "media/beijing/hd/b2eab1a4098685bfc4361078.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "b5e597e42a0ad6d4",
+          "alt": {
+            "en": "A shaft of warm light falls across visitors and red pillars beneath a dark painted ceiling.",
+            "zh": "深色的彩绘天花板下，一束暖光斜照在红柱和游人身上。"
+          },
+          "small": "media/beijing/small/8adef2949a8efc92c1a9e710.webp",
+          "thumb": "media/beijing/thumb/8adef2949a8efc92c1a9e710.webp",
+          "hd": "media/beijing/hd/8adef2949a8efc92c1a9e710.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "4435841cf26a01a1",
+          "alt": {
+            "en": "Rows of gold studs line a pair of closed red doors beneath a sunlit arch.",
+            "zh": "阳光照亮拱门的一侧，紧闭的两扇红门上排列着金色门钉。"
+          },
+          "small": "media/beijing/small/d6078e239d7caf75c3db0704.webp",
+          "thumb": "media/beijing/thumb/d6078e239d7caf75c3db0704.webp",
+          "hd": "media/beijing/hd/d6078e239d7caf75c3db0704.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "cbd1c11967b887cd",
+          "alt": {
+            "en": "Blue light reflects in the windows of a black sedan beneath long strips of ceiling lights.",
+            "zh": "顶棚下灯带平行排列，黑色轿车的车窗上映着蓝光。"
+          },
+          "small": "media/beijing/small/8ef2b691e97b824bd101d69c.webp",
+          "thumb": "media/beijing/thumb/8ef2b691e97b824bd101d69c.webp",
+          "hd": "media/beijing/hd/8ef2b691e97b824bd101d69c.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "cc089d200a2d5dee",
+          "alt": {
+            "en": "People raise their phones beneath two illuminated towers joined high above the street.",
+            "zh": "两座灯光通明的斜塔在高处相连，栏杆旁有人举起手机拍照。"
+          },
+          "small": "media/beijing/small/ba66f7aa05774b947223998e.webp",
+          "thumb": "media/beijing/thumb/ba66f7aa05774b947223998e.webp",
+          "hd": "media/beijing/hd/ba66f7aa05774b947223998e.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "6de85223c96f235a",
+          "alt": {
+            "en": "Across the lake, a small pavilion stands above a stone arch between rows of trees.",
+            "zh": "湖对岸的树木之间，一座小亭立在石拱上方。"
+          },
+          "small": "media/beijing/small/5393bf73000a5d1aadeb0cfb.webp",
+          "thumb": "media/beijing/thumb/5393bf73000a5d1aadeb0cfb.webp",
+          "hd": "media/beijing/hd/5393bf73000a5d1aadeb0cfb.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "24e8101283692f01",
+          "alt": {
+            "en": "A curled, dry lotus leaf stands out among bent stems and their reflections in dark water.",
+            "zh": "一片卷曲的枯荷叶垂在水面上，四周是弯折的荷梗和倒影。"
+          },
+          "small": "media/beijing/small/a6e3031a7b0936284de11626.webp",
+          "thumb": "media/beijing/thumb/a6e3031a7b0936284de11626.webp",
+          "hd": "media/beijing/hd/a6e3031a7b0936284de11626.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "c3d8d91637dc2d35",
+          "alt": {
+            "en": "A mandarin duck with bright orange wing feathers floats above its reflection in still water.",
+            "zh": "一只长着橙色扇状翼羽的鸳鸯浮在静水上，身下映着倒影。"
+          },
+          "small": "media/beijing/small/ecb9a0f36ee155351bc80b7e.webp",
+          "thumb": "media/beijing/thumb/ecb9a0f36ee155351bc80b7e.webp",
+          "hd": "media/beijing/hd/ecb9a0f36ee155351bc80b7e.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "5776bc8740289cf4",
+          "alt": {
+            "en": "Ripples surround a single brown lotus seed pod floating on blue-gray water.",
+            "zh": "一只褐色莲蓬漂在蓝灰色的水面上，四周泛起细细的涟漪。"
+          },
+          "small": "media/beijing/small/39fa6549700c5ca61f2faf06.webp",
+          "thumb": "media/beijing/thumb/39fa6549700c5ca61f2faf06.webp",
+          "hd": "media/beijing/hd/39fa6549700c5ca61f2faf06.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "6c5eb72876986910",
+          "alt": {
+            "en": "A mandarin duck stands on a stone ledge, its orange feet and striped chest in profile.",
+            "zh": "一只鸳鸯侧身站在水边的石沿上，橙色的脚和胸侧的黑白条纹清晰可见。"
+          },
+          "small": "media/beijing/small/6fbce900c8229999528e3440.webp",
+          "thumb": "media/beijing/thumb/6fbce900c8229999528e3440.webp",
+          "hd": "media/beijing/hd/6fbce900c8229999528e3440.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "0c022c70fcca6bdd",
+          "alt": {
+            "en": "A slender pagoda rises above the treetops against layers of hills and a pale golden sky.",
+            "zh": "一座细长的塔从林梢间露出，背后是层叠的山峦和淡金色的天空。"
+          },
+          "small": "media/beijing/small/310b04ecdf76eecee6b5ffd4.webp",
+          "thumb": "media/beijing/thumb/310b04ecdf76eecee6b5ffd4.webp",
+          "hd": "media/beijing/hd/310b04ecdf76eecee6b5ffd4.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "befa865d69631c46",
+          "alt": {
+            "en": "A long stone bridge spans the blue water in a series of arches, with hazy hills beyond.",
+            "zh": "长长的石桥横跨蓝色湖面，一列桥拱后方是朦胧的群山。"
+          },
+          "small": "media/beijing/small/fb66849e89d540a76ca68466.webp",
+          "thumb": "media/beijing/thumb/fb66849e89d540a76ca68466.webp",
+          "hd": "media/beijing/hd/fb66849e89d540a76ca68466.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "876be7506367ad91",
+          "alt": {
+            "en": "Water glows pink and gold through a tangle of dark lotus stems and curled leaves.",
+            "zh": "交错的荷梗和卷曲的荷叶间，水面映出粉红和金色的光。"
+          },
+          "small": "media/beijing/small/8f75230127b2f3ff86835cbf.webp",
+          "thumb": "media/beijing/thumb/8f75230127b2f3ff86835cbf.webp",
+          "hd": "media/beijing/hd/8f75230127b2f3ff86835cbf.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "31bd1f002ac17797",
+          "alt": {
+            "en": "Orange clouds stretch above a dark line of trees, with red reflections among the lotus leaves below.",
+            "zh": "橙红色云霞铺在树梢上方，湖面的荷叶间映着红光。"
+          },
+          "small": "media/beijing/small/d0c7c67a0ff74f5c666aa7ff.webp",
+          "thumb": "media/beijing/thumb/d0c7c67a0ff74f5c666aa7ff.webp",
+          "hd": "media/beijing/hd/d0c7c67a0ff74f5c666aa7ff.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "b5abc3dfb4389769",
+          "alt": {
+            "en": "A brightly lit tiered pavilion rises above a wooded lakeshore under a deep blue sky.",
+            "zh": "深蓝的天空下，灯光照亮了湖岸树林上方的多层楼阁。"
+          },
+          "small": "media/beijing/small/8af532f909f7ff9d9b8fd695.webp",
+          "thumb": "media/beijing/thumb/8af532f909f7ff9d9b8fd695.webp",
+          "hd": "media/beijing/hd/8af532f909f7ff9d9b8fd695.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "9c00c6fc19938028",
+          "alt": {
+            "en": "Rows of columns flank an empty covered walkway that curves away under warm lights.",
+            "zh": "暖灯照亮空荡的长廊，两侧廊柱沿着弯道延伸。"
+          },
+          "small": "media/beijing/small/59b7d9cc6735a0c38d16fc3b.webp",
+          "thumb": "media/beijing/thumb/59b7d9cc6735a0c38d16fc3b.webp",
+          "hd": "media/beijing/hd/59b7d9cc6735a0c38d16fc3b.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "28362afdd8f0bf6a",
+          "alt": {
+            "en": "Leaf shadows fall across a red arched door and lattice windows beneath sunlit roof tiles.",
+            "zh": "阳光照亮屋瓦，枝叶的影子落在拱门里的红门和一旁的格窗上。"
+          },
+          "small": "media/beijing/small/f58b00a949bdca86c275f3db.webp",
+          "thumb": "media/beijing/thumb/f58b00a949bdca86c275f3db.webp",
+          "hd": "media/beijing/hd/f58b00a949bdca86c275f3db.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "da08375d139ac45b",
+          "alt": {
+            "en": "Headlights reflect on the pavement in front of a brightly lit gate bearing the words “故宫博物院”.",
+            "zh": "城楼上的“故宫博物院”字样被灯光照亮，门前的地面映出一束车灯。"
+          },
+          "small": "media/beijing/small/80cb7d7126069940e8756e22.webp",
+          "thumb": "media/beijing/thumb/80cb7d7126069940e8756e22.webp",
+          "hd": "media/beijing/hd/80cb7d7126069940e8756e22.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "22c8ce340e7bb544",
+          "alt": {
+            "en": "A golden pavilion roof glows in the foreground, with illuminated high-rises against the dark sky.",
+            "zh": "近处的亭顶泛着金光，远处高楼的灯光点缀着深色的天空。"
+          },
+          "small": "media/beijing/small/859ac40aae89e7f4f5158971.webp",
+          "thumb": "media/beijing/thumb/859ac40aae89e7f4f5158971.webp",
+          "hd": "media/beijing/hd/859ac40aae89e7f4f5158971.webp",
+          "width": 1709,
+          "height": 2560
+        }
+      ]
+    }
+  ],
+  "playlist": [
+    {
+      "title": "I Was Never There - The Weeknd",
+      "src": "media/music/dfeb28ef58a9036aac5f3aae.mp3"
+    },
+    {
+      "title": "Go Crazy - Chris Brown & Young Thug",
+      "src": "media/music/4871f663353a70760469fe31.mp3"
+    },
+    {
+      "title": "What Do You Mean? - Justin Bieber",
+      "src": "media/music/ef780c091fa54983460a131f.mp3"
+    },
+    {
+      "title": "I Feel It Coming - The Weeknd",
+      "src": "media/music/d539289ec3290aa2346aa7bd.mp3"
+    }
+  ]
+}

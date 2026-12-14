@@ -1,0 +1,116 @@
+import { t } from './text.js';
+
+const title = document.querySelector('#title');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+let flight;
+
+// The apostrophe itself travels, so its final space is always reserved.
+// The Chinese light has no text and never changes the title's accessible name.
+export function setHeading(lang) {
+  if (title.dataset.language === lang) return;
+  finishOpening();
+  title.dataset.language = lang;
+  title.setAttribute('aria-label', t('site'));
+  title.innerHTML = lang === 'en'
+    ? '<span class="signature"><span class="landing">H</span>ua <span class="landing">S</span>hu<span class="jumper">’</span>s</span> <em>Gallery</em>'
+    : '<span class="signature"><span class="jumper glint" aria-hidden="true"></span><span class="landing">桦</span><span class="landing">树</span>的<span class="baseline"></span></span><em>相册</em>';
+  const brand = document.querySelector('.brand');
+  if (lang === 'en') {
+    brand.replaceChildren(title.querySelector('.signature').textContent + ' ', title.querySelector('em').cloneNode(true));
+  } else brand.textContent = t('site');
+}
+
+export function finishOpening() {
+  title.classList.remove('bouncing');
+  flight?.cancel();
+  flight = undefined;
+}
+
+// Work in CSS pixels, relative to the mark's resting position. Use actual
+// ink bounds, not the top of the line box, for both landings. All spans
+// share a baseline even when Gallery wraps onto a second line.
+function trajectory(mark) {
+  const dot = mark.classList.contains('glint');
+  const rect = mark.getBoundingClientRect();
+  const style = getComputedStyle(title);
+  const em = parseFloat(style.fontSize);
+  const context = document.createElement('canvas').getContext('2d');
+  context.font = style.fontWeight + ' ' + style.fontSize + ' ' + style.fontFamily;
+  const center = m => (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2;
+  const glyph = context.measureText(mark.textContent);
+  const originX = rect.left + (dot ? rect.width / 2 : center(glyph));
+  const baseline = dot ? title.querySelector('.baseline').getBoundingClientRect().top : 0;
+  const bottom = dot ? rect.bottom - baseline : glyph.actualBoundingBoxDescent;
+  const [first, second] = Array.from(title.querySelectorAll('.landing'), letter => {
+    const bounds = context.measureText(letter.textContent);
+    return {
+      x: letter.getBoundingClientRect().left + center(bounds) - originX,
+      y: -bounds.actualBoundingBoxAscent - bottom - 1
+    };
+  });
+
+  // Sample three short parabolas once. The browser animates just transform
+  // and opacity, without frame-by-frame DOM reads or layout changes.
+  const frames = [];
+  function arc(from, to, start, end, lift) {
+    for (let i = frames.length ? 1 : 0; i <= 16; i++) {
+      const u = i / 16;
+      const offset = start + (end - start) * u;
+      const x = from.x + (to.x - from.x) * u;
+      const y = from.y + (to.y - from.y) * u - 4 * lift * em * u * (1 - u);
+      const opacity = Math.min(1, offset / .07, dot ? (1 - offset) / .09 : 1);
+      frames.push({offset, transform:'translate3d(' + x + 'px,' + y + 'px,0)', opacity});
+    }
+  }
+  arc({x:first.x - .28*em, y:first.y - .52*em}, first, 0, .23, .12);
+  arc(first, second, .23, .63, .51);
+  arc(second, {x:0, y:0}, .63, 1, .38);
+  return frames;
+}
+
+// Let the first batch of film tiles paint before the short first hop. Start
+// after three regular frames, with a time limit for slower displays. The
+// enter button and keyboard stay live throughout.
+function filmPainted() {
+  return new Promise(resolve => {
+    const start = performance.now();
+    let last = start, steady = 0;
+    function frame(now) {
+      steady = now - last < 45 ? steady + 1 : 0;
+      last = now;
+      if (steady >= 3 || now - start >= 1200 || !title.classList.contains('bouncing')) resolve();
+      else requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  });
+}
+
+export async function playOpening() {
+  if (reduced.matches || !title.animate) return;
+  const mark = title.querySelector('.jumper');
+  title.classList.add('bouncing');
+  try {
+    const painted = filmPainted();
+    // Wait for the local display face, never for every photo on the page.
+    // On a slow or failed font load, restore the static title promptly.
+    if (document.fonts && !mark.classList.contains('glint')) {
+      const loaded = await Promise.race([
+        document.fonts.load('400 64px Italiana', 'HS’'),
+        new Promise(resolve => setTimeout(() => resolve(null), 1100))
+      ]);
+      if (!loaded?.length) return;
+    }
+    await painted;
+    if (!title.classList.contains('bouncing') || !mark.isConnected) return;
+    flight = mark.animate(trajectory(mark), {id:'title-bounce', duration:1450, easing:'linear'});
+    await flight.finished;
+  } catch {
+    // Leaving, resizing or changing language can cancel a pending flight.
+  } finally {
+    finishOpening();
+  }
+}
+
+window.addEventListener('resize', finishOpening);
+window.addEventListener('pagehide', finishOpening);
+reduced.addEventListener('change', finishOpening);

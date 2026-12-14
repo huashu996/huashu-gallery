@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">
+  <defs>
+    <polygon id="star" points="0,-1 .22451,-.30902 .95106,-.30902 .36327,.11803 .58779,.80902 0,.38197 -.58779,.80902 -.36327,.11803 -.95106,-.30902 -.22451,-.30902"/>
+  </defs>
+  <rect width="30" height="20" fill="#de2910"/>
+  <g fill="#ffde00">
+    <use href="#star" transform="translate(5 5) scale(3)"/>
+    <use href="#star" transform="translate(10 2) rotate(239.036)"/>
+    <use href="#star" transform="translate(12 4) rotate(261.870)"/>
+    <use href="#star" transform="translate(12 7) rotate(-74.055)"/>
+    <use href="#star" transform="translate(10 9) rotate(-51.340)"/>
+  </g>
+</svg>

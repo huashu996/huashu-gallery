@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="Hua Shu’s Gallery · 桦树的相册">
+  <title>Hua Shu’s Gallery</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/italiana-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="directory.css">
+  <link rel="stylesheet" href="globe.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body data-view="intro">
+  <noscript>Please enable JavaScript to view the gallery. 请启用 JavaScript 浏览相册。</noscript>
+  <header class="bar">
+    <div class="identity"><img src="mark.svg" alt="" width="38" height="38"><span class="brand"></span></div>
+    <button id="back" class="plain" data-label="back" hidden><i data-icon="left"></i><span data-text="back"></span></button>
+    <button id="home" data-label="goHome" hidden><i data-icon="home"></i><span data-text="home"></span></button>
+    <div id="player" role="group" data-label="player" hidden>
+      <button id="playlistToggle" aria-controls="playlist" aria-expanded="false">
+        <i data-icon="playlist"></i><span id="track"></span>
+      </button>
+      <button id="prevTrack" data-label="prevTrack"><i data-icon="prevTrack"></i></button>
+      <button id="play"><i></i><span></span></button>
+      <button id="nextTrack" data-label="nextTrack"><i data-icon="nextTrack"></i></button>
+      <button id="mute"><i></i></button>
+      <section id="playlist" aria-labelledby="playlistTitle" hidden>
+        <div class="playlist-head">
+          <h2 id="playlistTitle" data-text="playlist"></h2>
+          <span id="trackCount"></span>
+          <span id="shuffle" hidden><i data-icon="shuffle"></i><span data-text="shuffle"></span></span>
+          <button id="closePlaylist" data-label="closePlaylist"><i data-icon="close"></i></button>
+        </div>
+        <div id="trackList"></div>
+      </section>
+    </div>
+    <div class="languages" role="group" data-label="language">
+      <button lang="en" data-lang="en">EN</button><span aria-hidden="true">/</span><button lang="zh-CN" data-lang="zh">中文</button>
+    </div>
+    <button id="fullscreen" class="circle" data-fullscreen hidden><i></i></button>
+  </header>
+  <main>
+    <section id="intro" aria-labelledby="title" hidden>
+      <div id="film" aria-hidden="true"></div>
+      <div class="center">
+        <div class="flourish" aria-hidden="true"><i data-icon="spark"></i></div>
+        <h1 id="title"></h1>
+        <button id="enter" class="pill" disabled><span data-text="enter"></span><i data-icon="arrow"></i></button>
+      </div>
+      <div class="key-hint"><i data-icon="keyboard"></i><span data-text="key"></span></div>
+      <button id="motion" class="circle"><i></i></button>
+    </section>
+    <section id="atlas" hidden aria-labelledby="cityHeading">
+      <div id="space">
+        <div id="earth"></div>
+        <div id="earthStatus" role="status" data-text="loading"></div>
+        <div id="mapTools" hidden>
+          <span class="hint" data-text="drag"></span>
+          <div class="tool-group">
+            <button data-label="out" id="zoomOut"><i data-icon="minus"></i></button>
+            <button data-label="in" id="zoomIn"><i data-icon="plus"></i></button>
+            <button data-label="reset" id="reset"><i data-icon="reset"></i></button>
+          </div>
+        </div>
+      </div>
+      <div id="directory">
+        <div class="index-heading"><h1 tabindex="-1" id="cityHeading" data-text="cities"></h1><span id="total"></span></div>
+        <nav id="cities" data-label="cities"></nav>
+      </div>
+    </section>
+    <section id="album" hidden aria-labelledby="cityName">
+      <div class="city-title">
+        <div><p id="country" class="caps"></p><h1 id="cityName" tabindex="-1"></h1></div>
+        <div class="details"><span id="photoCount"></span><button id="share" class="circle" data-label="copy"><i data-icon="link"></i></button></div>
+      </div>
+      <div id="grid"></div>
+    </section>
+    <section id="failure" hidden>
+      <p data-text="loadError"></p>
+      <button id="retry" class="pill" data-text="retry"></button>
+    </section>
+  </main>
+  <dialog id="viewer" data-label="view">
+    <div class="viewer-top">
+      <button id="viewerHome" class="circle" data-label="goHome"><i data-icon="home"></i></button>
+      <span id="position" aria-live="polite"></span>
+      <div class="languages" role="group" data-label="language">
+        <button lang="en" data-lang="en">EN</button><span aria-hidden="true">/</span><button lang="zh-CN" data-lang="zh">中文</button>
+      </div>
+      <button id="viewerFullscreen" class="circle" data-fullscreen hidden><i></i></button>
+      <button class="circle" id="close" data-label="close" autofocus><i data-icon="close"></i></button>
+    </div>
+    <div id="gestureArea">
+      <div id="adjacent" aria-hidden="true"></div>
+      <div id="stage"></div>
+    </div>
+    <button class="circle step" id="previous" data-label="previous"><i data-icon="chevLeft"></i></button>
+    <button class="circle step" id="next" data-label="next"><i data-icon="chevRight"></i></button>
+    <p id="imageError" role="status" hidden data-text="imageError"></p>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>
