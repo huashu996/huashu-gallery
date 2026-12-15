@@ -7799,6 +7799,642 @@
           "height": 2560
         }
       ]
+    },
+    {
+      "id": "kuala-lumpur",
+      "name": {
+        "en": "Kuala Lumpur",
+        "zh": "吉隆坡"
+      },
+      "country": {
+        "en": "Malaysia",
+        "zh": "马来西亚",
+        "flag": "my"
+      },
+      "lat": 3.139,
+      "lon": 101.6869,
+      "photos": [
+        {
+          "id": "f46d47f3878f0ee5",
+          "alt": {
+            "en": "The lit tips of the Petronas Twin Towers rise above dark trees and a wet driveway reflecting amber lights.",
+            "zh": "双子塔明亮的塔尖从深色树影后探出，湿润的车道映着暖黄色灯光。"
+          },
+          "small": "media/kuala-lumpur/small/14e6715d98258b5d7f873991.webp",
+          "thumb": "media/kuala-lumpur/thumb/b6d745d76ac92ab569964de7.webp",
+          "hd": "media/kuala-lumpur/hd/e638801dca64fea4949e59d6.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "7167326897ffb4b3",
+          "alt": {
+            "en": "The illuminated Petronas Twin Towers and their skybridge frame a smaller amber-lit building at night.",
+            "zh": "夜晚的双子塔通体明亮，空中连桥下方可见一座亮着暖橙色灯光的楼宇。"
+          },
+          "small": "media/kuala-lumpur/small/561d89fd4e9dcc9368a1bd0a.webp",
+          "thumb": "media/kuala-lumpur/thumb/9c08eac1d7ad76cf2f59c2cc.webp",
+          "hd": "media/kuala-lumpur/hd/7a906f30d8a32e611e1666ec.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "f3a842c9753a282e",
+          "alt": {
+            "en": "Kuala Lumpur Tower stands beside a slender glass skyscraper beyond the turquoise water of an infinity pool.",
+            "zh": "越过碧蓝的无边泳池，吉隆坡塔与一座细长的玻璃摩天楼并立。"
+          },
+          "small": "media/kuala-lumpur/small/9cc07477e3b349a68f753893.webp",
+          "thumb": "media/kuala-lumpur/thumb/74c44ec167c373b937ce4a84.webp",
+          "hd": "media/kuala-lumpur/hd/71348fdebbd8d7bb9e18488f.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "372845e7d6de732e",
+          "alt": {
+            "en": "A swimmer rests at the edge of a sunlit pool facing the Petronas Twin Towers.",
+            "zh": "一名游泳者倚在洒满阳光的池边，前方是双子塔。"
+          },
+          "small": "media/kuala-lumpur/small/398f830745f60dfcf5e0ed14.webp",
+          "thumb": "media/kuala-lumpur/thumb/fe5247c61b97e0869fa15bba.webp",
+          "hd": "media/kuala-lumpur/hd/550cf093cbd0b9645b0beaf1.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "b702949422d9d824",
+          "alt": {
+            "en": "A mirrored ceiling reflects a blue pool above people and lounge chairs on a high terrace.",
+            "zh": "高处露台上摆着躺椅，人群头顶的镜面天花板映出蓝色泳池。"
+          },
+          "small": "media/kuala-lumpur/small/c6e51f5d7fe3fae3d39908fd.webp",
+          "thumb": "media/kuala-lumpur/thumb/b50ca152c78043a95b381e69.webp",
+          "hd": "media/kuala-lumpur/hd/b8a66a168c637dcbcf8c5ba3.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "547cf25ed43b202b",
+          "alt": {
+            "en": "A red and white monorail passes over pedestrians and traffic at an intersection filled with billboards.",
+            "zh": "巨幅广告牌环绕的路口，红白相间的单轨列车从人群和车流上方驶过。"
+          },
+          "small": "media/kuala-lumpur/small/efbcf7a3b50d1d7854e2fec6.webp",
+          "thumb": "media/kuala-lumpur/thumb/66287c752436d489ed07b02b.webp",
+          "hd": "media/kuala-lumpur/hd/1cee0a7de8b5557fbcef1d48.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "55df97d2300ded9c",
+          "alt": {
+            "en": "Palm fronds frame a white tower with a slender pointed spire against a bright blue sky.",
+            "zh": "棕榈叶之间，一座白塔的细长尖顶直指蓝天。"
+          },
+          "small": "media/kuala-lumpur/small/7c52b7ade40a4d5949ea5045.webp",
+          "thumb": "media/kuala-lumpur/thumb/e827756cff6723e1834f54bd.webp",
+          "hd": "media/kuala-lumpur/hd/c7d423e5bc16a7af1c9e6c36.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "6db48becc0f1bd5d",
+          "alt": {
+            "en": "Beyond a tiered fountain and domed buildings, Malaysian flags hang down the face of a white tower.",
+            "zh": "多面马来西亚国旗沿着白色高楼的外墙垂下，前方是圆顶建筑和一座多层喷泉。"
+          },
+          "small": "media/kuala-lumpur/small/4bd4336c8cc967d4994f5e16.webp",
+          "thumb": "media/kuala-lumpur/thumb/3c3ce5792e8f92c1bcb83e25.webp",
+          "hd": "media/kuala-lumpur/hd/a12018df0bddfda67c1b9369.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "d2d185f0b10cb3a3",
+          "alt": {
+            "en": "A faceted blue skyscraper rises above palm trees and lower buildings along a river channel.",
+            "zh": "河道旁的棕榈树与楼群上方，耸立着一座棱角分明的蓝色摩天楼。"
+          },
+          "small": "media/kuala-lumpur/small/b88de10668a78e2f4cbb2582.webp",
+          "thumb": "media/kuala-lumpur/thumb/fdd6bfa9f95edc5ede5c9caa.webp",
+          "hd": "media/kuala-lumpur/hd/05043ae27ea3674020b1e7eb.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "1cf67c9aebad8a6e",
+          "alt": {
+            "en": "Sunlight traces the ribs of overlapping white canopies above trees and striped arches.",
+            "zh": "阳光勾勒出层层交叠的白色伞篷骨架，篷下可见树木和带条纹的拱门。"
+          },
+          "small": "media/kuala-lumpur/small/99f86172edeb592fd6d2d5d2.webp",
+          "thumb": "media/kuala-lumpur/thumb/2f31e86a38ef7ac1a6b7b71e.webp",
+          "hd": "media/kuala-lumpur/hd/3ef0d9f5d2797ab9f63aa565.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "13cf689ba7881d9e",
+          "alt": {
+            "en": "Two people share a black umbrella outside a red temple beneath a blue glass skyscraper.",
+            "zh": "两人在红色庙宇门前共撑一把黑伞，庙宇背后耸立着蓝色玻璃高楼。"
+          },
+          "small": "media/kuala-lumpur/small/a5360332c053016837912dc5.webp",
+          "thumb": "media/kuala-lumpur/thumb/ec72b1df01c31636e34596fb.webp",
+          "hd": "media/kuala-lumpur/hd/680ade94d55e3b1e6610b1de.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "a586a75113f5153d",
+          "alt": {
+            "en": "A red and white monorail crosses above a glowing blue billboard at dusk.",
+            "zh": "暮色中，红白相间的单轨列车驶过亮蓝色广告牌上方。"
+          },
+          "small": "media/kuala-lumpur/small/280c3ff70b501481bffb8e7d.webp",
+          "thumb": "media/kuala-lumpur/thumb/11984cc89ebad6da136d382b.webp",
+          "hd": "media/kuala-lumpur/hd/d62e4dcd2568ae029ee76874.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "d62d3437bcde2113",
+          "alt": {
+            "en": "Kuala Lumpur Tower glows blue and white against dark clouds above the city at twilight.",
+            "zh": "暮色笼罩城市，乌云下的吉隆坡塔亮起蓝白色灯光。"
+          },
+          "small": "media/kuala-lumpur/small/6d65082a555bd2b93cabf284.webp",
+          "thumb": "media/kuala-lumpur/thumb/3ca4b9964a680789bbd97e32.webp",
+          "hd": "media/kuala-lumpur/hd/839ab775beb0b07137de24e1.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "f7fe4835855f567a",
+          "alt": {
+            "en": "Swimmers gather at the edge of a green-lit infinity pool with the Petronas Twin Towers behind them at night.",
+            "zh": "夜晚，几名游泳者聚在泛着绿光的无边泳池边，身后是灯火璀璨的双子塔。"
+          },
+          "small": "media/kuala-lumpur/small/b85c330b8d45c517737ff74c.webp",
+          "thumb": "media/kuala-lumpur/thumb/bf25add070b84e1ab7c4c277.webp",
+          "hd": "media/kuala-lumpur/hd/d9896ac1bc017da050b03e4f.webp",
+          "width": 1709,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "id": "singapore",
+      "name": {
+        "en": "Singapore",
+        "zh": "新加坡"
+      },
+      "country": {
+        "en": "Singapore",
+        "zh": "新加坡",
+        "flag": "sg"
+      },
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "photos": [
+        {
+          "id": "deabcd383bb4f01d",
+          "alt": {
+            "en": "A train runs behind an indoor waterfall cascading from a glass dome into a circular pool.",
+            "zh": "列车从室内瀑布后方驶过，水幕从玻璃穹顶垂落，汇入圆形水池。"
+          },
+          "small": "media/singapore/small/3e55180828b4c258315a6842.webp",
+          "thumb": "media/singapore/thumb/9c83fc5b72f1b258da97a3f4.webp",
+          "hd": "media/singapore/hd/8fe7f3139caa6fa78b0472c0.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "399aecd4236186e7",
+          "alt": {
+            "en": "The three towers of Marina Bay Sands rise above the waterfront, their golden lights reflected in the bay.",
+            "zh": "滨海湾金沙的三座高楼矗立在岸边，金色灯光倒映在水中。"
+          },
+          "small": "media/singapore/small/d414779a923725c2ac46c525.webp",
+          "thumb": "media/singapore/thumb/6504b3d8140d59b7d5f7a357.webp",
+          "hd": "media/singapore/hd/bb330c971f66be5d61bffb42.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "7cd0aeb200460fc4",
+          "alt": {
+            "en": "A boat outlined in amber lights crosses the bay in front of a glowing dome and a row of high-rises.",
+            "zh": "一艘亮着琥珀色灯带的船驶过海湾，对岸的穹顶和一排高楼灯火通明。"
+          },
+          "small": "media/singapore/small/72f178f412417e55c842774a.webp",
+          "thumb": "media/singapore/thumb/fd7a6478e3bdc7f8054a9662.webp",
+          "hd": "media/singapore/hd/86de786da65b3b1b1397f73d.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "6c2b8caff2a5aea5",
+          "alt": {
+            "en": "Crowds gather beneath the illuminated Merlion as it sends an arc of water into the bay.",
+            "zh": "夜色中，人群聚在灯光映照的鱼尾狮下，一道水柱划过弧线，落入海湾。"
+          },
+          "small": "media/singapore/small/8f81a66a596191f26e1ccfdc.webp",
+          "thumb": "media/singapore/thumb/b306735e4269bd7ef7ca3e1c.webp",
+          "hd": "media/singapore/hd/f3e9fb29818bf458ff862a96.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "ee8b4edf5e1c7a81",
+          "alt": {
+            "en": "A crab in a rich red sauce fills the foreground, with diners and blurred waterfront lights beyond.",
+            "zh": "近处的螃蟹浸在浓稠的红色酱汁里，餐桌另一端的人和岸边的灯火虚化成背景。"
+          },
+          "small": "media/singapore/small/f3f1c57033f6120918c2f679.webp",
+          "thumb": "media/singapore/thumb/1d76c4d82034e8249f016dcf.webp",
+          "hd": "media/singapore/hd/2509ed7860201028759a6966.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "388a7f0592f04b2b",
+          "alt": {
+            "en": "A Singapore flag flies beside a warmly lit terrace overlooking the city skyline at night.",
+            "zh": "新加坡国旗在暖灯照亮的露台旁飘扬，远处是夜幕下的城市天际线。"
+          },
+          "small": "media/singapore/small/f04920b1d708368f950747eb.webp",
+          "thumb": "media/singapore/thumb/5656a2d905297e8ddc40c3b7.webp",
+          "hd": "media/singapore/hd/733f4c35e31b4c7ea43e85cc.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "9ecc21980aa8b6ca",
+          "alt": {
+            "en": "Seen through palm fronds, a narrow footbridge crosses turquoise water to a sandy beach.",
+            "zh": "透过棕榈叶俯瞰，一座窄桥横跨碧绿的水面，通往对岸的沙滩。"
+          },
+          "small": "media/singapore/small/4c0845a0d02635041fe008fd.webp",
+          "thumb": "media/singapore/thumb/0379ee0607d47c07690c48aa.webp",
+          "hd": "media/singapore/hd/8731e704874d23e6a90130c4.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "4659720e96fb55ed",
+          "alt": {
+            "en": "Looking up between the branching Supertrees, the lit windows of Marina Bay Sands stand out against the night sky.",
+            "zh": "从超级树伸展的枝架间仰望，滨海湾金沙一扇扇亮着灯的窗户映衬着夜空。"
+          },
+          "small": "media/singapore/small/6e776e9a9969d9968a8fc23c.webp",
+          "thumb": "media/singapore/thumb/e41be98b3a00f6d8f0821473.webp",
+          "hd": "media/singapore/hd/e078fc9b1a76b48ab9ccbaf9.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "6ba6bf3d7d9ef804",
+          "alt": {
+            "en": "A tall atrium with a sloping glass wall overlooks a circular dining area filled with small tables.",
+            "zh": "从高处俯瞰，倾斜的玻璃幕墙下，圆形用餐区里排满了小餐桌。"
+          },
+          "small": "media/singapore/small/d3d7a89ab0918b9e85b84aa5.webp",
+          "thumb": "media/singapore/thumb/5f740a4dea425dbc318cb67f.webp",
+          "hd": "media/singapore/hd/5d0886ac1b39b491e1f9041c.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "802cdb6c509da68d",
+          "alt": {
+            "en": "A curved staircase leads up to a sunlit oval opening in a pale, nearly empty hall.",
+            "zh": "浅色大厅里，一道弧形楼梯通向上方洒满阳光的椭圆形天井。"
+          },
+          "small": "media/singapore/small/8372f78988d55be850bd2ec2.webp",
+          "thumb": "media/singapore/thumb/0123e5d50a4fc02326cb8f51.webp",
+          "hd": "media/singapore/hd/e0c5acbd31b345b6f0562efc.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "8b3eca9a6cb31a21",
+          "alt": {
+            "en": "Two people walk along a campus lawn between a blue and orange “#NUS” sign and the Education Resource Centre.",
+            "zh": "两人走在校园草坪边，一侧是蓝橙相间的“#NUS”标牌，另一侧是教育资源中心。"
+          },
+          "small": "media/singapore/small/c56e806d7ec3e502e0fdffaf.webp",
+          "thumb": "media/singapore/thumb/fc6e170c26caa74267ff0fb0.webp",
+          "hd": "media/singapore/hd/ca3b8d2a7194f3f4ca2db1a0.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "aff5c1219eecc996",
+          "alt": {
+            "en": "A turquoise car passes through patches of sunlight and shade on a tree-lined road.",
+            "zh": "一辆蓝绿色轿车驶过林荫道，车身掠过斑驳的光影。"
+          },
+          "small": "media/singapore/small/ef8ecfba2b36f8f93c39399b.webp",
+          "thumb": "media/singapore/thumb/f045243757aa9d864e7a6960.webp",
+          "hd": "media/singapore/hd/2f313fc1a2b7092c511ba0a4.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "99ccb200c0a201e3",
+          "alt": {
+            "en": "Greenery spills over the tops and between the rounded, ribbed towers of a building.",
+            "zh": "一排圆筒形楼体外墙布满横向纹路，绿植从楼顶和楼体间的空隙探出。"
+          },
+          "small": "media/singapore/small/c9e8337d0c8d9b362321c5ab.webp",
+          "thumb": "media/singapore/thumb/cab9a1c82047770232e86c1d.webp",
+          "hd": "media/singapore/hd/3c8ea389a47867d070a08b78.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "63c56ee100a5ec05",
+          "alt": {
+            "en": "Curving white balconies with dark railings rise in tiers around a skylit courtyard.",
+            "zh": "白色弧形回廊围绕中庭层层向上延伸，深色栏杆勾出曲线，天光从顶部洒下。"
+          },
+          "small": "media/singapore/small/f5f545b1335f8f808bea393e.webp",
+          "thumb": "media/singapore/thumb/9230ecf8db96908708e1ee97.webp",
+          "hd": "media/singapore/hd/c59b9323e7f7d4aa3810c8ca.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "f4473a9265657557",
+          "alt": {
+            "en": "People sit at a roadside shelter beneath broad tree canopies that arch over the road.",
+            "zh": "几个人坐在路旁的候车亭里，两侧的大树在路面上方交织成拱。"
+          },
+          "small": "media/singapore/small/5fc3579371b5dd47b2d0269f.webp",
+          "thumb": "media/singapore/thumb/fd92d091f0766081b02a6104.webp",
+          "hd": "media/singapore/hd/1948720b2a815a897159bc73.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "526efd4a7ab4eabb",
+          "alt": {
+            "en": "Pink flowers hang above the Nanyang Technological University entrance sign and crest beside a shaded campus road.",
+            "zh": "粉色花枝垂在南洋理工大学的校名和校徽上方，旁边的校园道路伸向树荫深处。"
+          },
+          "small": "media/singapore/small/582926b4070f99b682e66e72.webp",
+          "thumb": "media/singapore/thumb/d5e8e5abd414dcc82972928a.webp",
+          "hd": "media/singapore/hd/6516c6afbed5afecc34f7b91.webp",
+          "width": 2560,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "bangkok",
+      "name": {
+        "en": "Bangkok",
+        "zh": "曼谷"
+      },
+      "country": {
+        "en": "Thailand",
+        "zh": "泰国",
+        "flag": "th"
+      },
+      "lat": 13.7563,
+      "lon": 100.5018,
+      "photos": [
+        {
+          "id": "85a0649cb97d9e8f",
+          "alt": {
+            "en": "From above, a long station roof and lines of headlights stretch between high-rises at night.",
+            "zh": "夜色中俯瞰高楼之间的车站，车灯沿着长长的站台顶棚排成数列。"
+          },
+          "small": "media/bangkok/small/ebbace4425d4ec19ab68bc83.webp",
+          "thumb": "media/bangkok/thumb/8264fee645db099c3dc0d266.webp",
+          "hd": "media/bangkok/hd/3c6236c76f2dae2f41feec99.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "78f05fd01d02135f",
+          "alt": {
+            "en": "A golden figure glows beside a gym, its blue and orange signs reflected on the wet pavement.",
+            "zh": "健身房旁的小神龛里金像亮起，湿漉漉的地面映着蓝橙两色的招牌。"
+          },
+          "small": "media/bangkok/small/9afb154a3fcb9582dd6f86af.webp",
+          "thumb": "media/bangkok/thumb/38fffad40a1fb50f3160b0c2.webp",
+          "hd": "media/bangkok/hd/4cc0c46193d3d4d18eaa58a3.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "2407012bb39b709f",
+          "alt": {
+            "en": "A train runs beneath the curved steel beams and skylights of an elevated station.",
+            "zh": "高架车站里，一列列车从弧形钢梁和天窗下驶过。"
+          },
+          "small": "media/bangkok/small/10a0eb6d6d16d01d822fe785.webp",
+          "thumb": "media/bangkok/thumb/c180fa496e422bc237a0a3b9.webp",
+          "hd": "media/bangkok/hd/0c5b23af0149f50b44b47236.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "56b652cc662d7888",
+          "alt": {
+            "en": "An open-sided bus decorated with dancers passes a white gate flying Thai flags.",
+            "zh": "一辆车身绘着舞者的观光巴士驶过白色门楼，楼顶飘着泰国国旗。"
+          },
+          "small": "media/bangkok/small/2b98e907f5d8aa3830ae0e4f.webp",
+          "thumb": "media/bangkok/thumb/6a48f42df9075704127c80f1.webp",
+          "hd": "media/bangkok/hd/2de07cc02ea7b676fb780235.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "af02372b32ae83c0",
+          "alt": {
+            "en": "A huge fanged face fills part of a wall painting as visitors gather at the bright end of the corridor.",
+            "zh": "壁画上张口露出獠牙的巨大面孔占据一侧墙面，游人聚在长廊明亮的尽头。"
+          },
+          "small": "media/bangkok/small/5dc6a5c532578c90ef0951fa.webp",
+          "thumb": "media/bangkok/thumb/83f8aba70da758e53974079b.webp",
+          "hd": "media/bangkok/hd/0b666845c47e666b16927424.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "4ee8b43e716d981e",
+          "alt": {
+            "en": "Visitors walk between a continuous mural and a row of white columns with gilded capitals.",
+            "zh": "游人穿过长廊，一侧是连绵的壁画，另一侧是柱头饰金的白色立柱。"
+          },
+          "small": "media/bangkok/small/5bd49ae8336aebbe8e3c84af.webp",
+          "thumb": "media/bangkok/thumb/a4e8ce0cd3ffe37643fbdeaf.webp",
+          "hd": "media/bangkok/hd/624bc09822f8f772371be69f.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "8baab1c781abcc14",
+          "alt": {
+            "en": "Visitors carrying umbrellas pass white cars in front of brightly tiled roofs and a tall yellow flag.",
+            "zh": "黄旗下，撑伞的游人从白色轿车旁走过，身后是彩瓦铺成的层叠屋顶。"
+          },
+          "small": "media/bangkok/small/94ef73fe33d16c79cee5a705.webp",
+          "thumb": "media/bangkok/thumb/7c7ed985ff36bb583015dff2.webp",
+          "hd": "media/bangkok/hd/21a20d80fad299da7efedca6.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "b63376eb88e4d698",
+          "alt": {
+            "en": "A gilded pavilion stands in front of a white hall with a tall, tiered spire against billowing clouds.",
+            "zh": "金色亭阁后方，白色大殿的层叠尖顶高耸在云团前。"
+          },
+          "small": "media/bangkok/small/92d26411d7c72b42a89336f3.webp",
+          "thumb": "media/bangkok/thumb/763a2f62083fe8d632845a82.webp",
+          "hd": "media/bangkok/hd/4a99e6e1640764e18dda4ea1.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "5c1f293ecc4e87e7",
+          "alt": {
+            "en": "Through a doorway, a row of golden seated Buddhas recedes beneath a red ceiling.",
+            "zh": "从门口望去，红色天花板下一排金色坐佛向内延伸。"
+          },
+          "small": "media/bangkok/small/ab36afc310c4cfc607cdac5e.webp",
+          "thumb": "media/bangkok/thumb/725018ae0d2efa45850fd909.webp",
+          "hd": "media/bangkok/hd/9f81a9f6cf3fdc3ee3b4fb42.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "458f9d67c6760bb6",
+          "alt": {
+            "en": "Lamps hang beside a golden Buddha seated beneath a canopy, with flowers piled high on the altar below.",
+            "zh": "金色华盖下，佛像端坐在层层高台上，周围悬着灯，台前摆满鲜花。"
+          },
+          "small": "media/bangkok/small/b5beb45f9579be8a15d7d4d4.webp",
+          "thumb": "media/bangkok/thumb/3538eb5b7ec895d9c971a5d1.webp",
+          "hd": "media/bangkok/hd/0a1f335cb5015c38a0fa0f1f.webp",
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "id": "65a94806135ec32d",
+          "alt": {
+            "en": "A standing golden figure catches the light between an orange hotel sign and a parked tuk-tuk.",
+            "zh": "橙色旅馆招牌与停靠的嘟嘟车之间，一尊立像泛着金光。"
+          },
+          "small": "media/bangkok/small/748053f202ad4c0fde3dc295.webp",
+          "thumb": "media/bangkok/thumb/63004b720c76e89edfc4a27d.webp",
+          "hd": "media/bangkok/hd/22b14cfa1eec3e07d6c3f04b.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "75b3b6bd9e9ca399",
+          "alt": {
+            "en": "Overhead wires cross a narrow lane lined with shop signs, bright stalls and pedestrians.",
+            "zh": "密密的电线横跨窄巷，行人从层叠的招牌和灯火通明的摊位旁走过。"
+          },
+          "small": "media/bangkok/small/c66a33d673fd2cd452afd0d3.webp",
+          "thumb": "media/bangkok/thumb/e91ef3db94d5d107cc8ba43e.webp",
+          "hd": "media/bangkok/hd/c7518bf06b429d38f08d455a.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "cea42ca51a04b0c4",
+          "alt": {
+            "en": "A tall illuminated sign advertising bird’s nest rises above a crowded night market and a red stall umbrella.",
+            "zh": "夜市里人群熙攘，红色摊伞上方亮着一块写有“东方燕窝”的竖招牌。"
+          },
+          "small": "media/bangkok/small/ffe37e414866f7e879fd792b.webp",
+          "thumb": "media/bangkok/thumb/bdd02dee6d4dd486c8e242b7.webp",
+          "hd": "media/bangkok/hd/886bc4411df0ad4297bba64d.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "f594d9c4b76f5a4f",
+          "alt": {
+            "en": "A man in a white cap carries a golden dragon head past a brightly lit restaurant.",
+            "zh": "戴白帽的男子举着金色龙头，从灯光明亮的餐馆门前走过。"
+          },
+          "small": "media/bangkok/small/485a4d24148b4e0368154676.webp",
+          "thumb": "media/bangkok/thumb/e37b50c8eb024a48a8583737.webp",
+          "hd": "media/bangkok/hd/bd861c899902d2992c8a30e6.webp",
+          "width": 2560,
+          "height": 1709
+        },
+        {
+          "id": "b449f6e9726fdf00",
+          "alt": {
+            "en": "An elevated train sweeps past office towers above a stream of headlights at night.",
+            "zh": "夜色中，高架列车掠过写字楼，桥下车灯汇成一条光带。"
+          },
+          "small": "media/bangkok/small/64e62f56bc8fd99dfcbf3abd.webp",
+          "thumb": "media/bangkok/thumb/c15f781ee4416d5c13f1f77d.webp",
+          "hd": "media/bangkok/hd/15b63867d002b3afa0d868eb.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "d1846d31a235e18a",
+          "alt": {
+            "en": "Two rows of palms frame a stepped walkway between elevated tracks and a glass building.",
+            "zh": "高架轨道与玻璃大楼之间，两排棕榈树沿着步道的台阶向远处延伸。"
+          },
+          "small": "media/bangkok/small/868fe301f2ce86a7efdfb99c.webp",
+          "thumb": "media/bangkok/thumb/c4304d6c9c039a20b093b7a3.webp",
+          "hd": "media/bangkok/hd/46ce615272de23ab3ec2599c.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "fab5fcab848c699d",
+          "alt": {
+            "en": "A clock tower marks one end of a covered footbridge above a pink taxi and other traffic.",
+            "zh": "带顶的人行天桥一端立着钟楼，粉色出租车和其他车辆从桥下驶过。"
+          },
+          "small": "media/bangkok/small/8787b83e12084a254d3685a9.webp",
+          "thumb": "media/bangkok/thumb/b5406ec0b0e9406603aeb494.webp",
+          "hd": "media/bangkok/hd/fdb8a217cea281d2ca0ba5c4.webp",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "id": "313eae3850bbf4fa",
+          "alt": {
+            "en": "A train curves high above a gold mosaic shrine surrounded by orange marigolds.",
+            "zh": "列车沿高架弯道驶过，下方的金色镶嵌神龛被橙黄色万寿菊簇拥。"
+          },
+          "small": "media/bangkok/small/31f5009b3501790f91fbb85b.webp",
+          "thumb": "media/bangkok/thumb/f45d19e80e16dfb7deb23d9c.webp",
+          "hd": "media/bangkok/hd/78df06fb8e2baeb9c611ece3.webp",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "id": "65ef68e76b485840",
+          "alt": {
+            "en": "A train follows the lower of two curving concrete viaducts beside a red traffic light.",
+            "zh": "红色信号灯旁，两层水泥高架桥弯向一侧，列车行驶在下层轨道上。"
+          },
+          "small": "media/bangkok/small/6a088922d8265f2190c8f234.webp",
+          "thumb": "media/bangkok/thumb/202e6d21304d4e2cb4ef00b1.webp",
+          "hd": "media/bangkok/hd/76f25642e91644be55fd464b.webp",
+          "width": 2560,
+          "height": 1709
+        }
+      ]
     }
   ],
   "playlist": [

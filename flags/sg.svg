@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 144">
+  <defs>
+    <polygon id="star" points="0,-6.4 1.437,-1.978 6.087,-1.978 2.325,.755 3.762,5.178 0,2.445 -3.762,5.178 -2.325,.755 -6.087,-1.978 -1.437,-1.978"/>
+  </defs>
+  <rect width="216" height="144" fill="#fff"/>
+  <g fill="#ef3340">
+    <rect width="216" height="72"/>
+    <circle cx="45.5" cy="36" r="26.5" fill="#fff"/>
+    <circle cx="60" cy="36" r="29"/>
+  </g>
+  <g fill="#fff">
+    <use href="#star" x="60" y="20.8"/>
+    <use href="#star" x="74.456" y="31.303"/>
+    <use href="#star" x="68.934" y="48.297"/>
+    <use href="#star" x="51.066" y="48.297"/>
+    <use href="#star" x="45.544" y="31.303"/>
+  </g>
+</svg>
