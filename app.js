@@ -2,7 +2,7 @@ import { t, lang, setLang, label } from './text.js';
 import { icon } from './icons.js';
 import { runFilm } from './film.js';
 import { buildDirectory } from './directory.js';
-import { setHeading, playOpening, finishOpening } from './heading.js';
+import { setHeading, playOpening, finishOpening } from './heading.js?v=d605088100';
 import { initPlayer, retryAutoplay, translatePlayer } from './player.js';
 import { setAlbum, translateAlbum, hideViewer, restoreViewer } from './album.js';
 
