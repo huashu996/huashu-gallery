@@ -1,6 +1,6 @@
 import { t, lang, setLang, label } from './text.js';
 import { icon } from './icons.js';
-import { runFilm } from './film.js';
+import { runFilm } from './film.js?v=08e8ac09a1';
 import { buildDirectory } from './directory.js';
 import { setHeading, playOpening, finishOpening } from './heading.js?v=d605088100';
 import { initPlayer, retryAutoplay, translatePlayer } from './player.js';
@@ -8,7 +8,7 @@ import { setAlbum, translateAlbum, hideViewer, restoreViewer } from './album.js'
 
 const $ = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
-let cities = [], current, globe, globeTask, stopFilm, translateDirectory;
+let cities = [], filmPreview, current, globe, globeTask, stopFilm, translateDirectory;
 let view = 'intro', ready = false, paused = false, alertTimer;
 let globeScroll = 0, lastLink;
 history.scrollRestoration = 'manual';
@@ -148,7 +148,7 @@ function render(next, city) {
     lastLink = undefined;
     $('#directory').scrollTop = 0;
     window.scrollTo(0, 0);
-    stopFilm ??= runFilm($('#film'), cities);
+    stopFilm ??= runFilm($('#film'), cities, filmPreview);
     if (!fromIntro) $('#enter').focus({preventScroll:true});
   } else if (view === 'atlas') {
     const target = lastLink?.closest('#cities, #earth') ? lastLink : $('#cityHeading');
@@ -197,7 +197,13 @@ $('#share').onclick = async () => {
     notice('copied');
   } catch { notice('shareError'); }
 };
-$('#retry').onclick = () => location.reload();
+$('#startup a').onclick = $('#retry').onclick = event => {
+  event.preventDefault();
+  location.reload();
+};
+window.addEventListener('online', () => {
+  if (view === 'failure') location.reload();
+});
 document.addEventListener('keydown', event => {
   if (event.defaultPrevented || event.isComposing || event.repeat ||
       event.ctrlKey || event.altKey || event.metaKey ||
@@ -227,14 +233,26 @@ function route() {
   }
 }
 window.addEventListener('popstate', route);
+async function loadGallery() {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  try {
+    const response = await fetch('./gallery.json', {cache:'no-cache', signal:controller.signal});
+    if (!response.ok) throw Error();
+    return await response.json();
+  } finally {
+    clearTimeout(timeout);
+  }
+}
 translate();
 try {
-  // Revalidate the index on each visit. Photos keep their content-hashed URLs.
-  const response = await fetch('./gallery.json', {cache:'no-cache'});
-  if (!response.ok) throw Error();
-  const data = await response.json();
+  const data = await loadGallery().catch(async () => {
+    await new Promise(resolve => setTimeout(resolve, 800));
+    return loadGallery();
+  });
   cities = data.cities.filter(c => c.photos?.length);
   if (!cities.length) throw Error();
+  filmPreview = data.filmPreview;
   initPlayer(data.playlist || []);
   ready = true;
   $('#enter').disabled = false;

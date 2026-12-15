@@ -8,10 +8,10 @@
   <title>Hua Shu’s Gallery</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/italiana-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=0af341db62">
+  <link rel="stylesheet" href="styles.css?v=a4d1b21063">
   <link rel="stylesheet" href="directory.css">
   <link rel="stylesheet" href="globe.css">
-  <script type="module" src="app.js?v=60248615c0"></script>
+  <script type="module" src="app.js?v=4590346f79"></script>
 </head>
 <body data-view="intro">
   <noscript>Please enable JavaScript to view the gallery. 请启用 JavaScript 浏览相册。</noscript>
@@ -43,6 +43,10 @@
     <button id="fullscreen" class="circle" data-fullscreen hidden><i></i></button>
   </header>
   <main>
+    <section id="startup" role="status">
+      <span lang="en">Loading gallery…</span><span lang="zh-CN">相册加载中…</span>
+      <a href="" data-text="retry">Try again</a>
+    </section>
     <section id="intro" aria-labelledby="title" hidden>
       <div id="film" aria-hidden="true"></div>
       <div class="center">

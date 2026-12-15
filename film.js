@@ -10,24 +10,154 @@ function shuffled(list) {
   return list;
 }
 
-export function runFilm(film, cities) {
-  const photos = shuffled(cities.flatMap(c => c.photos));
-  const speeds = [14, 10, 16, 12, 15];
-  // At 10–16 px/s a 160px lead leaves at least ten seconds to load a
-  // frame. Native lazy-loading alone may request many screens ahead.
-  const lead = 160;
-  const pending = new WeakMap();
-  const nearby = window.IntersectionObserver && new IntersectionObserver(entries => {
-    for (const {target, isIntersecting} of entries) {
-      const pair = pending.get(target);
-      if (!isIntersecting || !pair || !target.isConnected) continue;
-      for (const image of pair.images) {
-        nearby.unobserve(image);
-        pending.delete(image);
-        image.src = pair.src;
+// Each strip has two identical halves. Schedule one load per pair, starting
+// from the middle of all five rows before fetching the edges and the lead.
+function frameLoader(film) {
+  const pairs = new WeakMap(), nearby = new Set();
+  const backoff = [800, 3000];
+  const lead = 160; // at least 10 seconds at 10–16 px/s
+  let active = 0;
+
+  function cancel(pair) {
+    clearTimeout(pair.timer);
+    pair.timer = null;
+    if (!pair.loading) return;
+    pair.loading = false;
+    active--;
+    const [first] = pair.images;
+    first.onload = first.onerror = null;
+    for (const image of pair.images) image.removeAttribute('src');
+  }
+
+  function forget(pair) {
+    cancel(pair);
+    nearby.delete(pair);
+    for (const image of pair.images) {
+      observer?.unobserve(image);
+      pairs.delete(image);
+    }
+  }
+
+  function load(pair) {
+    const [first] = pair.images;
+    const attempt = pair.tries++;
+    pair.loading = true;
+    active++;
+    first.onload = () => {
+      pair.loading = false;
+      active--;
+      first.onload = first.onerror = null;
+      for (const image of pair.images) image.classList.add('ready');
+      forget(pair);
+      pump();
+    };
+    first.onerror = () => {
+      cancel(pair);
+      if (attempt < backoff.length) {
+        pair.timer = setTimeout(() => {
+          pair.timer = null;
+          pump();
+        }, backoff[attempt]);
+      }
+      pump();
+    };
+    // A stalled request may never emit an error. Free its slot, but allow
+    // slower connections progressively longer on subsequent attempts.
+    pair.timer = setTimeout(first.onerror, 15000 * (attempt + 1));
+    const url = pair.src + (attempt ? '?retry=' + attempt : '');
+    for (const image of pair.images) image.src = url;
+  }
+
+  function pump() {
+    if (navigator.onLine === false || active >= 10) return;
+    const waiting = [...nearby].filter(p => !p.loading && !p.timer && p.tries <= backoff.length);
+    waiting.sort((a, b) => a.tries - b.tries || a.distance - b.distance);
+    for (const pair of waiting.slice(0, 10 - active)) load(pair);
+  }
+
+  function update(entries) {
+    const center = film.clientWidth / 2;
+    for (const {target, isIntersecting, boundingClientRect:rect} of entries) {
+      const pair = pairs.get(target);
+      if (!pair || !target.isConnected) continue;
+      if (isIntersecting) {
+        pair.visible.add(target);
+        pair.distance = Math.max(0, rect.left - center, center - rect.right);
+        nearby.add(pair);
+      } else if (pair.visible.delete(target) && !pair.visible.size) {
+        cancel(pair);
+        pair.tries = 0;
+        nearby.delete(pair);
       }
     }
-  }, {root:film, rootMargin:'0px ' + lead + 'px'});
+    pump();
+  }
+  const observer = window.IntersectionObserver && new IntersectionObserver(update,
+    {root:film, rootMargin:'0px ' + lead + 'px'});
+  function scan() {
+    const width = film.clientWidth;
+    update(Array.from(film.querySelectorAll('img'), target => {
+      const rect = target.getBoundingClientRect();
+      return {target, boundingClientRect:rect, isIntersecting:rect.right > -lead && rect.left < width + lead};
+    }));
+  }
+  const poll = !observer && setInterval(scan, 4000);
+  function reconnect() {
+    if (document.hidden) return;
+    for (const pair of nearby) {
+      if (!pair.loading) {
+        cancel(pair);
+        pair.tries = 0;
+      }
+    }
+    pump();
+  }
+  function offline() { nearby.forEach(cancel); }
+  window.addEventListener('offline', offline);
+  window.addEventListener('online', reconnect);
+  document.addEventListener('visibilitychange', reconnect);
+  return {
+    watch(images, src) {
+      const pair = {images, src, tries:0, visible:new Set()};
+      for (const image of images) {
+        pairs.set(image, pair);
+        observer?.observe(image);
+      }
+    },
+    remove(reel) {
+      for (const image of reel.querySelectorAll('img')) {
+        const pair = pairs.get(image);
+        if (pair) forget(pair);
+      }
+    },
+    refresh() { if (!observer) scan(); },
+    stop() {
+      observer?.disconnect();
+      observer?.takeRecords();
+      clearInterval(poll);
+      window.removeEventListener('offline', offline);
+      window.removeEventListener('online', reconnect);
+      document.removeEventListener('visibilitychange', reconnect);
+      offline();
+    }
+  };
+}
+
+export function runFilm(film, cities, preview) {
+  const photos = cities.flatMap(c => c.photos);
+  // The inline sheet follows manifest order. Keep the same tile during the
+  // shuffle, across both loop halves and while the network is unavailable.
+  const tiles = new Map();
+  if (preview) {
+    const {cols, rows, src} = preview;
+    film.style.setProperty('--sheet', 'url("' + src + '")');
+    film.style.setProperty('--sheet-size', cols * 100 + '% ' + rows * 100 + '%');
+    photos.forEach((p, i) => tiles.set(p, (i % cols) * 100 / Math.max(cols - 1, 1) + '% ' +
+      Math.floor(i / cols) * 100 / Math.max(rows - 1, 1) + '%'));
+  }
+  shuffled(photos);
+  const loader = frameLoader(film);
+  const speeds = [14, 10, 16, 12, 15];
   const rows = speeds.map((speed, i) => {
     const reel = document.createElement('div');
     reel.className = 'reel';
@@ -35,7 +165,7 @@ export function runFilm(film, cities) {
     if (!frames.length) frames.push(photos[i % photos.length]);
     film.append(reel);
     const aspect = frames.reduce((sum, p) => sum + p.width / p.height, 0);
-    return {reel, frames, speed, aspect, reverse:i % 2 === 1, copies:0};
+    return {reel, frames, speed, aspect, copies:0};
   });
 
   function fill() {
@@ -45,39 +175,30 @@ export function runFilm(film, cities) {
     const width = film.clientWidth;
     if (!height || !width) return;
     for (const row of rows) {
-      const {reel, frames, aspect, reverse} = row;
+      const {reel, frames, aspect} = row;
       const copies = Math.max(1, Math.ceil(width / (height * aspect)));
       if (copies === row.copies) continue;
       row.copies = copies;
       const strip = document.createElement('div'), repeat = document.createElement('div');
-      let left = 0;
-      const length = height * aspect * copies;
       for (let n = 0; n < copies; n++) {
         for (const p of frames) {
+          const cell = document.createElement('span');
+          cell.style.aspectRatio = p.width + '/' + p.height;
+          if (preview) cell.style.backgroundPosition = tiles.get(p);
           const image = new Image(p.width, p.height);
           image.alt = '';
-          image.loading = 'lazy';
           image.decoding = 'async';
-          image.style.aspectRatio = p.width + '/' + p.height;
-          const mirror = image.cloneNode();
-          const right = left + height * p.width / p.height;
-          if (!nearby || left < width + lead || (reverse && length - right < lead)) {
-            image.src = mirror.src = p.small;
-          } else {
-            const pair = {images:[image, mirror], src:p.small};
-            for (const frame of pair.images) {
-              pending.set(frame, pair);
-              nearby.observe(frame);
-            }
-          }
-          left = right;
-          strip.append(image);
+          cell.append(image);
+          const mirror = cell.cloneNode(true);
+          loader.watch([image, mirror.firstChild], p.small);
+          strip.append(cell);
           repeat.append(mirror);
         }
       }
-      if (nearby) for (const image of reel.querySelectorAll('img')) nearby.unobserve(image);
+      loader.remove(reel);
       reel.replaceChildren(strip, repeat);
     }
+    loader.refresh();
     // Measure all five strips together before updating any styles.
     const measurements = rows.map(({reel, speed}) => {
       const duration = reel.firstChild.getBoundingClientRect().width / speed;
@@ -97,7 +218,9 @@ export function runFilm(film, cities) {
   watcher.observe(film);
   return () => {
     watcher.disconnect();
-    nearby?.disconnect();
+    loader.stop();
     film.replaceChildren();
+    film.style.removeProperty('--sheet');
+    film.style.removeProperty('--sheet-size');
   };
 }
