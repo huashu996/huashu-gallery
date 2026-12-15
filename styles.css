@@ -84,12 +84,23 @@ body[data-view=intro] #fullscreen{border-color:#ffffff5c}
 .brand:lang(en) em{padding-right:.1em}
 @supports (background-clip:text) or (-webkit-background-clip:text){
   #title em{
-    background:linear-gradient(98deg,#86e6ff 5%,#7ea6ff 19%,#bca1ff 34%,#ff98dc 49%,#ff9585 64%,#ffdc85 79%,#a5f3d7 94%);
+    --spectrum:linear-gradient(98deg,#86e6ff 5%,#7ea6ff 19%,#bca1ff 34%,#ff98dc 49%,#ff9585 64%,#ffdc85 79%,#a5f3d7 94%);
+    background:var(--spectrum);
     -webkit-background-clip:text;background-clip:text;color:transparent;
     /* Leave room at the edges for descenders and anti-aliased strokes. */
     padding:.08em .04em .16em;margin:-.08em -.04em -.16em;
   }
   #title:lang(en) em{padding-inline:.16em;margin-inline:-.16em}
+  @media (forced-colors:none){
+    #title.bouncing em{background-image:none;color:#fff}
+    /* Sweep a soft white edge across the stationary gradient. Both layers
+       clip to the same glyphs, including the italic overhang on mobile. */
+    #title.revealing em{
+      background-image:linear-gradient(90deg,#fff0 38%,#fff 62%),var(--spectrum);
+      background-size:268% 100%,100% 100%;
+      background-repeat:no-repeat;
+    }
+  }
 }
 @media (forced-colors:active){#title em{background:none;color:CanvasText}}
 #title:lang(zh-CN){font-size:clamp(38px,min(7.3vw,13vh),150px);letter-spacing:.085em;padding-left:.085em;line-height:1.38}

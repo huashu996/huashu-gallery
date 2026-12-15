@@ -2,7 +2,7 @@ import { t } from './text.js';
 
 const title = document.querySelector('#title');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-let flight;
+let animation;
 
 // The apostrophe itself travels, so its final space is always reserved.
 // The Chinese light has no text and never changes the title's accessible name.
@@ -12,7 +12,7 @@ export function setHeading(lang) {
   title.dataset.language = lang;
   title.setAttribute('aria-label', t('site'));
   title.innerHTML = lang === 'en'
-    ? '<span class="signature"><span class="landing">H</span>ua <span class="landing">S</span>hu<span class="jumper">’</span>s</span> <em>Gallery</em>'
+    ? '<span class="signature"><span class="landing">H</span>ua <span class="landing">S</span>hu<span class="jumper">’</span>s<span class="baseline"></span></span> <em>Gallery</em>'
     : '<span class="signature"><span class="jumper glint" aria-hidden="true"></span><span class="landing">桦</span><span class="landing">树</span>的<span class="baseline"></span></span><em>相册</em>';
   const brand = document.querySelector('.brand');
   if (lang === 'en') {
@@ -21,9 +21,9 @@ export function setHeading(lang) {
 }
 
 export function finishOpening() {
-  title.classList.remove('bouncing');
-  flight?.cancel();
-  flight = undefined;
+  title.classList.remove('bouncing', 'revealing');
+  animation?.cancel();
+  animation = undefined;
 }
 
 // Work in CSS pixels, relative to the mark's resting position. Use actual
@@ -39,7 +39,7 @@ function trajectory(mark) {
   const center = m => (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2;
   const glyph = context.measureText(mark.textContent);
   const originX = rect.left + (dot ? rect.width / 2 : center(glyph));
-  const baseline = dot ? title.querySelector('.baseline').getBoundingClientRect().top : 0;
+  const baseline = title.querySelector('.baseline').getBoundingClientRect().top;
   const bottom = dot ? rect.bottom - baseline : glyph.actualBoundingBoxDescent;
   const [first, second] = Array.from(title.querySelectorAll('.landing'), letter => {
     const bounds = context.measureText(letter.textContent);
@@ -49,22 +49,38 @@ function trajectory(mark) {
     };
   });
 
-  // Sample three short parabolas once. The browser animates just transform
-  // and opacity, without frame-by-frame DOM reads or layout changes.
+  // Pivot at the ink's bottom so the mark compresses against each letter
+  // without slipping through it. The line box is much taller than the ink.
+  mark.style.transformOrigin = (originX - rect.left) + 'px ' + (baseline + bottom - rect.top) + 'px';
   const frames = [];
-  function arc(from, to, start, end, lift) {
-    for (let i = frames.length ? 1 : 0; i <= 16; i++) {
-      const u = i / 16;
-      const offset = start + (end - start) * u;
+  function pose(offset, x, y, tilt = 0, width = 1, height = 1) {
+    const transform = 'translate3d(' + x + 'px,' + y + 'px,0) rotate(' +
+      tilt + 'deg) scale(' + width + ',' + height + ')';
+    const opacity = Math.min(1, offset / .065, dot ? (1 - offset) / .1 : 1);
+    frames.push({offset, transform, opacity});
+  }
+  // Sample the arcs once. A short squash before takeoff gives each impact
+  // weight. Return to the unscaled glyph at every contact and at rest.
+  function arc(from, to, start, end, lift, spin) {
+    for (let i = frames.length ? 1 : 0; i < 24; i++) {
+      const u = i / 24;
+      const rise = Math.sin(Math.PI * u);
       const x = from.x + (to.x - from.x) * u;
       const y = from.y + (to.y - from.y) * u - 4 * lift * em * u * (1 - u);
-      const opacity = Math.min(1, offset / .07, dot ? (1 - offset) / .09 : 1);
-      frames.push({offset, transform:'translate3d(' + x + 'px,' + y + 'px,0)', opacity});
+      pose(start + (end - start) * u, x, y, spin * rise, 1 + .10 * rise, 1 + .18 * rise);
     }
+    pose(end, to.x, to.y);
   }
-  arc({x:first.x - .28*em, y:first.y - .52*em}, first, 0, .23, .12);
-  arc(first, second, .23, .63, .51);
-  arc(second, {x:0, y:0}, .63, 1, .38);
+  arc({x:first.x - .45*em, y:first.y - .76*em}, first, 0, .23, .16, -17);
+  pose(.249, first.x, first.y, 0, 1.24, .72);
+  pose(.264, first.x, first.y);
+  arc(first, second, .264, .63, .67, 24);
+  pose(.647, second.x, second.y, 0, 1.19, .77);
+  pose(.662, second.x, second.y);
+  arc(second, {x:0, y:0}, .662, .92, .42, -14);
+  pose(.938, 0, 0, 0, 1.10, .86);
+  pose(.968, 0, 0, 0, .98, 1.04);
+  pose(1, 0, 0);
   return frames;
 }
 
@@ -102,8 +118,17 @@ export async function playOpening() {
     }
     await painted;
     if (!title.classList.contains('bouncing') || !mark.isConnected) return;
-    flight = mark.animate(trajectory(mark), {id:'title-bounce', duration:1450, easing:'linear'});
-    await flight.finished;
+    animation = mark.animate(trajectory(mark), {id:'title-bounce', duration:1500, easing:'linear'});
+    await animation.finished;
+    // The flight must finish naturally. Cancelling it skips straight to
+    // the final wordmark, even if the user returns home immediately.
+    if (!title.classList.replace('bouncing', 'revealing')) return;
+    const word = title.querySelector('em');
+    animation = word.animate([
+      {backgroundPosition:'100% 50%, 0% 50%'},
+      {backgroundPosition:'0% 50%, 0% 50%'}
+    ], {id:'title-color', duration:720, easing:'cubic-bezier(.3,0,.2,1)'});
+    await animation.finished;
   } catch {
     // Leaving, resizing or changing language can cancel a pending flight.
   } finally {
