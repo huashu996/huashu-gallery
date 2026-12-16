@@ -1,12 +1,16 @@
 const muteKey = 'hua-shu-gallery.muted'
 const volume = 0.18
 
-// Sample once, skipping the current slot so every other song is equally likely.
-function randomIndex(count, current = -1) {
-  if (count < 2) return 0
-  if (current < 0) return Math.floor(Math.random() * count)
-  const slot = Math.floor(Math.random() * (count - 1))
-  return slot < current ? slot : slot + 1
+// Sample without replacement. At the boundary the last song is in the new
+// round, but cannot be its first draw. Explicit requests may replay a song.
+function choose(track, requested) {
+  if (!track.remaining.size) track.remaining = new Set(track.playlist.keys())
+  if (requested === undefined) {
+    const choices = [...track.remaining].filter(i => i !== track.index)
+    requested = choices.length ? choices[Math.floor(Math.random() * choices.length)] : 0
+  }
+  track.remaining.delete(requested)
+  return requested
 }
 
 export function createMusic({ onChange }) {
@@ -132,14 +136,16 @@ export function createMusic({ onChange }) {
     fading = null
     stop(active)
     active = playlist?.length ? {
-      playlist, index: randomIndex(playlist.length), history: [], attempt: 0
+      playlist, index: -1, remaining: new Set(), history: [], attempt: 0
     } : null
+    if (active) active.index = choose(active)
     if (active && autoplay) play(active)
     notify()
   }
 
-  function select(index, remember = true) {
-    if (!Number.isInteger(index) || !active?.playlist[index]) return
+  function switchSong(requested, remember = true) {
+    if (!active) return
+    const index = requested === active.index ? requested : choose(active, requested)
     const changed = active.index !== index
     if (!changed && (active.pending || active.playing)) return
     if (changed && remember) {
@@ -151,14 +157,18 @@ export function createMusic({ onChange }) {
     notify()
   }
 
+  function select(index) {
+    if (Number.isInteger(index) && active?.playlist[index]) switchSong(index)
+  }
+
   function next() {
-    if (active) select(randomIndex(active.playlist.length, active.index))
+    switchSong()
   }
 
   function previous() {
     if (!active) return
     if (!active.history.length) return next()
-    select(active.history.pop(), false)
+    switchSong(active.history.pop(), false)
   }
 
   function resumeIfBlocked() {

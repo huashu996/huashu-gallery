@@ -1,4 +1,4 @@
-import { createMusic } from './music.js';
+import { createMusic } from './music.js?v=d9db4ec363';
 import { t, label } from './text.js';
 import { icon } from './icons.js';
 
