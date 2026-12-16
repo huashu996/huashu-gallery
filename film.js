@@ -1,3 +1,5 @@
+import { imageURL, previewAt } from './images.js?v=1269015d45';
+
 // Give every frame a place in the reel. A repeatable shuffle keeps photos
 // from the same shoot from forming long runs across a row.
 function shuffled(list) {
@@ -64,7 +66,7 @@ function frameLoader(film) {
     // A stalled request may never emit an error. Free its slot, but allow
     // slower connections progressively longer on subsequent attempts.
     pair.timer = setTimeout(first.onerror, 15000 * (attempt + 1));
-    const url = pair.src + (attempt ? '?retry=' + attempt : '');
+    const url = imageURL(pair.src, attempt);
     for (const image of pair.images) image.src = url;
   }
 
@@ -143,19 +145,8 @@ function frameLoader(film) {
   };
 }
 
-export function runFilm(film, cities, preview) {
-  const photos = cities.flatMap(c => c.photos);
-  // The inline sheet follows manifest order. Keep the same tile during the
-  // shuffle, across both loop halves and while the network is unavailable.
-  const tiles = new Map();
-  if (preview) {
-    const {cols, rows, src} = preview;
-    film.style.setProperty('--sheet', 'url("' + src + '")');
-    film.style.setProperty('--sheet-size', cols * 100 + '% ' + rows * 100 + '%');
-    photos.forEach((p, i) => tiles.set(p, (i % cols) * 100 / Math.max(cols - 1, 1) + '% ' +
-      Math.floor(i / cols) * 100 / Math.max(rows - 1, 1) + '%'));
-  }
-  shuffled(photos);
+export function runFilm(film, cities) {
+  const photos = shuffled(cities.flatMap(c => c.photos));
   const loader = frameLoader(film);
   const speeds = [14, 10, 16, 12, 15];
   const rows = speeds.map((speed, i) => {
@@ -184,9 +175,10 @@ export function runFilm(film, cities, preview) {
         for (const p of frames) {
           const cell = document.createElement('span');
           cell.style.aspectRatio = p.width + '/' + p.height;
-          if (preview) cell.style.backgroundPosition = tiles.get(p);
+          previewAt(cell, p);
           const image = new Image(p.width, p.height);
           image.alt = '';
+          image.referrerPolicy = 'no-referrer';
           image.decoding = 'async';
           cell.append(image);
           const mirror = cell.cloneNode(true);
@@ -220,7 +212,5 @@ export function runFilm(film, cities, preview) {
     watcher.disconnect();
     loader.stop();
     film.replaceChildren();
-    film.style.removeProperty('--sheet');
-    film.style.removeProperty('--sheet-size');
   };
 }

@@ -1,14 +1,15 @@
 import { t, lang, setLang, label } from './text.js';
 import { icon } from './icons.js';
-import { runFilm } from './film.js?v=08e8ac09a1';
+import { runFilm } from './film.js?v=de46ff947c';
+import { initPreviews } from './images.js?v=1269015d45';
 import { buildDirectory } from './directory.js';
-import { setHeading, playOpening, finishOpening } from './heading.js?v=d605088100';
+import { setHeading, playOpening, finishOpening } from './heading.js?v=dbb0368a67';
 import { initPlayer, retryAutoplay, translatePlayer } from './player.js?v=c5b9ab0c06';
-import { setAlbum, translateAlbum, hideViewer, restoreViewer } from './album.js';
+import { setAlbum, translateAlbum, hideViewer, restoreViewer } from './album.js?v=6e45a414be';
 
 const $ = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
-let cities = [], filmPreview, current, globe, globeTask, stopFilm, translateDirectory;
+let cities = [], current, globe, globeTask, stopFilm, translateDirectory;
 let view = 'intro', ready = false, paused = false, alertTimer;
 let globeScroll = 0, lastLink;
 history.scrollRestoration = 'manual';
@@ -141,14 +142,14 @@ function render(next, city) {
     translateDirectory ??= buildDirectory(cities, goCity);
     initGlobe();
   }
-  if (current) setAlbum(current);
+  setAlbum(current);
   translate();
   if (view === 'intro') {
     globeScroll = 0;
     lastLink = undefined;
     $('#directory').scrollTop = 0;
     window.scrollTo(0, 0);
-    stopFilm ??= runFilm($('#film'), cities, filmPreview);
+    stopFilm ??= runFilm($('#film'), cities);
     if (!fromIntro) $('#enter').focus({preventScroll:true});
   } else if (view === 'atlas') {
     const target = lastLink?.closest('#cities, #earth') ? lastLink : $('#cityHeading');
@@ -252,7 +253,7 @@ try {
   });
   cities = data.cities.filter(c => c.photos?.length);
   if (!cities.length) throw Error();
-  filmPreview = data.filmPreview;
+  initPreviews(cities, data.filmPreview);
   initPlayer(data.playlist || []);
   ready = true;
   $('#enter').disabled = false;

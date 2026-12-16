@@ -1,8 +1,9 @@
-import { t } from './text.js';
+import { t, label } from './text.js';
 
 const title = document.querySelector('#title');
+const replay = document.querySelector('#replay');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-let animation;
+let animation, generation = 0;
 
 // The apostrophe itself travels, so its final space is always reserved.
 // The Chinese light has no text and never changes the title's accessible name.
@@ -11,6 +12,7 @@ export function setHeading(lang) {
   finishOpening();
   title.dataset.language = lang;
   title.setAttribute('aria-label', t('site'));
+  if (replay) label(replay, lang === 'en' ? 'Replay title animation' : '重播标题动画');
   title.innerHTML = lang === 'en'
     ? '<span class="signature"><span class="landing">H</span>ua <span class="landing">S</span>hu<span class="jumper">’</span>s<span class="baseline"></span></span> <em>Gallery</em>'
     : '<span class="signature"><span class="jumper glint" aria-hidden="true"></span><span class="landing">桦</span><span class="landing">树</span>的<span class="baseline"></span></span><em>相册</em>';
@@ -21,6 +23,7 @@ export function setHeading(lang) {
 }
 
 export function finishOpening() {
+  generation++;
   title.classList.remove('bouncing', 'revealing');
   animation?.cancel();
   animation = undefined;
@@ -103,6 +106,10 @@ function filmPainted() {
 
 export async function playOpening() {
   if (reduced.matches || !title.animate) return;
+  // Restart even during a flight or the color sweep. Old promises must not
+  // change the classes or cancel the new animation when they settle.
+  finishOpening();
+  const run = generation;
   const mark = title.querySelector('.jumper');
   title.classList.add('bouncing');
   try {
@@ -117,12 +124,12 @@ export async function playOpening() {
       if (!loaded?.length) return;
     }
     await painted;
-    if (!title.classList.contains('bouncing') || !mark.isConnected) return;
+    if (run !== generation || !mark.isConnected) return;
     animation = mark.animate(trajectory(mark), {id:'title-bounce', duration:1500, easing:'linear'});
     await animation.finished;
     // The flight must finish naturally. Cancelling it skips straight to
     // the final wordmark, even if the user returns home immediately.
-    if (!title.classList.replace('bouncing', 'revealing')) return;
+    if (run !== generation || !title.classList.replace('bouncing', 'revealing')) return;
     const word = title.querySelector('em');
     animation = word.animate([
       {backgroundPosition:'100% 50%, 0% 50%'},
@@ -132,10 +139,14 @@ export async function playOpening() {
   } catch {
     // Leaving, resizing or changing language can cancel a pending flight.
   } finally {
-    finishOpening();
+    if (run === generation) finishOpening();
   }
 }
 
+if (replay && title.animate) {
+  replay.hidden = false;
+  replay.addEventListener('click', playOpening);
+}
 window.addEventListener('resize', finishOpening);
 window.addEventListener('pagehide', finishOpening);
 reduced.addEventListener('change', finishOpening);

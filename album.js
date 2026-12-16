@@ -1,5 +1,6 @@
 import { t, lang, label, countText } from './text.js';
-import { revealGrid, zoomIn, zoomOut, resetSlide, dragSlide, changeSlide, rebound } from './motion.js';
+import { loadImage, previewAt, placeholder } from './images.js?v=1269015d45';
+import { revealGrid, zoomIn, zoomOut, resetSlide, dragSlide, changeSlide, rebound } from './motion.js?v=a50554bf95';
 
 const grid = document.querySelector('#grid');
 const dialog = document.querySelector('#viewer');
@@ -9,6 +10,35 @@ const error = document.querySelector('#imageError');
 let city, index = -1, tiles = [], request = 0;
 let savedY = 0, sourceButton, borrowed;
 let lastWidth = 0;
+let stopHD;
+
+function loadThumb(tile) {
+  if (tile.ready || tile.cancel || navigator.onLine === false) return;
+  const {img, button, photo} = tile;
+  tile.cancel = loadImage(img, photo.thumb, ok => {
+    tile.cancel = null;
+    tile.ready = ok;
+    button.classList.toggle('loaded', ok);
+    if (ok && dialog.open && tile === tiles[index] && stage.querySelector('.preview')) {
+      showPreview(tile);
+    }
+  });
+}
+
+function stopLoading() {
+  for (const tile of tiles) {
+    tile.cancel?.();
+    tile.cancel = null;
+  }
+  stopHD?.();
+  stopHD = null;
+}
+window.addEventListener('offline', stopLoading);
+window.addEventListener('online', () => {
+  if (document.body.dataset.view !== 'album') return;
+  tiles.forEach(loadThumb);
+  if (dialog.open && !stopHD && !stage.querySelector('.full')) loadHD(tiles[index]);
+});
 
 // Position in manifest order, always picking the shortest column. The
 // manifest gives us all dimensions before any thumbnail has downloaded.
@@ -34,30 +64,25 @@ function layout() {
 new ResizeObserver(layout).observe(grid);
 
 export function setAlbum(value) {
-  if (city === value) {
-    layout();
-    revealGrid(tiles);
-    return;
+  stopLoading();
+  if (!value) return;
+  if (city !== value) {
+    city = value;
+    lastWidth = 0;
+    tiles = city.photos.map((photo, i) => {
+      const button = document.createElement('button');
+      const img = new Image(photo.width, photo.height);
+      button.className = 'photo';
+      previewAt(button, photo);
+      img.loading = 'lazy';
+      button.append(img);
+      button.onclick = () => openPhoto(i);
+      return {button, img, photo};
+    });
+    grid.replaceChildren(...tiles.map(item => item.button));
   }
-  city = value;
-  lastWidth = 0;
-  tiles = city.photos.map((photo, i) => {
-    const button = document.createElement('button');
-    const img = new Image(photo.width, photo.height);
-    button.className = 'photo';
-    img.loading = 'lazy';
-    img.decoding = 'async';
-    img.onerror = () => {
-      img.dataset.broken = 'true';
-      img.alt = t('thumbError');
-    };
-    img.src = photo.thumb;
-    button.append(img);
-    button.onclick = () => openPhoto(i);
-    return {button, img, photo};
-  });
-  grid.replaceChildren(...tiles.map(item => item.button));
   layout();
+  tiles.forEach(loadThumb);
   revealGrid(tiles);
 }
 
@@ -73,7 +98,7 @@ export function translateAlbum() {
   document.querySelector('#photoCount').textContent = countText(tiles.length);
   tiles.forEach(({button, img}, i) => {
     const alt = description(i);
-    img.alt = img.dataset.broken ? t('thumbError') : alt;
+    img.alt = alt;
     label(button, t('view') + ' · ' + alt);
     button.removeAttribute('title');
   });
@@ -84,7 +109,9 @@ function translateViewer() {
   const name = document.createElement('span');
   name.textContent = city.name[lang];
   document.querySelector('#position').replaceChildren(name, ' ' + (index + 1) + ' / ' + tiles.length);
-  if (stage.firstChild) stage.firstChild.alt = description(index);
+  const image = stage.querySelector('img');
+  if (image) image.alt = description(index);
+  error.textContent = t('imageError') + ' · ' + t('retry');
 }
 
 function openPhoto(i) {
@@ -107,68 +134,66 @@ function returnPreview() {
   borrowed = null;
 }
 
+function showPreview(tile) {
+  returnPreview();
+  borrowed = tile;
+  stage.replaceChildren(tile.img);
+}
+
+function loadHD(tile) {
+  stopHD?.();
+  const id = ++request;
+  error.hidden = true;
+  const hd = new Image();
+  hd.className = 'full';
+  stopHD = loadImage(hd, tile.photo.hd, async ok => {
+    stopHD = null;
+    if (!ok) {
+      error.hidden = false;
+      return;
+    }
+    await Promise.allSettled(stage.getAnimations().map(a => a.finished));
+    if (request !== id) return;
+    returnPreview();
+    hd.alt = description(index);
+    stage.replaceChildren(hd);
+  });
+}
+error.onclick = () => {
+  loadThumb(tiles[index]);
+  loadHD(tiles[index]);
+};
+
 function show(i, direction = 0, offset = 0) {
   if (dialog.classList.contains('leaving')) return;
   tiles[index]?.button.classList.remove('viewing');
   index = (i + tiles.length) % tiles.length;
   history.replaceState({...history.state, photo:index}, '', location.href);
-  const id = ++request;
   const tile = tiles[index];
   tile.button.classList.add('viewing');
-  const {img, photo} = tile;
-  error.hidden = true;
-  // Animate the first available frame once, even if HD beats the thumbnail.
-  let swapped = false;
-  function beginFrame() {
-    if (swapped) return;
-    swapped = true;
-    if (!direction) {
-      resetSlide();
-      return;
-    }
+  if (direction) {
     const past = borrowed;
     borrowed = null;
     changeSlide(direction, offset, () => {
       if (past) past.button.append(past.img);
     });
-  }
-  // A clicked thumbnail is already decoded. Keep it on screen until the
-  // corresponding HD image is also decoded, including on a slow connection.
-  let hdReady = false;
-  const showPreview = () => {
-    if (request !== id || hdReady) return;
-    beginFrame();
-    returnPreview();
-    borrowed = tile;
-    img.alt = description(index);
-    stage.replaceChildren(img);
-  };
-  if (img.complete && img.naturalWidth) showPreview();
+  } else resetSlide();
+  if (tile.ready) showPreview(tile);
   else {
-    img.addEventListener('load', showPreview, {once:true});
-    img.loading = 'eager';
+    returnPreview();
+    stage.replaceChildren(placeholder(tile.photo));
+    tile.img.loading = 'eager';
+    loadThumb(tile);
   }
   translateViewer();
-  const hd = new Image();
-  hd.src = photo.hd;
-  hd.decoding = 'async';
-  hd.decode().then(async () => {
-    // Keep the already visible texture stable during the zoom or slide.
-    // Upload the decoded HD frame only once the movement has settled.
-    if (request !== id) return;
-    if (swapped) await Promise.allSettled(stage.getAnimations().map(a => a.finished));
-    if (request !== id) return;
-    hdReady = true;
-    beginFrame();
-    returnPreview();
-    hd.alt = description(index);
-    stage.replaceChildren(hd);
-  }).catch(() => { if (request === id) error.hidden = false; });
+  loadHD(tile);
 }
 
 export function hideViewer(animate = false) {
   if (!dialog.open) return;
   ++request;
+  stopHD?.();
+  stopHD = null;
   touch = null;
   const finish = () => {
     resetSlide();
@@ -241,7 +266,8 @@ gestures.addEventListener('pointermove', e => {
   if (!touch.dx && Math.abs(dx) <= Math.max(6, 1.5 * Math.abs(e.clientY - touch.y))) return;
   touch.dx = Math.max(-touch.width, Math.min(touch.width, dx));
   const neighbor = (index + (dx < 0 ? 1 : -1) + tiles.length) % tiles.length;
-  dragSlide(touch.dx, tiles[neighbor].photo, touch.width);
+  loadThumb(tiles[neighbor]);
+  dragSlide(touch.dx, tiles[neighbor], touch.width);
 });
 gestures.addEventListener('pointerup', e => {
   if (e.pointerId !== touch?.id) return;

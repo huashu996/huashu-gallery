@@ -64,7 +64,7 @@ body[data-view=intro] #fullscreen{border-color:#ffffff5c}
 .reel>div{display:flex;gap:var(--g);padding-right:var(--g);height:100%}
 .reel span{position:relative;flex:none;height:100%;overflow:hidden;border-radius:2px;background-color:#151517}
 /* Inset the sampling area slightly to keep neighboring tiles out of the preview. */
-.reel span::before{content:"";position:absolute;inset:-4% -3%;background-image:var(--sheet,none);background-size:var(--sheet-size);background-position:inherit;background-repeat:no-repeat}
+.reel span::before,.photo:not(.loaded)::before,.preview::before{content:"";position:absolute;inset:-4% -3%;background-image:var(--sheet,none);background-size:var(--sheet-size);background-position:inherit;background-repeat:no-repeat}
 .reel img{height:100%;width:auto;object-fit:contain;flex:none}
 .reel span img{position:absolute;inset:0;width:100%;opacity:0}
 .reel span img.ready{opacity:1}
@@ -120,11 +120,11 @@ body[data-view=intro] #fullscreen{border-color:#ffffff5c}
 .center:has(.bouncing) .flourish{opacity:.005;transition:none}
 #enter{background:#17171745;box-shadow:0 2px 24px #0002}
 #enter:hover,.circle:hover,#retry:hover,.tool-group button:hover{background:var(--ink);border-color:var(--ink);color:#111}
-.key-hint,#motion{position:absolute;bottom:calc(clamp(20px,4.1vh,52px) + env(safe-area-inset-bottom))}
+.key-hint,.intro-controls{position:absolute;bottom:calc(clamp(20px,4.1vh,52px) + env(safe-area-inset-bottom))}
 .key-hint{display:flex;align-items:center;gap:10px;color:#fffe;font-size:15px;height:44px;letter-spacing:.055em}
 .key-hint:lang(zh-CN){font-size:13px}
 .key-hint i{width:21px;height:21px}
-#motion{right:var(--edge)}
+.intro-controls{right:var(--edge);display:flex;gap:10px}
 #motion i{width:17px;height:17px}
 /* A single persistent player, shared by atlas and albums. */
 #player{position:relative;margin-left:auto;display:flex;align-items:center;border:1px solid #ffffff30;background:#0c101687;backdrop-filter:blur(14px);border-radius:99px;padding-inline:4px;min-width:0}
@@ -198,6 +198,8 @@ html:has(#album:not([hidden])){scrollbar-gutter:stable}
 .photo.viewing{background:transparent}
 .photo.viewing img{visibility:hidden}
 .photo img{width:100%;height:100%;object-fit:contain;display:block}
+.photo:not(.loaded) img{visibility:hidden}
+.preview{position:absolute;inset:0;margin:auto;overflow:hidden;width:min(100%,100vh * var(--ratio));width:min(100%,100dvh * var(--ratio));aspect-ratio:var(--ratio)}
 @media (hover:hover){.photo:hover img{opacity:.93}}
 #notice,#imageError{position:fixed;z-index:10;bottom:7vh;left:50%;transform:translateX(-50%);background:#15171aee;border:1px solid var(--line);padding:12px 22px;border-radius:28px;text-align:center;max-width:92vw;width:max-content}
 #startup{display:grid;place-content:center;height:100vh;height:100dvh;gap:18px;text-align:center;color:var(--soft);font-size:20px}
@@ -274,7 +276,7 @@ html:has(#viewer[open]){overflow:hidden;overscroll-behavior:none}
   .pill{height:48px;padding-inline:23px;gap:18px;font-size:17px}
   .pill:lang(zh-CN){font-size:15px}
   .pill i{width:20px}
-  #motion{width:40px;height:40px}
+  .intro-controls .circle{width:40px;height:40px}
   .bar:has(#player:not([hidden])) .identity span{display:none}
   #fullscreen{width:38px;height:38px}
   #player{padding-inline:2px}
@@ -347,7 +349,7 @@ html:has(#viewer[open]){overflow:hidden;overscroll-behavior:none}
 }
 @media (prefers-reduced-motion:reduce){
   .reel{animation:none;will-change:auto}
-  #motion{display:none}
+  .intro-controls{display:none}
   button,.photo img,.flourish{transition:none}
 }
 @media (prefers-reduced-motion:no-preference){

@@ -1,3 +1,5 @@
+import { placeholder } from './images.js?v=1269015d45';
+
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const glide = 'cubic-bezier(.19, .82, .22, 1)';
 const snap = 'cubic-bezier(.22, .9, .28, 1.09)';
@@ -20,18 +22,19 @@ function animate(node, frames, options, finish) {
 }
 
 let observer;
-async function readyToReveal(img) {
-  if (!img) return;
-  // Some browsers reject decode() before starting a lazy image request.
-  // Only promote thumbnails already in the viewport, then wait for pixels.
-  if (!img.complete) {
-    img.loading = 'eager';
-    await new Promise(resolve => {
-      img.addEventListener('load', resolve, {once:true});
-      img.addEventListener('error', resolve, {once:true});
-    });
-  }
-  if (img.naturalWidth) await img.decode().catch(() => {});
+// Give a fast thumbnail the first frame, but use the embedded preview on
+// slow connections. One stalled transfer must not block a whole column.
+function whenVisible(img, reveal) {
+  if (!img || img.complete) return reveal();
+  const done = () => {
+    clearTimeout(timer);
+    img.removeEventListener('load', done);
+    img.removeEventListener('error', done);
+    reveal();
+  };
+  const timer = setTimeout(done, 350);
+  img.addEventListener('load', done);
+  img.addEventListener('error', done);
 }
 
 // Positions come from the masonry layout. Animate just the rendered cards,
@@ -45,8 +48,7 @@ export function revealGrid(tiles) {
   animate(title, [{opacity:0, transform:'translateY(12px)'}, {opacity:1, transform:'none'}], {id:'title-arrive',duration:370});
   const queue = [];
   let frame;
-  // Commit all decoded thumbnails in one batch. Use the observer's geometry
-  // so no style/layout read is interleaved with writes to individual tiles.
+  // Use the observer's geometry so no layout reads interrupt a batch.
   function flush(time) {
     frame = 0;
     if (observer !== watch || document.body.dataset.view !== 'album') return;
@@ -72,17 +74,15 @@ export function revealGrid(tiles) {
     if (visible.length) opening = false;
     const edge = innerHeight;
     const spacing = initial ? Math.min(65, 440 / Math.max(1, visible.length - 1)) : 24;
-    let firstReady;
+    let start;
     visible.forEach(({target, boundingClientRect:box}, rank) => {
       watch.unobserve(target);
-      const photo = target.firstElementChild;
       const travel = initial ? Math.max(42, edge - box.top + 10) : Math.min(84, box.height * .35);
       const stagger = initial ? rank * spacing : Math.min(60, rank * spacing);
-      // Decode in parallel. A slow photo never holds the rest of a column.
-      readyToReveal(photo).then(() => {
+      whenVisible(target.firstElementChild, () => {
         if (observer !== watch || !target.isConnected) return;
-        firstReady ??= performance.now();
-        queue.push({target,travel,start:firstReady + stagger,initial});
+        start ??= performance.now();
+        queue.push({target,travel,start:start + stagger,initial});
         if (!frame) frame = requestAnimationFrame(flush);
       });
     });
@@ -105,7 +105,13 @@ const viewer = document.querySelector('#viewer');
 const stage = document.querySelector('#stage');
 const side = document.querySelector('#adjacent');
 let releasePrevious;
-let drag, dragFrame;
+let drag, dragFrame, peek;
+
+function clearPeek() {
+  if (peek && peek.img.parentNode === side) peek.button.append(peek.img);
+  peek = null;
+  side.replaceChildren();
+}
 
 function tileTransform(box) {
   if (!box?.width || box.bottom < 0 || box.top > innerHeight) return 'translateY(30px) scale(.9)';
@@ -123,7 +129,7 @@ export function resetSlide() {
     el.getAnimations().forEach(a => a.cancel());
     el.style.transform = '';
   }
-  side.replaceChildren();
+  clearPeek();
   releasePrevious?.();
   releasePrevious = null;
 }
@@ -168,13 +174,11 @@ export function changeSlide(direction, offset, release) {
 
 function paintDrag() {
   dragFrame = 0;
-  const {offset, width, thumb} = drag;
-  if (side.firstChild?.getAttribute('src') !== thumb) {
-    const peek = new Image();
-    peek.alt = '';
-    peek.decoding = 'async';
-    peek.src = thumb;
-    side.replaceChildren(peek);
+  const {offset, width, tile} = drag;
+  if (peek !== tile || (tile.ready && side.firstChild !== tile.img)) {
+    clearPeek();
+    peek = tile;
+    side.append(tile.ready ? tile.img : placeholder(tile.photo));
   }
   stage.style.transform = x(offset);
   side.style.transform = x(offset + (offset < 0 ? width : -width));
@@ -182,10 +186,10 @@ function paintDrag() {
 
 // High-rate pointers can deliver multiple moves between two paints. Keep
 // only the latest offset, and never measure layout in the move handler.
-export function dragSlide(offset, photo, width) {
+export function dragSlide(offset, tile, width) {
   if (reduced.matches) return;
   if (!drag) resetSlide();
-  drag = {offset, thumb:photo.thumb, width:width + 16};
+  drag = {offset, tile, width:width + 16};
   if (!dragFrame) dragFrame = requestAnimationFrame(paintDrag);
 }
 
@@ -201,6 +205,6 @@ export function rebound() {
   animate(side, [{transform:x(offset + end)}, {transform:x(end)}],
     {duration:310, easing:snap}, () => {
       side.style.transform = '';
-      side.replaceChildren();
+      clearPeek();
     });
 }
