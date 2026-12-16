@@ -3,7 +3,7 @@ import { icon } from './icons.js';
 import { runFilm } from './film.js?v=08e8ac09a1';
 import { buildDirectory } from './directory.js';
 import { setHeading, playOpening, finishOpening } from './heading.js?v=d605088100';
-import { initPlayer, retryAutoplay, translatePlayer } from './player.js?v=06d18bafe5';
+import { initPlayer, retryAutoplay, translatePlayer } from './player.js?v=c5b9ab0c06';
 import { setAlbum, translateAlbum, hideViewer, restoreViewer } from './album.js';
 
 const $ = selector => document.querySelector(selector);

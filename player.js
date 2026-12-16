@@ -1,5 +1,5 @@
-import { createMusic } from './music.js?v=d9db4ec363';
-import { t, label } from './text.js';
+import { createMusic } from './music.js?v=dcdfa83d6f';
+import { t, lang, label } from './text.js';
 import { icon } from './icons.js';
 
 const root = document.querySelector('#player');
@@ -24,10 +24,13 @@ function paint(state) {
   if (!state.available) return;
   root.querySelector('#track').textContent = state.title.split(' - ')[0];
   label(toggle, t('playlist') + ' · ' + state.title);
-  const action = state.playing ? 'pause' : 'play';
-  label(play, t(state.error ? 'musicError' : action));
-  play.querySelector('i').innerHTML = icon(action);
-  play.querySelector('span').textContent = state.playing ? '' : t(state.error ? 'retry' : 'play');
+  const action = state.playing || state.pending ? 'pause' : 'play';
+  const loading = lang === 'zh' ? '加载中…' : 'Loading…';
+  play.setAttribute('aria-busy', String(state.pending));
+  label(play, state.pending ? loading + ' ' + t('pause') : t(state.error ? 'musicError' : action));
+  play.querySelector('i').innerHTML = icon(state.error ? 'reset' : action);
+  play.querySelector('span').textContent = state.pending ? loading : state.error ?
+    (lang === 'zh' ? '重试' : 'Retry') : state.playing ? '' : t('play');
   label(mute, t(state.muted ? 'unmute' : 'mute'));
   mute.querySelector('i').innerHTML = icon(state.muted ? 'muted' : 'volume');
   mute.setAttribute('aria-pressed', String(state.muted));
