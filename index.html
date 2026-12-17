@@ -8,10 +8,19 @@
   <title>Hua Shu’s Gallery</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/italiana-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=cacf0c17b1">
-  <link rel="stylesheet" href="directory.css">
-  <link rel="stylesheet" href="globe.css">
-  <script type="module" src="app.js?v=b24ed824d7"></script>
+  <script>
+    // Start the manifest alongside the stylesheet and module, including deep links.
+    function requestGallery() {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 15000);
+      return fetch('./gallery.json', {cache: 'no-cache', signal: controller.signal, priority: 'high'})
+        .then(response => response.ok ? response.json() : null)
+        .catch(() => null).finally(() => clearTimeout(timer));
+    }
+    const initialGallery = requestGallery();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=b4a68b9defaf">
+  <script type="module" src="app.js?v=865cfcb82934"></script>
 </head>
 <body data-view="intro">
   <noscript>Please enable JavaScript to view the gallery. 请启用 JavaScript 浏览相册。</noscript>
